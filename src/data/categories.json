@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "resenas-maquinas-de-coser",
+    "name": "Reseñas de Máquinas y Accesorios",
+    "short": "Reseñas",
+    "icon": "🪡",
+    "accent": "#c85a32",
+    "description": "Análisis a fondo de las mejores máquinas de coser Brother, Singer, Janome y Juki en Amazon Estados Unidos: evaluamos presupuesto, facilidad de uso para principiantes, proyectos que pueden coser y repuestos compatibles."
+  },
+  {
+    "slug": "comparativas",
+    "name": "Comparativas de Máquinas y Repuestos",
+    "short": "Comparativas VS",
+    "icon": "⚖️",
+    "accent": "#b45309",
+    "description": "Duelos directos Modelo A vs Modelo B comparando precio en dólares, facilidad de enhebrado, potencia en pantalones vaqueros o cortinas, y compatibilidad entre agujas, bobinas y prensatelas."
+  },
+  {
+    "slug": "mejores-maquinas-y-accesorios",
+    "name": "Mejores Máquinas, Agujas y Prensatelas",
+    "short": "Rankings Amazon",
+    "icon": "🏆",
+    "accent": "#d97706",
+    "description": "Rankings actualizados en Amazon EE. UU. según tu presupuesto (<$150, <$250), nivel de experiencia, proyecto (arreglar pantalones, jeans, cortinas) y los mejores kits de agujas, bobinas Clase 15 y prensatelas compatibles."
+  },
+  {
+    "slug": "primera-maquina-y-principiantes",
+    "name": "Primera Máquina y Principiantes",
+    "short": "Principiantes",
+    "icon": "✨",
+    "accent": "#9b3e1c",
+    "description": "Guía paso a paso para elegir y dominar tu primera máquina de coser desde cero: diferencias entre mecánica y computarizada, partes esenciales, control del pedal y primeras costuras rectas sin miedo."
+  },
+  {
+    "slug": "arreglos-de-ropa-y-pantalones",
+    "name": "Arreglos de Ropa, Pantalones y Jeans",
+    "short": "Pantalones & Ropa",
+    "icon": "👖",
+    "accent": "#7c2d12",
+    "description": "Tutoriales prácticos para subir el bajo o dobladillo de un pantalón de vestir, coser el dobladillo original de un jean sin romper la aguja, estrechar cintura, cambiar cierres y reparar prendas en casa."
+  },
+  {
+    "slug": "cortinas-y-costura-del-hogar",
+    "name": "Cortinas, Cojines y Costura del Hogar",
+    "short": "Cortinas & Hogar",
+    "icon": "🪟",
+    "accent": "#a16207",
+    "description": "Cómo calcular tela y coser cortinas rectas, cortinas con cinta fruncidora, ojales o blackout pesado, además de fundas de cojines con cierre, manteles y sábanas con acabados rectos y sin arrugas."
+  },
+  {
+    "slug": "agujas-compatibles-y-calibres",
+    "name": "Agujas Compatibles, Puntas y Calibres",
+    "short": "Agujas 130/705 H",
+    "icon": "📌",
+    "accent": "#b91c1c",
+    "description": "Todo sobre el sistema universal de agujas 130/705 H (cabo plano): tabla de grosores 70/10 a 110/18, diferencias entre punta Universal, Jeans/Denim, Ballpoint/Jersey, Stretch, Microtex y compatibilidad Schmetz y Singer."
+  },
+  {
+    "slug": "bobinas-canillas-y-enhebrado",
+    "name": "Bobinas (Canillas) Compatibles y Enhebrado",
+    "short": "Bobinas Clase 15",
+    "icon": "🧵",
+    "accent": "#0f766e",
+    "description": "Guía definitiva de bobinas y canillas: diferencias milimétricas entre Clase 15 (SA156), Clase 15J y Clase 66, plástico transparente vs metal, devanado uniforme y colocación en canillero superior drop-in o frontal."
+  },
+  {
+    "slug": "prensatelas-compatibles-y-usos",
+    "name": "Prensatelas Compatibles y Cómo Usarlos",
+    "short": "Prensatelas",
+    "icon": "🦶",
+    "accent": "#4338ca",
+    "description": "Cómo identificar si tu máquina usa prensatelas de caña baja (Low Shank Snap-On) o caña alta y cómo dominar el prensatelas de cierres, doble arrastre (Walking Foot), dobladillo enrollado, teflón, ojales y sobrehilado."
+  },
+  {
+    "slug": "ajuste-de-tension-y-solucion-de-problemas",
+    "name": "Tensión del Hilo y Solución de Problemas",
+    "short": "Problemas & Tensión",
+    "icon": "🔧",
+    "accent": "#9a3412",
+    "description": "Diagnóstico rápido cuando la máquina hace bolas de hilo debajo de la tela, salta puntadas, rompe el hilo superior, dobla la aguja o no arrastra la tela, con tablas exactas para calibrar la tensión."
+  },
+  {
+    "slug": "telas-hilos-y-puntadas",
+    "name": "Telas, Hilos y Configuración de Puntadas",
+    "short": "Telas & Puntadas",
+    "icon": "🧶",
+    "accent": "#15803d",
+    "description": "Cómo ajustar largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa; qué hilo elegir (poliéster 40/2 vs heavy duty) y cuándo usar puntada recta, zigzag o triple elástica."
+  },
+  {
+    "slug": "mantenimiento-cuidado-y-taller",
+    "name": "Mantenimiento, Limpieza y Rincón de Costura",
+    "short": "Mantenimiento",
+    "icon": "✂️",
+    "accent": "#6d28d9",
+    "description": "Cómo limpiar la pelusa de la caja de bobina y los dientes de arrastre, lubricación segura, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización de tu espacio de costura en casa."
+  }
+]
