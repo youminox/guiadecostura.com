@@ -60,8 +60,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Brother CS7000X — Máquina de Coser Computarizada con 10 Prensatelas y Mesa Extensible",
     subtitle:
       "Regulador de velocidad, 10 prensatelas Snap-On (con Walking Foot para cortinas), mesa ancha y bobina Clase 15 (SA156).",
-    rating: "4.7",
-    reviewsCount: "14.800+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Brother CS7000X Computerized Sewing and Quilting Machine")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Brother CS7000X Máquina de Coser Computarizada")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -71,8 +69,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Singer Heavy Duty 4423 — Máquina de Coser Reforzada con Chasis Metálico y 1.100 ppm",
     subtitle:
       "Motor +60% potencia para subir dobladillos originales de jeans y coser cortinas blackout con aguja 130/705 H y bobina Clase 15.",
-    rating: "4.6",
-    reviewsCount: "38.500+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("SINGER Heavy Duty 4423 Sewing Machine")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("SINGER Heavy Duty 4423 Máquina de Coser")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -82,8 +78,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Brother XM2701 — Máquina de Coser Ligera de 27 Puntadas con 6 Prensatelas y Enhebrador",
     subtitle:
       "Ojal automático en 1 paso, brazo libre para bajos de pantalón, 6 prensatelas de caña baja y bobina Clase 15 (SA156).",
-    rating: "4.7",
-    reviewsCount: "29.400+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Brother XM2701 Lightweight Full Featured Sewing Machine")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Brother XM2701 Máquina de Coser 27 Puntadas")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -93,8 +87,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Singer Heavy Duty 4452 — Máquina Reforzada de 32 Puntadas con Prensatelas Doble Arrastre",
     subtitle:
       "Trae incluidos el prensatelas Walking Foot para cortinas largas, prensatelas de teflón y agujas #16 para jeans.",
-    rating: "4.6",
-    reviewsCount: "19.200+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("SINGER Heavy Duty 4452 Sewing Machine with Walking Foot")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("SINGER Heavy Duty 4452 Máquina de Coser")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -104,8 +96,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Brother ST371HD Strong & Tough — Máquina Reforzada de 37 Puntadas con Placa Metálica",
     subtitle:
       "Pedal suave y progresivo, placa de acero, 6 prensatelas y agujas #16 para arreglar jeans y coser cortinas.",
-    rating: "4.7",
-    reviewsCount: "8.900+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Brother ST371HD Strong and Tough Sewing Machine")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Brother ST371HD Strong & Tough Máquina de Coser")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -115,8 +105,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Janome 2212 — Máquina de Coser Mecánica de 12 Puntadas con Chasis Interno de Aluminio",
     subtitle:
       "La favorita de las escuelas de costura en EE. UU., compatible con agujas 130/705 H, bobinas Clase 15 y caña baja.",
-    rating: "4.7",
-    reviewsCount: "7.400+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Janome 2212 Sewing Machine")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Janome 2212 Máquina de Coser Mecánica")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -126,8 +114,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Combo de Agujas Alemanas Schmetz (Universal, Jeans/Denim 90/14–100/16, Jersey y Stretch)",
     subtitle:
       "Estándar universal 130/705 H de cabo plano compatible con todas las máquinas domésticas para pantalones, jeans, cortinas y licra.",
-    rating: "4.9",
-    reviewsCount: "34.200+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("SCHMETZ Sewing Machine Needles Combo Pack Universal Jeans Jersey 130/705H")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Agujas Máquina de Coser Schmetz Surtidas Universal Jeans Jersey 130/705 H")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -137,8 +123,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Pack de Bobinas Transparentes Clase 15 (Brother SA156 / Singer Class 15) con Estuche",
     subtitle:
       "Altura exacta de 11.5 mm compatibles con Brother (CS7000X, XM2701, ST371HD), Singer Heavy Duty y Janome.",
-    rating: "4.8",
-    reviewsCount: "26.500+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Brother SA156 Class 15 Clear Sewing Machine Bobbins with Case")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Bobinas Canillas Transparentes Clase 15 SA156 Máquina de Coser Con Estuche")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -148,8 +132,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Kit de 32 Prensatelas Universales Snap-On de Caña Baja (Brother, Singer y Janome)",
     subtitle:
       "Incluye prensatelas de dobladillo enrollado para cortinas, cierre invisible, teflón para cuero, puntada invisible y sobrehilado.",
-    rating: "4.6",
-    reviewsCount: "19.800+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("32pcs Sewing Machine Presser Foot Feet Kit Low Shank Brother Singer Janome")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Kit 32 Prensatelas Universales Máquina de Coser Caña Baja Brother Singer Janome")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -159,8 +141,6 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title: "Prensatelas de Doble Arrastre (Even Feed / Walking Foot) de Caña Baja con Guía",
     subtitle:
       "Sincroniza el avance de la tela superior e inferior para coser cortinas de 2.5 m, blackout y dobladillos sin ondas.",
-    rating: "4.7",
-    reviewsCount: "12.300+",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Even Feed Walking Foot Low Shank Sewing Machine Brother Singer Janome")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Prensatelas Doble Arrastre Walking Foot Caña Baja Máquina de Coser")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -569,7 +549,7 @@ Deno.serve(async (req: Request) => {
 
 Tu doble misión es:
 1. RESPONDER TODAS LAS DUDAS DEL USUARIO con precisión práctica:
-   - Comparar Brother CS7000X (~$225, computarizada con regulador de velocidad, 10 prensatelas con Walking Foot, mesa ancha para cortinas y ropa, #1 facilidad), Singer Heavy Duty 4423 y 4452 (~$199–$239, motor +60% potencia 1.100 ppm ideal para dobladillos de jeans y cortinas blackout), Brother XM2701 (~$135, #1 económica <$150 con ojal en 1 paso y 6 prensatelas), Brother ST371HD Strong & Tough y Janome 2212.
+   - Comparar Brother CS7000X, Singer Heavy Duty 4423 y 4452, Brother XM2701, Brother ST371HD Strong & Tough y Janome 2212.
    - Indicar siempre la compatibilidad exacta de repuestos: agujas sistema universal 130/705 H de cabo plano (calibre 80/12 algodón, 90/14 cortinas y pantalones de vestir, 100/16 Jeans/Denim para vaqueros, Ballpoint/Stretch para camisetas y licra), bobinas transparentes Clase 15 (SA156 de 11.5 mm colocadas en sentido antihorario 'P') y prensatelas de Caña Baja (Low Shank Snap-On y Walking Foot).
    - Enlazar en tu respuesta a entre 1 y 3 guías de nuestro listado inferior usando Markdown exacto: [Título](${SITE}/categoria/slug/) e incluir sus slugs en "recommended_slugs".
 2. AYUDAR ACTIVAMENTE A QUE COMPREN EL PRODUCTO IDEAL EN AMAZON (${storeName}):

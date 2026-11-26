@@ -18,8 +18,6 @@ export interface AmazonProductRecommendation {
   title: string;
   subtitle: string;
   features: string[];
-  rating: string;
-  reviewsCount: string;
   categoryType: AmazonCategoryType;
   specs?: {
     budget: string;
@@ -102,11 +100,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye 10 prensatelas Snap-On (con prensatelas de doble arrastre Walking Foot), mesa extensible ancha y funda rígida protectora",
       "Chasis interno metálico, 70 puntadas (7 ojales automáticos en 1 paso) y bobina superior Drop-In Clase 15 (SA156) antiatascos",
     ],
-    rating: "4.7",
-    reviewsCount: "14.800+",
     categoryType: "sewing-machine",
     specs: {
-      budget: "~$210–$239 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "10/10 (Control Velocidad)",
       projects: "Pantalones, Cortinas, Ropa y Quilting",
       compatibility: "Aguja 130/705 H · Bobina SA156 (Clase 15) · Caña Baja",
@@ -126,11 +122,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Presión del prensatelas regulable para pasar de telas ligeras a cortinas gruesas sin que patinen los dientes de arrastre",
       "23 puntadas esenciales (rectas, zigzag, elásticas y ojal automático en 1 paso) con bobina superior transparente Clase 15",
     ],
-    rating: "4.6",
-    reviewsCount: "38.500+",
     categoryType: "heavy-duty-machine",
     specs: {
-      budget: "~$189–$219 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "8.8/10 (Mecánica Potente)",
       projects: "Dobladillos de Jeans, Cortinas Blackout, Lona y Ropa",
       compatibility: "Aguja 130/705 H (90/14–100/16) · Bobina Clase 15 · Caña Baja",
@@ -141,20 +135,18 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
   },
   BROTHER_XM2701: {
     id: "brother-xm2701",
-    badge: "💰 Mejor Presupuesto < $150 · Favorita para Empezar",
+    badge: "💰 Mejor Presupuesto precio variable en Amazon · Favorita para Empezar",
     title: "Brother XM2701 — Máquina de Coser Ligera de 27 Puntadas con 6 Prensatelas y Enhebrador Automático",
     subtitle:
-      "La reina de la relación calidad-precio en Amazon EE. UU. por menos de $150: súper intuitiva para quien nunca ha cosido, con ojal automático en 1 paso, bobina superior Drop-In y brazo libre para bajos de pantalón.",
+      "La reina de la relación calidad-precio en Amazon EE. UU. precio variable en Amazon: súper intuitiva para quien nunca ha cosido, con ojal automático en 1 paso, bobina superior Drop-In y brazo libre para bajos de pantalón.",
     features: [
       "27 puntadas integradas (recta, zigzag, puntada invisible para dobladillos de pantalón de vestir, elástica y ojal en 1 paso)",
       "Incluye 6 prensatelas de cambio rápido Snap-On: ojales, cierres/cremalleras, zigzag, botones, puntada invisible y estrecho",
       "Enhebrador automático de aguja, luz LED brillante y canillero superior Jam-Resistant que usa bobinas Brother SA156 (Clase 15)",
     ],
-    rating: "4.7",
-    reviewsCount: "29.400+",
     categoryType: "sewing-machine",
     specs: {
-      budget: "~$125–$145 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.8/10 (Ideal Principiantes)",
       projects: "Arreglar Pantalones, Cierres, Cojines y Cortinas Ligeras",
       compatibility: "Aguja 130/705 H · Bobina SA156 (Clase 15) · Caña Baja",
@@ -174,11 +166,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye prensatelas antiadherente (Non-Stick) para cuero sintético y vinilo + placa elevadora para costuras gruesas de pantalón vaquero",
       "32 puntadas, ojal en 1 paso, enhebrador automático y chasis interior de acero de alta resistencia",
     ],
-    rating: "4.6",
-    reviewsCount: "19.200+",
     categoryType: "heavy-duty-machine",
     specs: {
-      budget: "~$219–$249 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.0/10 (Accesorios Pro)",
       projects: "Jeans, Cortinas Pesadas, Cuero Sintético y Ropa",
       compatibility: "Aguja 130/705 H · Bobina Clase 15 Transparente · Caña Baja",
@@ -198,11 +188,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye prensatelas antiadherente (Non-Stick), prensatelas para puntada invisible (bajos de pantalón) y prensatelas con resorte de nivelación",
       "37 puntadas utilitarias y decorativas, brazo libre para mangas/perneras y bobina horizontal Drop-In Clase 15 (SA156)",
     ],
-    rating: "4.7",
-    reviewsCount: "8.900+",
     categoryType: "heavy-duty-machine",
     specs: {
-      budget: "~$199–$229 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.5/10 (Pedal Suave)",
       projects: "Dobladillos de Jeans, Pantalones de Vestir y Cortinas",
       compatibility: "Aguja 130/705 H · Bobina SA156 (Clase 15) · Caña Baja",
@@ -222,11 +210,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Dientes de arrastre abatibles (Drop Feed) y brazo libre extraíble para subir bajos de pantalones y coser puños",
       "Usa agujas universales 130/705 H, bobinas Clase 15 estándar y prensatelas de caña baja Snap-On",
     ],
-    rating: "4.7",
-    reviewsCount: "7.400+",
     categoryType: "sewing-machine",
     specs: {
-      budget: "~$179–$199 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.6/10 (Escuela de Costura)",
       projects: "Arreglos de Ropa, Pantalones, Cortinas y Aprendizaje",
       compatibility: "Aguja 130/705 H · Bobina Clase 15 · Caña Baja Snap-On",
@@ -246,11 +232,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Presión del prensatelas ajustable en 7 niveles, elevación extra alta del prensatelas para meter dobladillos gruesos y funda rígida incluida",
       "18 puntadas + ojal automático en 1 paso, enhebrador integrado y canillero superior transparente Clase 15",
     ],
-    rating: "4.7",
-    reviewsCount: "4.100+",
     categoryType: "heavy-duty-machine",
     specs: {
-      budget: "~$429–$499 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.4/10 (Suavidad Industrial)",
       projects: "Cortinas Pesadas, Jeans, Lona, Cuero Fino y Confección",
       compatibility: "Aguja 130/705 H · Bobina Clase 15 · Caña Baja Snap-On",
@@ -261,7 +245,7 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
   },
   SINGER_M1500: {
     id: "singer-m1500",
-    badge: "💵 Mejor Ultra-Económica y Portátil (< $115)",
+    badge: "💵 Mejor Ultra-Económica y Portátil",
     title: "Singer M1500 — Máquina de Coser Ligera y Portátil de 57 Aplicaciones de Puntada para Arreglos Rápidos",
     subtitle:
       "Ideal si tienes poco espacio o presupuesto ajustado y solo quieres una máquina sencilla de 4 kg para remendar ropa, subir el bajo de un pantalón, coser cojines o aprender con niños.",
@@ -270,11 +254,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Pesa menos de 10 lb (4.5 kg), cabe en cualquier estante y tiene brazo libre para dobladillos tubulares",
       "Canillero superior transparente con bobinas Clase 15 y chasis interno metálico",
     ],
-    rating: "4.5",
-    reviewsCount: "16.300+",
     categoryType: "sewing-machine",
     specs: {
-      budget: "~$99–$119 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.5/10 (Cero Complicación)",
       projects: "Remiendos Rápidos, Dobladillos Ligeros y Cojines",
       compatibility: "Aguja 130/705 H · Bobina Clase 15 Transparente · Caña Baja",
@@ -294,11 +276,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Sistema de enhebrado guiado por código de colores y brazo libre desmontable para mangas y bajos de pantalón",
       "Utiliza agujas domésticas estándar 130/705 H (calibres 80/12 y 90/14), por lo que no necesitas agujas industriales especiales",
     ],
-    rating: "4.8",
-    reviewsCount: "17.600+",
     categoryType: "serger-machine",
     specs: {
-      budget: "~$259–$289 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "9.2/10 (Guía por Colores)",
       projects: "Rematar Bordes de Pantalones, Ropa Elástica y Cortinas",
       compatibility: "Aguja Estándar 130/705 H (80/12–90/14) · Conos Overlock",
@@ -318,11 +298,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye agujas Jeans/Denim (banda azul 90/14 y 100/16) con caña reforzada que atraviesa dobladillos de vaqueros sin desviarse ni romperse",
       "Incluye agujas Universal (algodón y cortinas) y Ballpoint/Jersey (punta de bola que separa las fibras de camisetas y licra sin romperlas)",
     ],
-    rating: "4.9",
-    reviewsCount: "34.200+",
     categoryType: "needles",
     specs: {
-      budget: "~$12–$18 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Código de Color Schmetz",
       projects: "Jeans (100/16), Cortinas (90/14), Algodón (80/12) y Licra",
       compatibility: "100% Compatible Brother, Singer, Janome y Juki (130/705 H)",
@@ -342,11 +320,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Compatibles con todas las máquinas domésticas Singer, Brother, Janome y Kenmore de cabo plano",
       "Incluye aguja doble (Twin Needle) opcional para hacer dobladillos profesionales de camisetas con doble costura paralela",
     ],
-    rating: "4.8",
-    reviewsCount: "41.000+",
     categoryType: "needles",
     specs: {
-      budget: "~$9–$14 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Identificación por Color",
       projects: "Camisas (80/12), Cortinas (90/14) y Jeans (100/16)",
       compatibility: "Sistema Universal 130/705 H (Singer, Brother, Janome)",
@@ -366,11 +342,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "100 % compatibles con Brother (CS7000X, XM2701, GX37, ST371HD, XR3774, SE700), Singer (Heavy Duty 4411/4423/4432/4452, M1500) y Janome (2212, HD3000)",
       "Policarbonato transparente de alta resistencia que no raya el canillero superior Drop-In y permite ver cuánto hilo queda",
     ],
-    rating: "4.8",
-    reviewsCount: "26.500+",
     categoryType: "bobbins",
     specs: {
-      budget: "~$8–$13 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Transparentes con Estuche",
       projects: "Cambiar de Color de Hilo sin Desenrollar Bobinas",
       compatibility: "Brother SA156 · Singer Clase 15 · Janome Estándar (11.5 mm)",
@@ -390,11 +364,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Incluye prensatelas de dobladillo enrollado (3 mm, 4 mm y 6 mm) para coser bordes de cortinas, pañuelos y manteles sin planchar ni hilvanar",
       "Incluye prensatelas de cierre/cremallera invisible, prensatelas de rodillo y teflón (vinilo/cuero), puntada invisible, 1/4\" patchwork y guía de bordes",
     ],
-    rating: "4.6",
-    reviewsCount: "19.800+",
     categoryType: "presser-feet",
     specs: {
-      budget: "~$18–$26 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Cambio en 2 Segundos (Snap-On)",
       projects: "Cortinas, Cierres Invisibles, Dobladillos y Sobrehilado",
       compatibility: "Caña Baja (Low Shank): Brother, Singer, Janome, Juki",
@@ -414,11 +386,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Montaje universal para máquinas de Caña Baja (Low Shank): Brother, Singer Heavy Duty, Janome, Juki y Babylock",
       "Incluye barra guía ajustable para coser líneas rectas paralelas perfectamente equidistantes",
     ],
-    rating: "4.7",
-    reviewsCount: "12.300+",
     categoryType: "presser-feet",
     specs: {
-      budget: "~$14–$22 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Instalación con 1 Tornillo",
       projects: "Cortinas con Forro Blackout, Jeans, Cuero y Quilting",
       compatibility: "Universal Caña Baja (Brother, Singer, Janome)",
@@ -438,11 +408,9 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
       "Acompáñalo con tijeras de sastre de acero templado Fiskars RazorEdge 8\" o Gingher para cortar mezclilla y lino de cortinas sin morder la tela",
       "Incluye colores básicos indispensables (negro, blanco, azul marino, gris pantalón, beige cortina y ocre para pespuntes de jean)",
     ],
-    rating: "4.8",
-    reviewsCount: "22.700+",
     categoryType: "thread-shears",
     specs: {
-      budget: "~$22–$34 USD",
+      budget: "precio variable en Amazon",
       easeOfUse: "Cero Roturas de Hilo",
       projects: "Todo Tipo de Telas, Dobladillos de Pantalón y Cortinas",
       compatibility: "Compatible con Agujas 80/12 y 90/14 en Cualquier Máquina",
@@ -502,7 +470,7 @@ export function getContextualAmazonProducts(
     text.includes("economica")
   ) {
     return {
-      sectionTitle: "Las Mejores Máquinas de Coser Económicas (< $150 en Amazon EE. UU.) para Empezar en Casa",
+      sectionTitle: "Las Mejores Máquinas de Coser Económicas para Empezar en Casa",
       sectionSubtitle:
         "Modelos fiables que no son de juguete, con chasis interno metálico y bobinas Clase 15 fáciles de encontrar.",
       products: [
