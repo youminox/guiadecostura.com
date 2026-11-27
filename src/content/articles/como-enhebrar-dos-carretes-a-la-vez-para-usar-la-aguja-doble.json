@@ -4,161 +4,122 @@
   "path": "/bobinas-canillas-y-enhebrado/como-enhebrar-dos-carretes-a-la-vez-para-usar-la-aguja-doble/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como enhebrar dos hilos para aguja doble",
   "title": "Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble",
-  "seoTitle": "Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble | Guía de Costura",
-  "metaDescription": "Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble: Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre). Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre).",
-  "quickAnswer": "Sobre como enhebrar dos hilos para aguja doble: Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre). Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble | guiadecostura.com",
+  "metaDescription": "Guía paso a paso sobre cómo enhebrar dos hilos para aguja doble instalando el segundo portacarretes vertical y separando las hebras en la barra de aguja.",
+  "excerpt": "Lograr dobladillos elásticos de camiseta con doble costura paralela exige alimentar dos carretes superiores sin que se trencen. Aprende a montar el pin auxiliar y separar cada hebra antes de la aguja.",
+  "quickAnswer": "Para enhebrar dos hilos con aguja doble, instala el **segundo pin vertical con su disco de fieltro**, coloca ambos carretes desenrollándose en sentidos opuestos y lleva las dos hebras paralelas por el canal de tensión y el tirahilos. Al llegar a la barra de la aguja, pasa **solo el hilo izquierdo por la última guía de alambre** y lleva el **hilo derecho directo al ojo derecho** enhebrando siempre a mano.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble: Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre)., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, soft natural morning window daylight with gentle warm shadows. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble' (como enhebrar dos hilos para aguja doble) for guiadecostura.com, featuring equipment in graphite gray with subtle amber indicator details, in a clean modern garage or studio corner with slate flooring, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Colocar el Segundo Pin Portacarretes Vertical para Enhebrar dos Hilos al Usar Aguja Doble"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como enhebrar dos hilos para aguja doble** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre)."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Bobinas Canillas Y Enhebrado](/bobinas-canillas-y-enhebrado/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cuando intentas subir el dobladillo de una camiseta de algodón con lycra o un pantalón deportivo y quieres ese acabado comercial de dos líneas rectas paralelas por fuera y un zigzag elástico por dentro, la **aguja doble (sistema 130/705 H ZWI)** es la herramienta insustituible. Sin embargo, muchos usuarios instalan la aguja gemela en su **Brother CS7000X**, **Brother XM2701** o **Singer Heavy Duty 4423**, enhebran dos carretes como pueden y, a las diez puntadas, ambas hebras superiores se trenzan como una cuerda hasta reventar una de las puntas. La clave para que las dos líneas corran independientes hacia la única canilla inferior —después de [rellenar o devanar una bobina con tensión uniforme](/bobinas-canillas-y-enhebrado/como-rellenar-o-devanar-una-bobina-paso-a-paso-con-tension-uniforme/)— reside en cómo montas el segundo pin vertical y cómo separas las hebras justo encima de la barra de la aguja."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como enhebrar dos hilos para aguja doble"
+      "text": "Dónde encaja el segundo pin vertical y en qué sentido deben girar ambos carretes"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como enhebrar dos hilos para aguja doble**:"
+      "text": "Toda máquina doméstica moderna incluye en su bolsa de accesorios un **vástago portacarretes vertical desmontable** acompañado de un disco de fieltro. En modelos con portacarretes principal horizontal (como la **Brother CS7000X**, **Brother ST371HD** y **Singer Heavy Duty 4423/4452**), ese segundo pin se inserta a presión en el orificio dedicado en la tapa superior derecha o directamente sobre el eje metálico del devanador de bobinas. Para evitar que las corrientes de aire del tirahilos enrollen una hebra contra la otra antes de entrar al canal de tensión, debes colocar los dos carretes de modo que **se desenrollen en sentidos opuestos**: si el carrete principal horizontal suelta el hilo por debajo hacia adelante, coloca el segundo carrete en el pin vertical sobre su disco de fieltro de forma que gire en **sentido antihorario**. Además, asegúrate de que ambos carretes tengan el mismo grosor de hilo (por ejemplo, dos poliésteres **Tex 30**) o de haber devanado previamente un segundo hilo idéntico en una de [las bobinas Clase 15 (SA156 de 11.5 mm) de tu máquina Brother](/bobinas-canillas-y-enhebrado/que-bobina-usa-mi-maquina-de-coser-brother-guia-sa156-clase-15/), tras [verificar en 2 segundos que el hilo de la bobina inferior pasó bien por la lámina metálica del canillero](/bobinas-canillas-y-enhebrado/como-saber-si-la-bobina-esta-girando-suave-al-tirar-del-hilo/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como enhebrar dos hilos para aguja doble",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Medida de aguja doble",
+        "Separación entre agujas",
+        "Límite de ancho de puntada en la máquina",
+        "Aplicación ideal en costura doméstica"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre).",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "2.0 / 75 o 2.0 / 80",
+          "2.0 mm",
+          "Puntada recta (0.0 mm) o zigzag máx. 2.5 mm",
+          "Cuellos finos de camiseta, lencería y alforzas delicadas (Pintucks)."
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "3.0 / 80 o 3.0 / 90 (Estándar)",
+          "3.0 mm",
+          "Puntada recta (0.0 mm) centrada",
+          "Dobladillos universales de camisetas de punto, polos y vestidos elásticos."
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "4.0 / 80 o 4.0 / 90 (Stretch)",
+          "4.0 mm",
+          "Exclusivamente puntada recta centrada (0.0 mm)",
+          "Bajos de sudaderas deportivas, ropa activa y acabado comercial ancho."
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "4.0 / 100 (Jeans Twin)",
+          "4.0 mm (punta reforzada)",
+          "Exclusivamente puntada recta centrada (0.0 mm)",
+          "Doble pespunte decorativo paralelo en bolsillos y costuras de mezclilla."
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como enhebrar dos hilos para aguja doble",
-      "text": "Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre). Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Guía de separación y ajustes según el ancho de tu aguja doble (130/705 H ZWI)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como enhebrar dos hilos para aguja doble en tu máquina de coser"
+      "text": "La bifurcación final en la barra de la aguja: por qué el hilo derecho NO pasa por el último alambre"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "h2",
+      "text": "Paso a paso para enhebrar los dos hilos sin que se crucen en el canal de tensión"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Instala el segundo pin vertical con su disco de fieltro en la base",
+          "text": "Encaja el poste vertical auxiliar en el orificio superior derecho (o sobre el eje del devanador), desliza el disco de fieltro hasta el fondo y apoya allí el segundo carrete (o una bobina Clase 15 llena del mismo color)."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Levanta el prensatelas y guía cada hilo con una mano por el canal superior",
+          "text": "Con el prensatelas arriba para abrir los platos tensores, sujeta la hebra del carrete original con la mano izquierda y la del pin vertical con la mano derecha; pásalas paralelas por la primera guía y a ambos lados de la lámina divisoria del canal de tensión (si tu máquina la tiene) o juntas sin retorcerse."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Atraviesa el ojal del tirahilos y sepáralas en la guía de la barra de aguja",
+          "text": "Pasa ambas hebras por la ranura del tirahilos en su punto más alto, baja hacia la aguja y ejecuta la separación crítica: engancha **únicamente el hilo izquierdo** detrás del pequeño clip de alambre situado sobre el tornillo de la aguja, dejando el **hilo derecho libre** por fuera de ese último clip."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Enhebra a mano de adelante hacia atrás cada ojo por separado",
+          "text": "Introduce manualmente el hilo izquierdo por el ojo de la aguja izquierda y el hilo derecho por la aguja derecha (nunca cruces el izquierdo a la derecha), gira el volante una vuelta completa a mano para comprobar que ninguna punta roza la placa metálica y cose a velocidad moderada."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como enhebrar dos hilos para aguja doble en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas agujas dobles Stretch para camisetas, un segundo pin portacarretes o bobinas adicionales? Revisa las tarjetas de Amazon integradas en esta página para ver disponibilidad actual o consulta a nuestro Asesor IA qué medida de aguja doble admite la placa de tu máquina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como enhebrar dos hilos para aguja doble?",
-      "a": "Ambos hilos recorren juntos todo el camino superior, excepto el último guía-hilos justo encima de la aguja (uno pasa por él y el otro va libre). Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Tengo que comprar dos carretes iguales del mismo color para poder usar la aguja doble?",
+      "a": "Para nada. En lugar de comprar un segundo carrete, rellena una **bobina o canilla Clase 15 vacía** con ese mismo carrete usando el devanador de tu máquina y coloca luego esa bobina llena sobre el segundo pin vertical con el disco de fieltro debajo: alimentará la segunda aguja exactamente igual que un carrete completo."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué se forma un túnel o cordón abultado entre las dos costuras al coser con aguja doble?",
+      "a": "Cuando se forma ese relieve abultado (efecto alforza o *pintuck*) en tela plana o camiseta, significa que la tensión de la bobina inferior está tirando demasiado de ambos hilos o que los dos hilos superiores se cruzaron antes de entrar a las agujas. Baja la **tensión superior a 2.5 o 3** y verifica que el hilo derecho quede fuera de la última guía de alambre."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Necesito poner dos bobinas abajo en el canillero cuando uso aguja doble arriba?",
+      "a": "No, todas las máquinas domésticas tienen un único gancho y una sola caja de bobina inferior. El secreto de la aguja doble es que **el único hilo de la bobina inferior va y viene en zigzag** atrapando alternativamente la lazada de la aguja izquierda y de la aguja derecha, lo que da elasticidad automática a la costura."
     }
   ],
   "related": [
-    "/bobinas-canillas-y-enhebrado/",
-    "/bobinas-canillas-y-enhebrado/por-que-el-hilo-se-enrolla-en-el-poste-del-portacarretes-y-frena-la-costura/",
-    "/bobinas-canillas-y-enhebrado/como-usar-conos-grandes-de-hilo-economico-en-tu-maquina-domestica-con-un-soporte-o-taza/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/bobinas-canillas-y-enhebrado/como-saber-si-la-bobina-esta-girando-suave-al-tirar-del-hilo/",
+    "/bobinas-canillas-y-enhebrado/que-bobina-usa-mi-maquina-de-coser-brother-guia-sa156-clase-15/",
+    "/bobinas-canillas-y-enhebrado/como-medir-una-bobina-en-milimetros-para-saber-si-es-clase-15-15j-o-66/",
+    "/bobinas-canillas-y-enhebrado/como-rellenar-o-devanar-una-bobina-paso-a-paso-con-tension-uniforme/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-enhebrar-dos-carretes-a-la-vez-para-usar-la-aguja-doble.webp"
 }

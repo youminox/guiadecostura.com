@@ -4,161 +4,128 @@
   "path": "/arreglos-de-ropa-y-pantalones/como-ensanchar-la-cintura-de-un-pantalon-que-aprieta-con-triangulos-laterales/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como agrandar la cintura de un pantalon apretado",
   "title": "Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico",
-  "seoTitle": "Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico | Guía de Costura",
-  "metaDescription": "Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico: Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono.",
-  "quickAnswer": "Sobre como agrandar la cintura de un pantalon apretado: Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico | guiadecostura.com",
+  "metaDescription": "Descubre cómo agrandar la cintura de un pantalón apretado hasta dos tallas insertando dos cuñas triangulares laterales de mezclilla o elástico reforzado.",
+  "excerpt": "Fórmula exacta de corte y costura para ensanchar entre 4 cm y 10 cm la pretina de jeans o pantalones que ya no cierran, manteniendo la simetría de los bolsillos y las costuras laterales.",
+  "quickAnswer": "Para agrandar entre 4 cm y 10 cm un pantalón que no cierra y carece de margen interno, abre las dos costuras laterales durante 14 cm hacia la cadera e inserta dos triángulos isósceles invertidos de tela similar o elástico ancho. Calcula la base superior de cada cuña dividiendo entre dos los centímetros totales que necesitas ganar y sumando 2 cm adicionales para los márgenes de costura.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico: Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico' (como agrandar la cintura de un pantalon apretado) for guiadecostura.com, featuring equipment in deep navy blue with satin metallic trim, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Agrandar un Pantalón que No Cierra en la Cintura Añadiendo dos Cuñas Laterales o Elástico"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como agrandar la cintura de un pantalon apretado** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Arreglos De Ropa Y Pantalones](/arreglos-de-ropa-y-pantalones/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cuando un pantalón vaquero, de trabajo o casual te queda bien de piernas pero le faltan entre **4 cm y 10 cm para abrochar el botón de la cintura**, intentar forzar la costura trasera no sirve porque los jeans no traen tela sobrante oculta por dentro. La solución de patronaje más cómoda y simétrica dentro de nuestras [guías de arreglos de ropa y pantalones en casa](/arreglos-de-ropa-y-pantalones/) consiste en abrir las dos costuras laterales desde la pretina hasta la cadera e insertar **dos cuñas triangulares invertidas (*gussets*)** de tela similar o de cinta elástica ancha de alto gramaje."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como agrandar la cintura de un pantalon apretado"
+      "text": "La Fórmula Geométrica para Cortar las Dos Cuñas Triangulares sin Que Formen Picos"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como agrandar la cintura de un pantalon apretado**:"
+      "text": "Al repartir el ensanche en dos triángulos isósceles situados exactamente en los costados (justo detrás de los remaches de los bolsillos delanteros), mantienes centrados tanto la bragueta como los bolsillos traseros, que puedes revisar de paso siguiendo nuestro tutorial para [reforzar las esquinas superiores de un bolsillo trasero de jean](/arreglos-de-ropa-y-pantalones/como-arreglar-un-bolsillo-trasero-de-jean-que-se-esta-desprendiendo/). El cálculo de corte es exacto: divide entre dos los centímetros totales que necesitas ganar en la cintura y **súmale 2 cm adicionales** (**1 cm de margen de costura por cada lado del triángulo**). Si quieres aplicar esta misma técnica en prendas especiales, recuerda emplear el prensatelas antiadherente tal como explicamos al [arreglar un pantalón de cuero sintético o polipiel sin que se pegue](/arreglos-de-ropa-y-pantalones/como-arreglar-un-pantalon-de-cuero-sintetico-o-polipiel-sin-que-se-pegue/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como agrandar la cintura de un pantalon apretado",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Centímetros Totales a Ganar en Cintura",
+        "Ensanche Útil por Cada Costado",
+        "Ancho de Corte Superior del Triángulo (Con Márgenes)",
+        "Altura Vertical de la Abertura Lateral Hacia la Cadera"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "+ 4.0 cm totales (1 talla)",
+          "2.0 cm por lado",
+          "4.0 cm de base superior x 2 piezas",
+          "12.0 a 13.0 cm de largo vertical"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "+ 6.0 cm totales (1.5 tallas)",
+          "3.0 cm por lado",
+          "5.0 cm de base superior x 2 piezas",
+          "14.0 a 15.0 cm de largo vertical"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "+ 8.0 cm totales (2 tallas)",
+          "4.0 cm por lado",
+          "6.0 cm de base superior x 2 piezas",
+          "16.0 a 17.0 cm de largo vertical"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "+ 10.0 cm totales (Premamá / Confort)",
+          "5.0 cm por lado (usar elástico ancho)",
+          "7.0 cm de base superior x 2 piezas",
+          "17.0 a 18.0 cm de largo vertical"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como agrandar la cintura de un pantalon apretado",
-      "text": "Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Tabla de medidas de corte para las 2 cuñas laterales según los centímetros que quieras agrandar"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como agrandar la cintura de un pantalon apretado en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a Paso para Insertar las Cuñas de Mezclilla o Elástico en los Costados"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Abrir la pretina y 15 cm de las costuras laterales detrás del remache",
+          "text": "Con el descosedor, abre la costura lateral exterior de ambos lados desde el borde superior de la pretina hasta unos **14 cm o 16 cm** hacia abajo. Si la boca del bolsillo delantero tiene un remache metálico de cobre que estorba, abre o corta limpiamente justo **5 mm por detrás del remache** hacia el lado trasero."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Cortar los 2 triángulos con 3 cm extra de altura para doblar la pretina",
+          "text": "Corta tus dos triángulos isósceles con la base superior calculada en la tabla y añade **3 cm extra de alto en la parte superior** si usas tela de mezclilla (para doblar el borde superior a la altura de la pretina), o corta al ras si usas **elástico negro o azul marino de 8 cm a 10 cm de ancho** cuyos bordes tejidos no se deshilachan."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Coser desde la cintura hasta el vértice inferior con aguja 100/16",
+          "text": "Enfrenta derecho con derecho un lado del triángulo contra el borde delantero abierto del pantalón y cose a **1 cm de margen** con puntada recta de **2.5 mm** en tu **Brother CS7000X** o **Singer Heavy Duty 4423**. Repite con el borde trasero uniéndolo al otro cateto del triángulo hasta que ambas costuras converjan exactamente en el vértice inferior de la V."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Asentar los márgenes con pespunte exterior de refuerzo y doblar el borde superior",
+          "text": "Dobla hacia adentro el margen superior de la cuña para que quede al nivel exacto de la pretina original, plancha las costuras laterales hacia afuera del triángulo y pasa un pespunte de carga por el derecho a **2 mm del borde** para aplanar la unión y triplicar su resistencia."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "De Dónde Sacar Tela Idéntica a tu Pantalón o Cuándo Preferir Cuñas de Elástico"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si no guardaste los recortes cuando subiste el bajo del pantalón, busca tela idéntica en dos escondites de la propia prenda: **la vista interna de mezclilla de los bolsillos delanteros** o la cara interior oculta de la pretina trasera (que puedes sustituir por dentro con cualquier retal de algodón). Sin embargo, si el pantalón va a usarse con camisa o blusa por fuera o con cinturón, **las cuñas hechas con elástico reforzado negro, marino o beige de alto gramaje** ofrecen una ventaja insuperable: ceden al sentarse después de comer y recuperan su forma al ponerse de pie sin deformar la cadera.",
+      "title": "Cantera de tela oculta en el propio pantalón vs. confort del elástico ancho"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como agrandar la cintura de un pantalon apretado en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Buscas una máquina lista para coser mezclilla y elásticos gruesos o agujas reforzadas para tus arreglos? Consulta a nuestro Asesor IA o revisa la disponibilidad en tiempo real en las tarjetas de Amazon de esta guía."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como agrandar la cintura de un pantalon apretado?",
-      "a": "Cómo abrir 8 cm de las costuras laterales e insertar un triángulo discreto de tela o elástico ancho a tono. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Vale la pena poner cuñas laterales si el pantalón solo me aprieta 1.5 o 2 centímetros?",
+      "a": "Si te faltan apenas 1.5 cm a 2 cm para cerrar con comodidad, antes de cortar los costados prueba a descoser el botón de un pantalón de vestir y recoserlo 1.5 cm más cerca del extremo, o en un jean utiliza un botón extensor metálico desmontable o el método de humedecer la pretina de algodón y estirarla en frío."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué se forma una bolsa o pico puntiagudo en la cadera justo donde termina el triángulo hacia abajo?",
+      "a": "Eso sucede cuando la abertura vertical es demasiado corta (por ejemplo, de solo 7 u 8 cm de largo) para un triángulo muy ancho arriba. Para que el ángulo del vértice inferior sea menor de 25 grados y se funda de forma invisible con la curva natural de la cadera, baja la abertura entre 14 cm y 16 cm."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Cómo disimulo los triángulos laterales si me gusta usar el pantalón con la camisa por dentro?",
+      "a": "Cuando insertas una cuña de 3 cm a 5 cm por costado, la distancia entre la trabilla delantera y la trasera aumenta. La mejor práctica de taller es coser una trabilla nueva justo en el centro superior de cada triángulo lateral: así el cinturón pasa por encima de la cuña y la oculta al 100 %."
     }
   ],
   "related": [
-    "/arreglos-de-ropa-y-pantalones/",
-    "/arreglos-de-ropa-y-pantalones/como-subir-el-bajo-de-un-pantalon-de-buzo-chandal-o-tela-elastica/",
-    "/arreglos-de-ropa-y-pantalones/como-reparar-la-entrepierna-desgastada-o-rota-de-un-jean-zurcido-invisible/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/arreglos-de-ropa-y-pantalones/como-poner-coderas-de-tela-o-gamuza-en-un-sueter-o-camisa/",
+    "/arreglos-de-ropa-y-pantalones/como-arreglar-un-pantalon-de-cuero-sintetico-o-polipiel-sin-que-se-pegue/",
+    "/arreglos-de-ropa-y-pantalones/como-arreglar-un-bolsillo-trasero-de-jean-que-se-esta-desprendiendo/",
+    "/arreglos-de-ropa-y-pantalones/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-ensanchar-la-cintura-de-un-pantalon-que-aprieta-con-triangulos-laterales.webp"
 }

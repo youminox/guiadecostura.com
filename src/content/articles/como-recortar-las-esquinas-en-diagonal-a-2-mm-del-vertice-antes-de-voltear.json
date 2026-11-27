@@ -4,161 +4,133 @@
   "path": "/telas-hilos-y-puntadas/como-recortar-las-esquinas-en-diagonal-a-2-mm-del-vertice-antes-de-voltear/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cortar esquinas en diagonal antes de dar la vuelta",
   "title": "Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines",
-  "seoTitle": "Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines | Guía de Costura",
-  "metaDescription": "Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines: Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %.",
-  "quickAnswer": "Sobre cortar esquinas en diagonal antes de dar la vuelta: Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines | guiadecostura.com",
+  "metaDescription": "Aprende cómo cortar esquinas en diagonal antes de dar la vuelta a 2 mm del vértice y dar una puntada en chaflán para lograr puntas de cuello perfectas.",
+  "excerpt": "Domina el vaciado en doble bisel y la puntada diagonal en el vértice para que las puntas de tus cuellos camiseros, pretinas y fundas de cojín queden nítidas sin reventar la tela al sacarlas.",
+  "quickAnswer": "Al coser una esquina de **90 grados**, los dos márgenes de costura de **10 mm o 15 mm** se solapan cuatro veces dentro de la punta. Para que el ángulo quede plano y afilado al voltear, debes **cortar la esquina a 45 grados** pasando a **2 mm del vértice de hilo** (o a **3 mm** en telas que deshilachan mucho) y rebajar en bisel los laterales para eliminar el bulto interior.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines: Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines' (cortar esquinas en diagonal antes de dar la vuelta) for guiadecostura.com, featuring equipment in warm sand beige with matte black hardware, on a solid oak workbench in a tidy modern home space, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Cortar el Exceso de Tela en Diagonal en las Esquinas de 90° de Cuellos, Pretinas y Cojines"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **cortar esquinas en diagonal antes de dar la vuelta** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Terminas de coser el perímetro de un cuello camisero, el extremo de una pretina de pantalón o una funda de cojín cuadrada, le das la vuelta al derecho y te encuentras con una punta redondeada y abultada; entonces metes la punta cerrada de las tijeras para empujar el ángulo hacia afuera y, con un crujido seco, el metal atraviesa la esquina dejando un agujero deshilachado. Como enseñamos en nuestra [guía maestra de telas, hilos y puntadas](/telas-hilos-y-puntadas/), cuando dos márgenes de costura de **10 mm o 15 mm** se cruzan a **90 grados**, dentro de esa esquina se acumulan **ocho capas de tela doblada** donde físicamente no cabe ninguna punta afilada a menos que vacíes la diagonal y los laterales antes de voltear."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: cortar esquinas en diagonal antes de dar la vuelta"
+      "text": "El secreto sastre de la puntada en chaflán al llegar al vértice de 90 grados"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **cortar esquinas en diagonal antes de dar la vuelta**:"
+      "text": "La preparación de una esquina perfecta empieza **antes de levantar la aguja de la máquina**. Cuando te falten **25 mm** para llegar al vértice en tu **Brother CS7000X**, **Brother ST371HD Strong & Tough** o **Janome 2212**, reduce el largo de puntada de **2.5 mm a 1.5 mm**: ese entramado tupido impide que los hilos de la tela se separen cuando recortes el margen casi a ras. Además, en lugar de clavar la aguja en la esquina y girar **90 grados** de un solo golpe, aplica la técnica de camisería profesional: clava la aguja en el punto de esquina, levanta el prensatelas, gira la tela solo **45 grados**, da **1 o 2 puntadas cortas en diagonal** (creando un microchaflán de apenas **1.5 mm**) y vuelve a girar los **45 grados** restantes para bajar por el otro lado. Ese diminuto puente diagonal invisible por fuera deja el espacio exacto en el interior del vértice para alojar el pliegue de la tela al voltear, especialmente si combinas los ajustes de nuestra [tabla resumen universal de combinación de tela, aguja, hilo y puntada](/telas-hilos-y-puntadas/tabla-resumen-universal-de-combinacion-tela-aguja-hilo-puntada-y-prensatelas/) con la [guía para elegir entre hilo 100 % poliéster, algodón o nylon](/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/)."
+    },
+    {
+      "type": "h2",
+      "text": "Distancia de corte al vértice y técnica de vaciado según el tejido"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: cortar esquinas en diagonal antes de dar la vuelta",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de tejido",
+        "Largo de puntada en esquina",
+        "Puntadas en chaflán (45°)",
+        "Distancia del corte al vértice",
+        "Rebaje lateral en bisel (Tapering)"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Popelina, batista o camisería tupida",
+          "1.5 mm en los últimos 2.5 cm",
+          "1 puntada diagonal corta",
+          "1.5 mm a 2.0 mm del hilo",
+          "Biseo de ambos lados a 30° en los últimos 3 cm"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Algodón medio, gabardina o pretinas",
+          "1.6 mm - 1.8 mm",
+          "1 a 2 puntadas diagonales",
+          "2.0 mm a 2.5 mm del hilo",
+          "Biseo lateral + escalonado de capas (4 mm y 6 mm)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Lino, pana o loneta que deshilacha fácil",
+          "1.8 mm (doble pasada en esquina)",
+          "2 puntadas diagonales",
+          "3.0 mm a 3.5 mm del hilo",
+          "Biseo lateral suave sin apurar el vértice"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Tejidos gruesos de abrigo o tapicería",
+          "2.0 mm",
+          "2 puntadas diagonales (3 mm)",
+          "3.0 mm del hilo",
+          "Vaciado de entretela al ras + biseo amplio a 45°"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre cortar esquinas en diagonal antes de dar la vuelta",
-      "text": "Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Margen de seguridad al cortar esquinas en diagonal según la densidad de la tela"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar cortar esquinas en diagonal antes de dar la vuelta en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a paso sobre cómo cortar esquinas en diagonal antes de dar la vuelta y perfilar la punta"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Cose la esquina con puntada de 1.5 mm y chaflán de 1 puntada",
+          "text": "Al acercarte a los últimos 2 cm del ángulo recto, baja el largo de puntada a 1.5 mm, haz el giro en dos tiempos de 45 grados dando una puntada diagonal en el pico y continúa otros 2 cm con puntada corta antes de volver a 2.5 mm."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Corta la punta en diagonal a 45 grados dejando 2 mm de tela intacta",
+          "text": "Con tijeras afiladas, realiza un primer corte transversal a 45 grados frente al vértice de la costura, pasando exactamente a 2 mm de la puntada diagonal (o a 3 mm si la tela es de trama suelta como el lino)."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Biselar los dos márgenes laterales hacia la punta (doble corte en flecha)",
+          "text": "Si solo cortas la punta a 45°, al voltear seguirán chocando los dos costados anchos del margen. Desde 3 cm antes de la esquina, haz dos cortes oblicuos adicionales afinando ambos márgenes laterales hacia el vértice hasta que la esquina parezca la punta estrecha de un lápiz."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Plancha los márgenes doblados antes de voltear y perfila con plegadera",
+          "text": "Antes de dar la vuelta, dobla con los dedos (o con la punta de la plancha) ambos márgenes de costura hacia adentro sobre la línea de hilo; sujétalos con el pulgar mientras volteas la pieza y termina de asentar el ángulo con un sacapuntas de madera o hueso sin forzar el hilo."
         }
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Jamás introduzcas la punta metálica de unas tijeras ni un destornillador dentro de una esquina recién volteada: el filo interior cortará la hebra del vértice desde dentro sin que lo veas. Usa siempre una **plegadera de bambú o hueso con punta redondeada (Point Turner)** o un palillo de madera cuya punta hayas lijado ligeramente; si falta sacar el último milímetro de un cuello camisero, pellizca suavemente el pliegue exterior con la punta de una aguja fina por fuera, tirando solo del doblez de tela sin tirar del hilo de costura.",
+      "title": "Por qué nunca debes empujar la esquina con la punta de la tijera ni con un alfiler por fuera"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando cortar esquinas en diagonal antes de dar la vuelta en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Quieres saber qué máquinas de coser permiten detener la aguja siempre abajo automáticamente para girar en las esquinas sin que se mueva la tela? Consulta a nuestro Asesor IA o revisa la disponibilidad en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre cortar esquinas en diagonal antes de dar la vuelta?",
-      "a": "Elimina el bulto de tela sobrante dentro de la punta para que, al empujar con un palillo de madera romo, la esquina quede definida al 100 %. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cómo evito que la esquina se abra y salgan hilos sueltos en telas que se deshilachan mucho como el lino?",
+      "a": "En lugar de coser una esquina rígida de 90 grados, da 1 o 2 puntadas diagonales en chaflán con largo de 1.5 mm y pasa una segunda línea de costura de refuerzo justo encima de los últimos 2 cm del ángulo. Luego corta dejando 3 mm de margen y, si es necesario, aplica una microgota de sellador antideshilachado (Fray Check) en la punta antes de voltear."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo funciona el truco de meter un hilo doblado dentro de la esquina mientras la coses?",
+      "a": "Es un truco clásico de camisería: justo al dar la puntada en el vértice de la esquina del cuello, introduces un hilo fuerte doblado entre las dos capas de tela (por dentro), das la puntada que lo atrapa y giras dejando las dos colas del hilo saliendo hacia afuera. Al voltear el cuello, tiras suavemente de ese hilo guía para que arrastre la punta hacia afuera y luego sacas la hebra tirando de un extremo."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué no basta con un solo corte a 45 grados y hay que biselar también los dos lados?",
+      "a": "Al cortar solo a 45 grados formas dos nuevas esquinas laterales en el margen de costura que, cuando das la vuelta a la prenda, se doblan hacia el centro y se montan una sobre otra justo detrás del pico. El doble bisel lateral (tapering) elimina esos hombros sobrantes para que las capas queden planas."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/que-es-el-pespunte-de-asentamiento-understitching-para-que-el-forro-no-se-asome/",
-    "/telas-hilos-y-puntadas/como-coser-esquinas-en-curva-y-hacer-piquetes-en-v-antes-de-dar-la-vuelta/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/como-evitar-que-el-hilo-oscuro-destina-o-manche-pero-mantenga-firmeza/",
+    "/telas-hilos-y-puntadas/tabla-resumen-universal-de-combinacion-tela-aguja-hilo-puntada-y-prensatelas/",
+    "/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/",
+    "/telas-hilos-y-puntadas/que-es-el-hilo-de-hilvanar-y-por-que-nunca-debes-usarlo-para-coser-a-maquina/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-recortar-las-esquinas-en-diagonal-a-2-mm-del-vertice-antes-de-voltear.webp"
 }

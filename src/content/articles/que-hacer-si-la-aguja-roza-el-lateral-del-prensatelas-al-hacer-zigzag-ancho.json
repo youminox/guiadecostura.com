@@ -4,161 +4,116 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/que-hacer-si-la-aguja-roza-el-lateral-del-prensatelas-al-hacer-zigzag-ancho/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "aguja choca con el prensatelas en zigzag",
   "title": "Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto",
-  "seoTitle": "Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto | Guía de Costura",
-  "metaDescription": "Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto: Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina.",
-  "quickAnswer": "Sobre aguja choca con el prensatelas en zigzag: Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto | guiadecostura.com",
+  "metaDescription": "¿La aguja choca con el prensatelas en zigzag ancho de 6 o 7 mm? Descubre cómo verificar la ranura del pie J/A, alinear el soporte y evitar agujas rotas.",
+  "excerpt": "Diagnóstico mecánico para evitar que la aguja golpee el borde del prensatelas al coser en zigzag máximo: compatibilidad de ranuras de 5 mm frente a 7 mm, centrado de caña baja y prueba manual con volante.",
+  "quickAnswer": "Si la **aguja choca con el prensatelas en zigzag** al seleccionar el ancho máximo (**6.0 o 7.0 mm**), la causa principal es tener montado un prensatelas de ranura estrecha (**5 mm**, de cierres o de puntada recta) en lugar del **pie universal J o A** de boca ancha. También ocurre si la aguja **130/705 H** está ligeramente doblada o si el tornillo del soporte de caña baja se giró, descentrando la ranura respecto a la placa.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Three-quarter editorial angle from slightly above on a bright worktable (50mm lens): Home sewing tutorial illustrating Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto: Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto' (aguja choca con el prensatelas en zigzag) for guiadecostura.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Aguja Toca el Prensatelas en el Ancho Máximo (6 o 7 mm) y Cómo Comprobar que el Prensatelas Sea el Correcto"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **aguja choca con el prensatelas en zigzag** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Seleccionas una puntada de sobrehilado o llevas el dial de ancho de zigzag al máximo para rematar el borde de una cortina, pisas el pedal y escuchas un chasquido metálico seco: la punta de la aguja golpea el borde interior del prensatelas o se parte al instante. Cuando la **aguja choca con el prensatelas en zigzag**, el problema rara vez es un defecto de fábrica del motor; en más del **90 % de los casos** se debe a una incompatibilidad geométrica entre la abertura horizontal del pie instalado y la oscilación lateral máxima de la barra de aguja (**6.0 mm** en la **Singer Heavy Duty 4423** o **7.0 mm** en la **Brother CS7000X**). Para evitar que una esquirla dañe la pista del garfio, revisa las [5 razones por las que se rompe la aguja de tu máquina de coser](/ajuste-de-tension-y-solucion-de-problemas/por-que-se-rompe-la-aguja-de-la-maquina-de-coser-causas-principales/) antes de volver a encenderla."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: aguja choca con el prensatelas en zigzag"
+      "text": "Diferencia de abertura entre prensatelas de 5 mm y 7 mm y códigos de letra"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **aguja choca con el prensatelas en zigzag**:"
+      "text": "Aunque dos prensatelas de enganche rápido (**Snap-On de caña baja**) parezcan idénticos por fuera y encajen en el mismo pasador transversal, la ventana ovalada por donde baja la aguja varía según la gama de la máquina. Un modelo mecánico clásico como la **Janome 2212** o la **Brother XM2701** tiene una amplitud máxima de **5.0 mm**, mientras que la **Brother CS7000X** desplaza la barra **3.5 mm hacia cada lado (7.0 mm totales)**. Si montas un prensatelas genérico de **5 mm** —o si olvidas puesto el pie de cierres **I**, el de ojales **A** o uno de puntada recta de **1/4 de pulgada**— y configuras un ancho de **6.5 o 7.0 mm**, la aguja impactará directamente contra el acero. También puede ocurrir tras forzar tejidos pesados: comprueba [por qué salta puntadas al cruzar el dobladillo grueso de un jean](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-salta-puntadas-al-coser-jeans-o-costuras-gruesas/) y descarta un desajuste mayor revisando [cómo saber si tu máquina está fuera de tiempo o solo es la aguja](/ajuste-de-tension-y-solucion-de-problemas/como-saber-si-tu-maquina-de-coser-esta-fuera-de-tiempo-timing-o-solo-es-la-aguja/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: aguja choca con el prensatelas en zigzag",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Modelo de máquina",
+        "Ancho máximo de zigzag",
+        "Prensatelas universal correcto",
+        "Abertura mínima de ranura"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Brother CS7000X",
+          "7.0 mm (ajustable en LCD)",
+          "Pie en zigzag letra J (7 mm)",
+          "7.5 mm de luz interior"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Singer Heavy Duty 4423 / 4452",
+          "6.0 mm (dial superior)",
+          "Pie multiusos estándar (All-Purpose)",
+          "6.5 mm de luz interior"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Brother XM2701 / ST371HD",
+          "5.0 mm a 6.0 mm según serie",
+          "Pie en zigzag letra J correspondiente",
+          "5.5 a 6.5 mm de luz interior"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Janome 2212",
+          "5.0 mm (dial mecánico)",
+          "Pie universal metálico letra A",
+          "5.5 mm de luz interior"
         ]
-      ]
+      ],
+      "caption": "Ancho máximo de oscilación de aguja y prensatelas universal requerido por modelo"
+    },
+    {
+      "type": "h2",
+      "text": "Precaución crítica al usar agujas gemelas o pies de sobrehilado con lengüeta central"
     },
     {
       "type": "callout",
       "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre aguja choca con el prensatelas en zigzag",
-      "text": "Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      "text": "Dos errores garantizan la colisión inmediata en zigzag: primero, usar una **aguja doble (Twin Needle)** sin reducir el ancho de puntada (con una aguja gemela de **4.0 mm de separación** en una máquina de **7.0 mm**, el ancho jamás debe superar los **2.5 a 3.0 mm**). Segundo, elegir un ancho menor a **5.0 mm** cuando tienes instalado el **prensatelas de sobrehilado letra G**, ya que la aguja caerá encima del pasador metálico central de la suela.",
+      "title": "Cuidado con el pin central del prensatelas G y las agujas dobles"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar aguja choca con el prensatelas en zigzag en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando aguja choca con el prensatelas en zigzag en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Lista de verificación mecánica para centrar el prensatelas y evitar roces laterales"
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "Verifica el código grabado en el metal del pie: para zigzag de 6 o 7 mm debes tener instalado exclusivamente el prensatelas universal letra J (en Brother) o letra A / All-Purpose (en Janome y Singer) con ranura ancha despejada.",
+        "Comprueba la rectitud de la aguja sistema 130/705 H sobre una mesa de vidrio: una desviación lateral de apenas 0.4 mm en una aguja fina 75/11 u 80/12 basta para que roce la pared izquierda del pie en el límite de 7.0 mm.",
+        "Alinea el soporte portaprensatelas (Low Shank): afloja media vuelta el tornillo lateral de la barra con el destornillador de disco, endereza el soporte para que la ranura quede 100 % paralela al hueco de la placa de aguja y vuelve a apretar con firmeza.",
+        "Haz siempre la prueba de giro manual en seco: antes de pisar el pedal en ancho máximo, gira el volante hacia ti una vuelta completa (360°) verificando visualmente que la aguja libre tanto el extremo izquierdo como el derecho con al menos 0.5 mm de margen."
       ]
     },
     {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "type": "cta",
+      "text": "¿Necesitas reponer el prensatelas original letra J de 7 mm o un paquete de agujas universales 130/705 H sin rebabas? Pregunta a nuestro Asesor IA o comprueba la disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre aguja choca con el prensatelas en zigzag?",
-      "a": "Algunos prensatelas genéricos de caña baja tienen una abertura de solo 5 mm; para zigzag de 7 mm usa siempre el prensatelas J original de tu máquina. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué la aguja solo rozaba el lado izquierdo del prensatelas y dejó de hacerlo al cambiarla?",
+      "a": "Porque al retirar la aguja vieja y subir la nueva hasta el tope del sujetador corregiste una desviación milimétrica o eliminaste una curvatura invisible en la caña. Las agujas finas (70/10 o 80/12) se arquean fácilmente al tirar de la tela hacia un lado y rozan el metal al llegar a los 6 o 7 mm de amplitud."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Puedo usar un kit de prensatelas genéricos de 5 mm en una Brother CS7000X de 7 mm?",
+      "a": "No para puntadas anchas. Si instalas un kit genérico con ventana de 5 mm en una máquina de 7 mm como la Brother CS7000X, deberás limitar manualmente el ancho en la pantalla LCD a 4.5 mm como máximo; de lo contrario, la barra desplazará la aguja directamente contra el metal del pie."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué debo revisar si la aguja chocó fuerte contra el prensatelas y se partió la punta?",
+      "a": "Desmonta de inmediato la aguja rota y revisa con la yema del dedo el borde interior del prensatelas y el orificio de la placa de aguja. Si el impacto dejó una muesca o rebaba cortante, líjala suavemente con lija al agua de grano 600 o 1000 para que no deshilache ni corte el hilo superior al coser."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-afloja-solo-el-tornillo-de-la-aguja-o-del-prensatelas-con-la-vibracion/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-elastica-queda-estirada-y-deformada-despues-de-coserla/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-salta-puntadas-al-coser-jeans-o-costuras-gruesas/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-rompe-la-aguja-de-la-maquina-de-coser-causas-principales/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-de-coser-frunce-o-arruga-la-tela-al-hacer-puntada-recta/",
+    "/ajuste-de-tension-y-solucion-de-problemas/como-saber-si-tu-maquina-de-coser-esta-fuera-de-tiempo-timing-o-solo-es-la-aguja/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/que-hacer-si-la-aguja-roza-el-lateral-del-prensatelas-al-hacer-zigzag-ancho.webp"
 }

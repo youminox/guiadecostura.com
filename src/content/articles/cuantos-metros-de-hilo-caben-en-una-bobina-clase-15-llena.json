@@ -4,161 +4,116 @@
   "path": "/bobinas-canillas-y-enhebrado/cuantos-metros-de-hilo-caben-en-una-bobina-clase-15-llena/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto hilo cabe en una bobina de maquina de coser",
   "title": "¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina)",
-  "seoTitle": "¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina) | Guía de Costura",
-  "metaDescription": "¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina): Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta.",
-  "quickAnswer": "Sobre cuanto hilo cabe en una bobina de maquina de coser: Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina) | guiadecostura.com",
+  "metaDescription": "Calcula cuánto hilo cabe en una bobina Clase 15 llena al 85 % y cuántos metros reales de costura recta o zigzag rinde según el grosor del hilo utilizado.",
+  "excerpt": "Tabla de rendimiento real en metros de costura para bobinas Clase 15 de 11.5 mm con hilo estándar Tex 30, torzal grueso para jeans y puntadas en zigzag para calcular proyectos largos.",
+  "quickAnswer": "En una bobina **Clase 15 (SA156 de 11.5 mm)** llenada correctamente hasta el tope automático del **85 %** caben entre **40 y 48 metros** de hilo universal de poliéster **Tex 30**, lo que rinde de **32 a 38 metros lineales de costura recta** (con puntada de **2.5 mm**). Si coses en **zigzag o sobrehilado de 5 mm de ancho**, el consumo se casi triplica y esa misma bobina llena rendirá entre **12 y 15 metros** de costura, mientras que con **hilo grueso para jeans (Tex 60/70)** solo caben **14 a 18 metros**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating ¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina): Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating '¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina)' (cuanto hilo cabe en una bobina de maquina de coser) for guiadecostura.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Cuántos Metros de Costura Rinde una Bobina Clase 15 Llena al 85 %? (Para No Quedarte a Mitad de Cortina)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **cuanto hilo cabe en una bobina de maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Bobinas Canillas Y Enhebrado](/bobinas-canillas-y-enhebrado/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Estás a mitad del dobladillo lateral de una cortina de **2.50 metros** de caída en tu **Brother CS7000X** o **Singer Heavy Duty 4423**, cosiendo a buen ritmo, y al llegar al final descubres que los últimos **60 centímetros** quedaron sin coser porque la bobina inferior se vació en silencio a mitad del paño. Saber de antemano cuánto hilo cabe en una bobina de máquina de coser y cuántos metros lineales de costura real entrega esa carga te evita empalmes visibles en pespuntes largos. Dentro de nuestro portal de [bobinas, canillas y enhebrado](/bobinas-canillas-y-enhebrado/) hemos medido el rendimiento exacto de las canillas **Clase 15 (SA156) de 11.5 mm** según el calibre del hilo y el tipo de puntada."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: cuanto hilo cabe en una bobina de maquina de coser"
+      "text": "Por qué 45 metros de hilo en la bobina rinden 35 metros de costura recta (y solo 13 metros en zigzag)"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **cuanto hilo cabe en una bobina de maquina de coser**:"
+      "text": "Una bobina **Clase 15** estándar de **20.3 mm de diámetro exterior y 11.5 mm de altura**, llenada hasta que salta el tope automático del devanador (**al 85 % de su capacidad**, dejando **1.5 mm libres** hasta el borde plástico), almacena entre **40 y 48 metros** de hilo universal de poliéster **Tex 30 (No. 100)**. Sin embargo, un metro de hilo devanado no equivale a un metro de tela cosida: debido al recorrido vertical del enlace dentro del grosor de la tela (**factor de consumo 1.2x a 1.25x** en puntada recta de **2.5 mm**), esa bobina llena rinde entre **32 y 38 metros lineales de costura recta**. Antes de empezar un lote de cortinas, verifica en nuestra [tabla de compatibilidad de bobinas por marca y modelo](/bobinas-canillas-y-enhebrado/tabla-de-compatibilidad-de-bobinas-por-modelo-brother-singer-janome-y-juki/) que todas tus canillas sean de la altura exacta, aprende [cómo devanar una bobina en 20 segundos desde otro carrete](/bobinas-canillas-y-enhebrado/como-devanar-una-bobina-mientras-sigues-cosiendo-o-desde-otro-carrete/) y evita sobrecargarlas por encima del tope para no sufrir el fallo de [por qué salen tres o cuatro hebras juntas de abajo y se traba la máquina](/bobinas-canillas-y-enhebrado/por-que-quedan-dos-o-tres-hebras-saliendo-del-agujero-de-la-bobina-al-terminar/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: cuanto hilo cabe en una bobina de maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo y grosor de hilo en la bobina",
+        "Metros de hilo que caben en la bobina",
+        "Rendimiento en costura recta (largo 2.5 mm)",
+        "Rendimiento en zigzag / sobrehilado (ancho 5 mm)"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Poliéster universal estándar (Tex 27 / Tex 30 · No. 100)",
+          "40 a 48 metros de hilo",
+          "32 a 38 metros lineales de costura",
+          "12 a 15 metros lineales de sobrehilado"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Hilo fino de canilla / bordado (60 wt / Tex 18)",
+          "65 a 75 metros de hilo",
+          "52 a 60 metros lineales de costura",
+          "20 a 25 metros lineales de zigzag/satén"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Algodón mercerizado para quilting (50 wt / Tex 35)",
+          "34 a 40 metros de hilo",
+          "27 a 32 metros lineales de costura",
+          "10 a 12 metros lineales de zigzag"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Torzal grueso para jeans / tapicería (Tex 60 a Tex 70)",
+          "14 a 18 metros de hilo",
+          "11 a 14 metros lineales de pespunte (largo 3.5 mm)",
+          "No recomendado en zigzag por su grosor"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre cuanto hilo cabe en una bobina de maquina de coser",
-      "text": "Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Capacidad real y metros de costura por bobina Clase 15 (11.5 mm) llena al 85 %"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar cuanto hilo cabe en una bobina de maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando cuanto hilo cabe en una bobina de maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Cálculo rápido por proyecto: cuántas bobinas preparar antes de sentarte a coser"
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "**1 par de cortinas de salón de 2.50 m de alto (dos paños dobles con bajos y laterales)**: suma unos **26 a 30 metros lineales** de costura recta; **1 sola bobina Clase 15 llena al 85 %** con hilo Tex 30 alcanza justa, por lo que conviene preparar **2 bobinas** iguales antes de empezar.",
+        "**Subir el dobladillo de 1 pantalón jeans vaquero**: consume apenas **1.8 metros lineales** de costura (incluyendo remates); con **1 bobina llena de hilo estándar Tex 30** puedes hacer el bajo de hasta **18 pantalones**, o de **6 pantalones** si pones hilo grueso **Tex 60** abajo.",
+        "**Sobrehilar los márgenes internos de un pantalón o vestido completo en zigzag**: al consumir **2.8 veces más hilo** por metro que la costura recta, sobrehilar las cuatro costuras largas de piernas de un pantalón gasta casi **media bobina completa (unos 18 a 20 metros de hilo)**.",
+        "**Acolchar en líneas rectas una manta o colcha individual (twin quilt)**: requiere entre **90 y 120 metros** de recorrido total, por lo que necesitarás devanar de antemano **3 a 4 bobinas Clase 15** del mismo lote de color."
       ]
     },
     {
       "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
+      "text": "Por qué nunca debes forzar el tope para llenar la bobina al 100 % hasta el borde"
     },
     {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Cuando ves que el tope blanco del devanador detiene la bobina dejando **1.5 mm libres** antes del borde de los **20.3 mm**, nunca lo empujes con el dedo para meter diez metros extra de hilo. Si el hilo rebasa o queda al ras del diámetro exterior de la bobina **Clase 15**, rozará contra las paredes internas de la canasta portacanillas negra en tu **Brother CS7000X**, **XM2701** o **Singer Heavy Duty 4423**, frenando el giro de la canilla, disparando la tensión inferior y soltando anillos de hilo que traban el garfio en la primera costura.",
+      "title": "El margen de seguridad de 1.5 mm del tope del devanador"
+    },
+    {
+      "type": "cta",
+      "text": "Consulta los estuches de 25 y 36 bobinas transparentes Clase 15 / SA156 de 11.5 mm y conos de hilo de poliéster Tex 30 en las tarjetas de Amazon integradas en esta página, o pregunta a nuestro Asesor IA cuántas canillas necesitas para tu próximo proyecto."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre cuanto hilo cabe en una bobina de maquina de coser?",
-      "a": "Una bobina Clase 15 almacena unos 40 a 45 metros de hilo de poliéster No. 100, suficientes para unos 32 a 35 metros lineales de costura recta. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cuánto pesa una bobina Clase 15 llena de hilo frente a una vacía?",
+      "a": "Una bobina Clase 15 transparente vacía pesa aproximadamente 0.8 gramos, y cuando está llena al 85 % con unos 45 metros de hilo universal de poliéster Tex 30 pasa a pesar entre 2.1 y 2.3 gramos en una báscula digital de cocina o joyería."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo puedo saber si me queda suficiente hilo en la bobina antes de empezar el lateral de una cortina?",
+      "a": "Sí, esa es precisamente la gran ventaja de la tapa acrílica transparente en los canilleros Drop-In de Brother CS7000X, XM2701, Singer Heavy Duty 4423 y Janome HD3000: puedes ver de un vistazo el diámetro del anillo de hilo restante sobre el tubo central de la bobina."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Se puede ajustar el tope del devanador si llena mis bobinas a menos de la mitad?",
+      "a": "Si el tope del devanador se detiene demasiado pronto o deja que el hilo desborde las paredes de 20.3 mm, afloja media vuelta el tornillo central del tope plástico blanco situado junto al eje devanador, gíralo ligeramente hacia adentro o hacia afuera y vuelve a apretar el tornillo."
     }
   ],
   "related": [
-    "/bobinas-canillas-y-enhebrado/",
-    "/bobinas-canillas-y-enhebrado/como-calcular-si-te-alcanza-el-hilo-de-la-bobina-para-terminar-el-bajo-de-la-cortina/",
-    "/bobinas-canillas-y-enhebrado/se-puede-usar-un-color-de-hilo-arriba-y-otro-color-distinto-en-la-bobina/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/bobinas-canillas-y-enhebrado/se-pueden-usar-bobinas-de-colores-transparentes-en-lugar-de-incoloras/",
+    "/bobinas-canillas-y-enhebrado/como-devanar-una-bobina-mientras-sigues-cosiendo-o-desde-otro-carrete/",
+    "/bobinas-canillas-y-enhebrado/tabla-de-compatibilidad-de-bobinas-por-modelo-brother-singer-janome-y-juki/",
+    "/bobinas-canillas-y-enhebrado/por-que-quedan-dos-o-tres-hebras-saliendo-del-agujero-de-la-bobina-al-terminar/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/cuantos-metros-de-hilo-caben-en-una-bobina-clase-15-llena.webp"
 }

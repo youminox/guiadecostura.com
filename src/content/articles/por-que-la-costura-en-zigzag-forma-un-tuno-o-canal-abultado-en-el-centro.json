@@ -4,161 +4,128 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-costura-en-zigzag-forma-un-tuno-o-canal-abultado-en-el-centro/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "puntada zigzag arruga el borde de la tela",
   "title": "Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias",
-  "seoTitle": "Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias | Guía de Costura",
-  "metaDescription": "Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias: La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central.",
-  "quickAnswer": "Sobre puntada zigzag arruga el borde de la tela: La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias | guiadecostura.com",
+  "metaDescription": "Soluciona el efecto túnel cuando la puntada zigzag arruga el borde de la tela: ajuste exacto de tensión, ancho de zigzag y uso del prensatelas G con guía.",
+  "excerpt": "Aprende a evitar que el sobrehilado en zigzag enrolle las telas finas y medias calibrando la tensión entre 2.5 y 3, eligiendo el ancho adecuado y empleando el prensatelas de sobrehilado con lengüeta.",
+  "quickAnswer": "Cuando la puntada zigzag arruga el borde de la tela formando un túnel abultado, la tensión del hilo superior está demasiado alta para el grosor del tejido. Para eliminarlo de inmediato, baja la rueda de tensión superior a **2.5 o 3.0**, reduce el ancho del zigzag a **3.0–3.5 mm** (o activa el **zigzag de 3 puntos**) y utiliza el **prensatelas de sobrehilado letra G** con lengüeta metálica central.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): Home sewing tutorial illustrating Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias: La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias' (puntada zigzag arruga el borde de la tela) for guiadecostura.com, featuring equipment in olive sage green with anodized silver accents, in a clean modern garage or studio corner with slate flooring, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Eliminar el Efecto 'Túnel' (Borde Enrollado) al Hacer Zigzag en Telas Finas y Medias"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **puntada zigzag arruga el borde de la tela** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Estás rematando el canto crudo de una blusa de popelina o viscosa para evitar que se deshilache, seleccionas el zigzag estándar y, tras avanzar apenas **10 cm**, notas que la puntada zigzag arruga el borde de la tela formando un cordón cilíndrico rígido. Este fenómeno, conocido en confección como **efecto túnel**, ocurre cuando la fuerza horizontal del hilo supera la resistencia estructural de la trama al oscilar la aguja de izquierda a derecha. A diferencia de una costura recta, en el zigzag el punto de amarre se desplaza lateralmente entre **3.5 mm y 5.0 mm**, por lo que mantener la configuración de fábrica estrangula las fibras hacia el eje central; un fallo muy fácil de corregir aplicando los principios de nuestro [centro de ajuste de tensión y solución de problemas](/ajuste-de-tension-y-solucion-de-problemas/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: puntada zigzag arruga el borde de la tela"
+      "text": "Por qué la tracción lateral del zigzag comprime las telas ligeras y cómo calibrar el dial"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **puntada zigzag arruga el borde de la tela**:"
+      "text": "En máquinas domésticas como la **Brother CS7000X**, la **Brother XM2701** o la **Janome 2212**, la rueda de tensión superior viene preajustada en el nivel **4.0** para equilibrar costuras rectas sobre dos capas de algodón medio. Sin embargo, cuando sobrehilas el borde de una sola capa o de un tejido fino de menos de **110 g/m²**, el hilo superior recorre una diagonal más larga y tira de los extremos de cada picada hacia adentro. Para eliminar el canal abultado, debes reducir la tensión superior a un rango entre **2.5 y 3.0**, permitiendo que el hilo abrace el canto sin fruncirlo. Asimismo, conviene verificar que el canillero inferior fluya sin trabas mecánicas —evitando atascos como cuando [la cesta negra del canillero Drop-In se salta su tope metálico](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-cesta-negra-portabobinas-se-sale-de-su-tope-y-gira-loca/)— y asegurarse de que la aguja sistema **130/705 H** calibre **70/10 o 75/11** esté firmemente sujeta revisando [cómo apretar el tornillo de la aguja con el destornillador de disco](/ajuste-de-tension-y-solucion-de-problemas/por-que-se-afloja-solo-el-tornillo-de-la-aguja-o-del-prensatelas-con-la-vibracion/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: puntada zigzag arruga el borde de la tela",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de tejido",
+        "Tipo de puntada ideal",
+        "Ancho (mm) / Largo (mm)",
+        "Tensión superior y aguja"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Gasa, chifón o seda fina (< 80 g/m²)",
+          "Zigzag de 3 puntos (tricot) o con papel de seda",
+          "2.5 mm / 1.5 mm",
+          "Nivel 2.0 - 2.5 | Aguja 65/9 o 70/10 Microtex"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Popelina, viscosa o camisero (90 - 130 g/m²)",
+          "Zigzag estándar con prensatelas G de sobrehilado",
+          "3.5 mm / 2.0 mm",
+          "Nivel 2.5 - 3.0 | Aguja 75/11 Universal"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Algodón medio o lino ligero (140 - 190 g/m²)",
+          "Zigzag estándar o puntada de sobrehilado elástica",
+          "4.0 a 4.5 mm / 2.0 a 2.5 mm",
+          "Nivel 3.0 - 3.5 | Aguja 80/12 Universal"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Punto jersey o camiseta fina",
+          "Zigzag tricot de 3 pasos o sobrehilado abierto",
+          "3.5 mm / 1.5 mm",
+          "Nivel 2.5 - 3.0 | Aguja 75/11 Punta de Bola (2045)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre puntada zigzag arruga el borde de la tela",
-      "text": "La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Parámetros recomendados de zigzag y sobrehilado según el gramaje de la tela"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar puntada zigzag arruga el borde de la tela en tu máquina de coser"
+      "text": "El secreto del prensatelas de sobrehilado (letra G) y la alternativa del zigzag de tres puntos"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si tu máquina incluye un juego de accesorios como los **10 prensatelas de la Brother CS7000X** o los **6 prensatelas de la Brother XM2701**, busca el pie de sobrehilado marcado con la **letra G**. Este prensatelas incorpora una guía negra lateral y un diminuto alambre o **lengüeta metálica central** sobre la cual se forma la lazada del zigzag. El hilo queda apoyado sobre esa barrita de acero mientras la tela avanza hacia atrás; al deslizarse fuera del alambre, la hebra conserva exactamente la holgura necesaria para quedar plana sobre el borde cortado. Recuerda usar siempre un ancho de zigzag de al menos **3.5 mm a 5.0 mm** con este pie para que la aguja salte limpiamente de un lado al otro del alambre central sin golpearlo.",
+      "title": "Por qué la lengüeta metálica del prensatelas G impide que el borde se enrolle"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso para sobrehilar cantos finos sin abultamientos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Cambia al zigzag de 3 puntos (puntada elástica tricot) en telas rebeldes",
+          "text": "En lugar de dar un solo salto ancho de izquierda a derecha que encoge el tejido, el zigzag de tres pasos cose tres micro-puntadas rectas de **1.0 a 1.5 mm** en cada diagonal, manteniendo la tela extendida horizontalmente."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Reduce la tensión superior y acorta la excursión lateral",
+          "text": "Baja el dial de tensión a **2.5 o 3.0** y ajusta un ancho moderado de **3.0 a 3.5 mm** con un largo de **2.0 mm**. Un zigzag excesivamente ancho (**6.0 mm**) sobre tela delgada siempre arrastrará exceso de material al centro."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Alinea el filo de la tela con la caída derecha de la aguja",
+          "text": "Guía el tejido de modo que la picada izquierda perfore la tela a **3 mm** del canto y la picada derecha caiga justo en el aire, rozando el borde exterior para encapsular los hilos sueltos sin doblar la tela."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Usa tiras de papel de seda o estabilizador soluble en gasas extremas",
+          "text": "Si coses chifón o tul, coloca una tira de papel tisú de **2 cm** de ancho debajo del borde, cose el zigzag atravesando tela y papel con aguja **70/10**, y rasga suavemente el papel al terminar."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando puntada zigzag arruga el borde de la tela en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Tienes dudas sobre qué prensatelas de sobrehilado o juego de agujas finas 130/705 H encaja en tu máquina? Consulta a nuestro Asesor IA o revisa las especificaciones y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre puntada zigzag arruga el borde de la tela?",
-      "a": "La tensión superior está apretando los lados del zigzag: baja la rueda de tensión a 2.5 o 3 o coloca el prensatelas de sobrehilado G con barra central. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué mi máquina hace el zigzag plano en tela doble pero forma un túnel en una sola capa?",
+      "a": "Porque siempre debes probar y sobrehilar las condiciones reales de la prenda. Una sola capa de tela fina tiene la mitad de rigidez estructural que dos capas juntas; al bajar la tensión superior a 2.5 o 3.0 y usar el prensatelas G con guía central, compensas esa falta de cuerpo y evitas que el canto se enrolle."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Qué diferencia hay entre hacer zigzag en el borde con el prensatelas normal J y el prensatelas G?",
+      "a": "El prensatelas estándar letra J sirve para zigzag general en medio de la tela, pero carece del pasador metálico elevado en el borde derecho. El prensatelas G retiene el hilo sobre su lengüeta central durante cada oscilación, impidiendo físicamente que la hebra estrangule el margen de costura en telas livianas."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Subir el largo de puntada a 3.5 mm ayuda a quitar el efecto túnel del zigzag?",
+      "a": "No conviene subirlo de 2.5 mm. Aunque parezca que espaciar las puntadas reduce la presión, un largo de 3.5 o 4.0 mm deja tramos diagonales muy sueltos que no sujetan las hebras del borde y permiten que la tela se deshilache en el primer lavado. Mantén el largo entre 1.5 y 2.0 mm y corrige el túnel bajando la tensión."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-puntada-queda-floja-y-se-abre-al-separar-las-dos-telas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-el-pedal-hace-zumbido-pero-la-maquina-no-arranca/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-cesta-negra-portabobinas-se-sale-de-su-tope-y-gira-loca/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-abre-la-costura-de-la-entrepierna-del-pantalon-al-sentarse/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-afloja-solo-el-tornillo-de-la-aguja-o-del-prensatelas-con-la-vibracion/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-parpadea-el-simbolo-de-bobina-o-prensatelas-en-la-pantalla-lcd/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-la-costura-en-zigzag-forma-un-tuno-o-canal-abultado-en-el-centro.webp"
 }

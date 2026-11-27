@@ -4,161 +4,120 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/por-que-las-dos-capas-de-una-cortina-o-pantalon-terminan-desniveladas-al-final/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que una tela queda mas larga que otra al coser",
   "title": "Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm",
-  "seoTitle": "Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm | Guía de Costura",
-  "metaDescription": "Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm: Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot.",
-  "quickAnswer": "Sobre por que una tela queda mas larga que otra al coser: Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm | guiadecostura.com",
+  "metaDescription": "Descubre por qué una tela queda más larga que otra al coser cortinas o pantalones y cómo eliminar el desfase con doble arrastre y presión del prensatelas.",
+  "excerpt": "Analizamos la física del arrastre diferencial que desfasa hasta 3 cm las capas de tus cortinas o pantalones y cómo corregirlo con prensatelas Walking Foot, largo de puntada y alfileres.",
+  "quickAnswer": "Una tela queda más larga que otra al coser porque los dientes metálicos arrastran con firmeza la capa inferior mientras la suela del prensatelas frena por fricción la capa superior. En una cortina de **2.50 metros**, un retraso de apenas **0.03 mm por puntada** acumula hasta **3 cm de desnivel** final. Se corrige instalando un **prensatelas de doble arrastre (Walking Foot)** o alargando la puntada a **3.0 mm**.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm: Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm' (por que una tela queda mas larga que otra al coser) for guiadecostura.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Al Empezar las Dos Telas Miden Igual pero al Llegar al Final de la Cortina Una Sobra 3 cm"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **por que una tela queda mas larga que otra al coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cortas dos paños de cortina o las dos mitades de la pernera de un pantalón midiendo con cinta métrica hasta el último milímetro; las alineas perfectamente en la parte superior, bajas el prensatelas y empiezas a coser un pespunte recto. Sin embargo, cuando estás a **30 cm del borde inferior**, descubres con frustración que la capa de arriba sobresale entre **2 cm y 3.5 cm** respecto a la capa de abajo, formando una bolsa diagonal que arruina la caída del paño (un defecto estrechamente ligado a [cómo solucionar una cortina cuyo dobladillo lateral tira hacia arriba en las esquinas](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-costura-de-mi-cortina-tira-y-hace-que-el-bajo-suba-en-los-lados/)). Entender **por qué una tela queda más larga que otra al coser** no tiene que ver con un mal corte de tijera, sino con un fenómeno mecánico llamado arrastre diferencial."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: por que una tela queda mas larga que otra al coser"
+      "text": "La física del arrastre diferencial: dientes metálicos abajo frente a fricción arriba"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **por que una tela queda mas larga que otra al coser**:"
+      "text": "En cualquier máquina de coser doméstica con transporte simple —como la **Singer Heavy Duty 4423**, la **Brother XM2701** o la **Janome 2212**—, el movimiento de avance proviene únicamente de abajo. Los dientes de arrastre asoman entre **0.8 mm y 1.0 mm** por encima de la placa de aguja, muerden la tela inferior y la empujan hacia atrás con cada ciclo. Mientras tanto, la capa de tela superior no tiene ningún diente que la mueva: choca contra la suela lisa del prensatelas, que ejerce una presión constante de **3 a 4 kg** hacia abajo. Esa fricción frena microscópicamente la capa superior en cada puntada. Si en un tramo de cortina de **2.50 metros** cosido a **2.5 mm de largo de puntada** (exactamente **1.000 puntadas**) la tela superior se retrasa apenas **0.03 mm por puntada**, al llegar al final sobrarán **30 mm (3 cm) exactos** en la capa de arriba."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo eliminar el desfase en costuras largas según tu máquina y proyecto"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: por que una tela queda mas larga que otra al coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Configuración de la máquina",
+        "Desfase típico al final de 2.40 m",
+        "Causa mecánica del comportamiento",
+        "Solución o accesorio recomendado"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Prensatelas estándar + puntada corta (2.0 mm) + sin alfileres",
+          "2.5 cm a 4.0 cm de sobrante arriba",
+          "1.200 impactos de freno del prensatelas sobre la capa superior",
+          "Subir largo de puntada a 3.0 - 3.5 mm en cortinas"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Prensatelas estándar + alfileres transversales cada 10 cm",
+          "0.3 cm a 0.6 cm (absorbido entre tramos)",
+          "Los alfileres obligan a ambas capas a llegar parejas a cada marca",
+          "Sostener la tela tensa adelante y atrás sin estirar"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Prensatelas de doble arrastre (Walking Foot) instalado",
+          "0.0 cm a 0.1 cm (alineación exacta)",
+          "Dientes superiores sincronizados con la barra de aguja mueven la capa alta",
+          "Incluido de serie en Singer Heavy Duty 4452 y Brother CS7000X"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Reducción del dial de presión del prensatelas (nivel 1 o 2)",
+          "0.2 cm a 0.5 cm en telas gruesas o blackout",
+          "Menor fuerza normal reduce el frenado sobre la tela superior",
+          "Disponible en modelos como Janome HD3000 y serie Singer HD"
         ]
-      ]
+      ],
+      "caption": "Desfase acumulado en una costura de 2.40 metros según el método de control de arrastre"
+    },
+    {
+      "type": "p",
+      "text": "Cuando este desnivel ocurre al subir el bajo de un pantalón de vestir, además de torcer la pernera provocará que la tela forme pliegues contra la guía del pie, lo que exige revisar [cómo corregir la puntada invisible cuando se ven puntadas grandes por fuera del pantalón](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-puntada-invisible-de-mi-pantalon-se-ve-mucho-por-el-derecho/). Y si notas que además de desnivelarse la costura frunce el tejido en tramos cortos, pasa primero por nuestro [diagrama de diagnóstico en 30 segundos para fallos al coser](/ajuste-de-tension-y-solucion-de-problemas/arbol-de-decision-de-30-segundos-para-diagnosticar-cualquier-fallo-al-coser/) para descartar exceso de tensión en el hilo."
     },
     {
       "type": "callout",
       "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre por que una tela queda mas larga que otra al coser",
-      "text": "Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      "text": "Nunca tires de la capa inferior para intentar igualar las puntas sobre la marcha. Al notar que la tela de arriba empieza a atrasarse a mitad de la cortina, muchos principiantes tiran de la tela de abajo hacia sí mismos; eso hace exactamente lo contrario y agrava el sobrante. Si no tienes prensatelas de doble arrastre, el truco de sastrería es sostener ambas capas juntas con la mano izquierda detrás del prensatelas y la derecha delante, aplicando una ligera tensión horizontal de acompañamiento (**sin tirar contra los dientes**) mientras la aguja está arriba.",
+      "title": "El error reflejo que empeora el sobrante de 3 cm al coser cortinas"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar por que una tela queda mas larga que otra al coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando por que una tela queda mas larga que otra al coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Técnica de fijación por cuartos para clavar la medida de principio a fin"
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "**Clava primero los dos extremos y el centro exacto**: Antes de poner un solo alfiler intermedio, une con un alfiler transversal el inicio (0 cm), el final exacto de la cortina (240 cm) y la mitad (120 cm). Así bloqueas cualquier desplazamiento acumulado.",
+        "**Divide cada mitad en tramos de 12 a 15 cm**: Coloca alfileres perpendiculares a la línea de costura cada **12 cm**. Si se produce un micro-retraso de **1 mm** en ese segmento, puedes embeberlo suavemente con la yema del dedo antes de llegar al siguiente alfiler (retíralo justo **1 cm antes** de que pase bajo el prensatelas).",
+        "**Monta el prensatelas de doble arrastre (Walking Foot) en telas blackout o terciopelo**: En máquinas como la **Singer Heavy Duty 4452** o la **Brother CS7000X**, instala el pie de doble arrastre conectando su horquilla lateral al tornillo de sujeción de la aguja; sus dientes superiores de goma o metal empujarán la capa alta al mismo ritmo milimétrico que los dientes inferiores.",
+        "**Aumenta el largo de puntada a 3.0 mm o 3.5 mm**: Al pasar de **2.0 mm a 3.5 mm**, reduces en un **43 %** el número de veces que el prensatelas pisa y frena el tejido a lo largo de la cortina."
       ]
     },
     {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "type": "cta",
+      "text": "¿Coses cortinas gruesas, forros blackout o ropa de mezclilla con frecuencia? Consulta en las tarjetas de Amazon de esta página la disponibilidad de la Singer Heavy Duty 4452 y la Brother CS7000X (ambas incluyen el prensatelas de doble arrastre Walking Foot en la caja) o pregunta a nuestro Asesor IA qué pie de doble arrastre es compatible con tu máquina actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre por que una tela queda mas larga que otra al coser?",
-      "a": "Los dientes de abajo empujan la tela inferior mientras el prensatelas normal frena la superior: coloca alfileres transversales cada 15 cm y usa el prensatelas Walking Foot. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué siempre sobra la tela de arriba al final y al principio sobra un poquito la de abajo?",
+      "a": "Si al empezar la costura no sujetas ambas capas alineadas, los dientes muerden primero la tela inferior y la adelantan entre 3 mm y 5 mm en las primeras 5 puntadas. Luego, a lo largo de toda la costura, la fricción del prensatelas retrasa la tela superior hasta que termina sobrando al final."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Puedo ponerle un prensatelas de doble arrastre (Walking Foot) a cualquier máquina doméstica?",
+      "a": "Sí. La mayoría de máquinas domésticas de caña baja (Low Shank), como la Singer Heavy Duty 4423, la Brother XM2701, la Brother ST371HD y la Janome 2212, aceptan un prensatelas de doble arrastre universal de caña baja, que se atornilla a la barra del prensatelas y abraza el tornillo de la aguja."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Coser a máxima velocidad hace que las dos capas se desnivelen más?",
+      "a": "Coser rápido acentúa el desfase porque el prensatelas rebota microscópicamente sobre las irregularidades del tejido. Al coser cortinas largas, mantener una velocidad media constante de unas 400 a 500 puntadas por minuto permite que los dientes completen todo su recorrido horizontal sin patinar sobre la tela inferior."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-sale-el-hilo-del-tirahilos-mientras-estas-cosiendo/",
-    "/ajuste-de-tension-y-solucion-de-problemas/el-truco-del-papel-de-seda-o-estabilizador-debajo-de-telas-que-se-hunden/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-parpadea-el-simbolo-de-bobina-o-prensatelas-en-la-pantalla-lcd/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-puntada-invisible-de-mi-pantalon-se-ve-mucho-por-el-derecho/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-costura-de-mi-cortina-tira-y-hace-que-el-bajo-suba-en-los-lados/",
+    "/ajuste-de-tension-y-solucion-de-problemas/arbol-de-decision-de-30-segundos-para-diagnosticar-cualquier-fallo-al-coser/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-las-dos-capas-de-una-cortina-o-pantalon-terminan-desniveladas-al-final.webp"
 }

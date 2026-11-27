@@ -3,159 +3,129 @@
   "pillar": "telas-hilos-y-puntadas",
   "path": "/telas-hilos-y-puntadas/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "tabla de telas agujas e hilos para máquina de coser",
   "title": "Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)",
-  "seoTitle": "Qué Aguja, Hilo y Largo de Puntada Usar Según cada Tela en Máquina de Coser",
-  "metaDescription": "Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto): hub completo con 50 guías sobre tablas de configuración de largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa, elección de hilo 100 % poliéster y uso de puntada recta, zigzag y elástica y ofertas en Amazon EE. UU.",
-  "excerpt": "Explora las 50 guías especializadas de este silo sobre tablas de configuración de largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa, elección de hilo 100 % poliéster y uso de puntada recta, zigzag y elástica.",
-  "quickAnswer": "En esta sección principal de Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto) reunimos 50 guías verificadas sobre tablas de configuración de largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa, elección de hilo 100 % poliéster y uso de puntada recta, zigzag y elástica, diseñadas para ayudarte a elegir tu primera máquina de coser, dominar proyectos desde arreglar un pantalón hasta coser cortinas y acertar con agujas, bobinas y prensatelas compatibles en Amazon.",
+  "seoTitle": "Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto) | guiadecostura.com",
+  "metaDescription": "Consulta la tabla maestra de telas, agujas 130/705 H, calibres de hilo y medidas exactas de largo y ancho de puntada para coser sin romper agujas en casa.",
+  "excerpt": "Configura tu máquina doméstica según el gramaje y elasticidad del tejido: descubre qué aguja universal, punta bola o denim usar junto con el largo de puntada y tensión exactos para cada proyecto.",
+  "quickAnswer": "Para lograr costuras resistentes y sin fruncidos, debes sincronizar tres variables: el grosor de aguja del sistema **130/705 H** (desde **70/10** para telas ligeras hasta **100/16** para mezclilla), el tipo de punta (**Universal**, **Ballpoint** para tejidos de punto o **Jeans**) y el largo de puntada (entre **2.0 mm** en telas finas y **3.5 a 4.0 mm** en lonas y cortinas pesadas).",
   "readingMinutes": 8,
   "image": {
-    "prompt": "Colorful spools of Gütermann polyester sewing thread next to stacked fabric swatches of denim, linen curtain, cotton poplin and stretchy jersey knit on a wooden table",
-    "alt": "Carretes de hilo de poliéster Gütermann junto a muestras de mezclilla, lino de cortina, algodón y punto elástico"
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)' (tabla de telas agujas e hilos para máquina de coser) for guiadecostura.com, featuring equipment in warm sand beige with matte black hardware, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub central de **Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)** en **GuiaDeCostura.com**. Aquí reunimos toda la experiencia práctica de taller, pruebas reales de costura y criterios de compra sobre **tablas de configuración de largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa, elección de hilo 100 % poliéster y uso de puntada recta, zigzag y elástica**, organizados bajo una arquitectura sin canibalización para que encuentres el modelo de máquina o el repuesto 100 % compatible antes de comprar en Amazon Estados Unidos (`amazon.com`) o España (`amazon.es`)."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres tu primera máquina de coser fácil y completa con mesa ancha como la **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, un motor potente para subir dobladillos de jeans y coser cortinas pesadas como la **[Singer Heavy Duty 4423](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)** o la opción económica n.º 1 por menos de $150 como la **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, dominar las guías de este silo te ahorrará tiempo, dinero y agujas rotas."
+      "text": "Uno de los errores más costosos en el taller doméstico ocurre cuando terminas de subir el bajo de un pantalón vaquero y, sin cambiar la aguja calibre **100/16** ni bajar el largo de puntada de **3.5 mm**, intentas reparar una camiseta de algodón elástico o coser una cortina fina. En la camiseta, la punta aguda de la aguja gruesa cortará las hebras tejidas del punto dejando una hilera de pequeños agujeros que se abren al primer lavado; si haces lo inverso e intentas atravesar mezclilla con una aguja fina **70/10**, la hoja se arqueará contra el tejido, chocará con la placa metálica y se partirá. Configurar bien tu máquina empieza por aplicar la [ficha técnica para coser punto jersey en camisetas con aguja Ballpoint 80/12](/telas-hilos-y-puntadas/como-coser-tela-de-punto-jersey-de-algodon-camisetas-configuracion-completa/) y cambiar de calibre cada vez que varía el gramaje del proyecto."
     },
     {
       "type": "h2",
-      "text": "Qué aprenderás en Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)"
+      "text": "Cómo Sincronizar el Gramaje de la Tela con la Aguja 130/705 H y el Calibre del Hilo"
     },
     {
       "type": "p",
-      "text": "En cada una de las **50 guías especializadas** de esta categoría verificamos datos reales que los folletos comerciales suelen omitir: el **presupuesto real en dólares**, la **facilidad de enhebrado y control del pedal para principiantes**, los **proyectos que puedes hacer con cada modelo** (desde arreglar un pantalón de vestir o un jean hasta confeccionar cortinas con forro blackout) y la **compatibilidad milimétrica de agujas (`130/705 H`), bobinas (`Clase 15 / SA156`, `15J`, `66`) y prensatelas de caña baja (`Low Shank Snap-On`)**."
+      "text": "Todas las máquinas de coser familiares modernas —desde la **Brother CS7000X** y **Brother XM2701** hasta la **Singer Heavy Duty 4423**, **Singer Heavy Duty 4452** y **Janome 2212**— utilizan el sistema estándar de aguja **130/705 H** (también identificado en paquetes Singer como **2020** para punta universal y **2045** para punta bola) con el cabo plano en un lado. El doble número impreso en la caja indica exactamente lo mismo en dos escalas: el sistema métrico europeo (**70, 80, 90, 100, 110**, que equivale a centésimas de milímetro de diámetro del tronco; así, una **90** mide **0.90 mm** de grosor) y la numeración imperial estadounidense (**10, 12, 14, 16, 18**). Para evitar que el hilo se deshilache por fricción al atravesar la tela a **800 o 1.100 puntadas por minuto**, el ojo de la aguja debe ser un **40 % más ancho** que el diámetro del hilo: un hilo universal de poliéster **100 % (Tex 27 / 40 wt)** trabaja perfecto en agujas **80/12 y 90/14**, mientras que los hilos gruesos de pespunte (**Tex 40 a Tex 70**) exigen subir a las especificaciones de la [configuración completa para coser mezclilla y jeans con aguja 100/16](/telas-hilos-y-puntadas/como-coser-mezclilla-denim-en-maquina-domestica-configuracion-completa/) o los [parámetros exactos para coser lona canvas y mochilas](/telas-hilos-y-puntadas/como-coser-lona-canvas-y-tela-de-mochilas-configuracion-completa/)."
     },
     {
       "type": "table",
-      "caption": "Índice destacado de guías en Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)",
       "headers": [
-        "Guía Especializada de Costura",
-        "Acceso Directo"
+        "Tipo de Tela y Gramaje",
+        "Aguja y Punta (130/705 H)",
+        "Hilo Recomendado",
+        "Largo y Ancho de Puntada",
+        "Tensión Superior"
       ],
       "rows": [
         [
-          "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto",
-          "[Ver guía completa](/telas-hilos-y-puntadas/tabla-de-configuracion-de-largo-de-puntada-en-milimetros-segun-el-grosor-de-la-tela/)"
+          "Gasa, Voile, Chifón y Seda fina (ligero < 90 g/m²)",
+          "Universal o Microtex 65/9 a 70/10",
+          "Poliéster fino (Tex 18-24 / 50-60 wt)",
+          "Recta corta: 1.8 a 2.0 mm de largo",
+          "Baja: 3.0 a 3.5 (evita fruncir)"
         ],
         [
-          "Hilo 100 % Poliéster (Coselotodo) vs Hilo 100 % Algodón: Cuál Usar para Ropa, Pantalones y Cortinas",
-          "[Ver guía completa](/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/)"
+          "Algodón plano, Popelina y Sábanas (medio 110-160 g/m²)",
+          "Universal 80/12 (punta estándar)",
+          "Poliéster universal (Tex 27-30 / 40 wt)",
+          "Recta estándar: 2.5 mm de largo",
+          "Estándar: 4.0"
         ],
         [
-          "Cómo Entender el Grosor de los Hilos de Coser (No. 100 Universal, 40/2, Tex 30 y Heavy Duty Tex 70)",
-          "[Ver guía completa](/telas-hilos-y-puntadas/que-significan-los-numeros-de-grosor-del-hilo-40-2-50-30-y-no-100/)"
+          "Punto Jersey, Camisetas, Pijamas y Licra (elástico)",
+          "Ballpoint / Jersey o Stretch 75/11 a 80/12 (2045)",
+          "Poliéster 100 % (jamás algodón rígido)",
+          "Zigzag estrecho (ancho 1.5 mm / largo 2.5 mm) o puntada rayo elástica",
+          "Media-baja: 3.5 a 4.0"
         ],
         [
-          "El Secreto de Sastrería para Elegir el Color del Hilo: Si No Hay el Tono Exacto, Elige Uno Más Oscuro",
-          "[Ver guía completa](/telas-hilos-y-puntadas/regla-del-color-del-hilo-elegir-siempre-un-tono-mas-oscuro-que-la-tela/)"
+          "Tela Polar (Fleece), Franela y Sudaderas (esponjoso)",
+          "Universal o Ballpoint 90/14",
+          "Poliéster universal de fibra larga",
+          "Recta larga: 3.0 a 3.5 mm (no aplasta el pelo)",
+          "Media: 4.0 (limpiar pelusa al terminar)"
         ],
         [
-          "Por Qué Nunca Debes Meter Hilo de Hilvanar (ni Hilo de Bordar a Mano) en tu Máquina de Coser",
-          "[Ver guía completa](/telas-hilos-y-puntadas/que-es-el-hilo-de-hilvanar-y-por-que-nunca-debes-usarlo-para-coser-a-maquina/)"
-        ],
-        [
-          "Cómo Enhebrar a Mano los Hilos Gruesos de Jeans (Topstitch) en una Aguja 100/16",
-          "[Ver guía completa](/telas-hilos-y-puntadas/por-que-no-se-puede-poner-hilo-de-pespunte-muy-grueso-o-cordoncillo-en-el-enhebrador-automatico/)"
-        ],
-        [
-          "Puntada Recta Central vs Puntada Recta Izquierda: Cuándo Cambiar entre Ambas en tu Máquina",
-          "[Ver guía completa](/telas-hilos-y-puntadas/cuando-usar-la-puntada-recta-central-vs-puntada-recta-a-la-izquierda/)"
-        ],
-        [
-          "La Puntada Triple Recta (Tres Líneas Paralelas): La Costura Indestructible para Entrepiernas de Pantalón, Bolsos y Ropa Elástica",
-          "[Ver guía completa](/telas-hilos-y-puntadas/cuando-usar-la-puntada-triple-recta-elastica-para-tiros-de-pantalon-y-mochilas/)"
-        ],
-        [
-          "Zigzag Simple vs Zigzag de 3 Puntos (Tricot / Multi-Stitch Zigzag): Cuál Es Mejor para Coser Elásticos y Ropa Interior",
-          "[Ver guía completa](/telas-hilos-y-puntadas/cuando-usar-la-puntada-en-zigzag-simple-vs-zigzag-de-3-puntos-tricapa/)"
-        ],
-        [
-          "La Puntada de Rayo (Zigzag Estrecho Inclinado): Cómo Unir Camisetas y Leggings sin Remalladora",
-          "[Ver guía completa](/telas-hilos-y-puntadas/que-es-la-puntada-de-rayo-lightning-stitch-para-coser-telas-de-punto-y-camisetas/)"
-        ],
-        [
-          "4 Pistas para Distinguir cuál Es el Derecho y cuál el Revés en una Tela Lisa (Los Agujeritos del Orillo)",
-          "[Ver guía completa](/telas-hilos-y-puntadas/como-reconocer-el-derecho-y-el-reves-de-una-tela-lisa-de-pantalon-o-cortina/)"
-        ],
-        [
-          "Qué Significa Cortar 'Al Hilo', 'A Contra Hilo' y 'Al Bies (45°)' en Pantalones y Cortinas",
-          "[Ver guía completa](/telas-hilos-y-puntadas/que-es-el-hilo-de-la-tela-grainline-urdimbre-trama-y-bies-a-45-grados/)"
+          "Mezclilla (Denim), Lona (Canvas) y Cortinas Blackout (> 280 g/m²)",
+          "Jeans / Denim 100/16 a 110/18 (tronco reforzado)",
+          "Poliéster reforzado (Tex 40) arriba y universal en bobina",
+          "Recta larga: 3.5 a 4.0 mm de largo",
+          "Media-alta: 4.5 a 5.0"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Compatibilidad universal verificada (Aguja 130/705 H · Bobina Clase 15 · Caña Baja)",
-      "text": "Antes de comprar agujas, bobinas o prensatelas en Amazon, recuerda la regla de compatibilidad doméstica: Brother (CS7000X, XM2701, GX37, ST371HD), Singer Heavy Duty (4411, 4423, 4432, 4452, M1500) y Janome (2212, HD3000) utilizan agujas de cabo plano sistema 130/705 H, bobinas transparentes Clase 15 de 11.5 mm (SA156) y prensatelas de Caña Baja (Low Shank Snap-On)."
+      ],
+      "caption": "Tabla maestra de configuración: telas, agujas 130/705 H, hilos y medidas de puntada"
     },
     {
       "type": "h2",
-      "text": "Cómo aprovechar nuestras comparativas y enlaces a Amazon Estados Unidos"
-    },
-    {
-      "type": "ol",
-      "items": [
-        "**Filtra por tu proyecto principal y presupuesto:** si vas a coser cortinas largas y ropa variada, prioriza una máquina con mesa extensible y prensatelas de doble arrastre (*Walking Foot*) como la [Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/); si tu prioridad son los dobladillos de jeans, mira la [Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/) o la [Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/).",
-        "**Añade el pack de agujas y bobinas compatibles desde el día 1:** acompañar tu máquina con el [combo de agujas Schmetz 130/705 H (Universal, Jeans 100/16 y Ballpoint)](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/) y un [pack de bobinas Clase 15 SA156](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/) evita el 85 % de los atascos iniciales.",
-        "**Revisa las ofertas actualizadas en Amazon:** todas nuestras tarjetas apuntan por defecto a **Amazon Estados Unidos (`guiadecostura-20`)** y permiten cambiar con un clic a **Amazon España (`guiadecostura-21`)**."
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿No sabes qué máquina de coser, aguja, bobina o prensatelas de este silo necesitas? Pregúntale en vivo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Las 5 reglas de oro para coser sin atascos en casa"
+      "text": "Reglas de Oro para Ajustar el Largo y Ancho de Puntada según el Tejido"
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebra siempre con la palanca del prensatelas LEVANTADA:** así se abren los discos de tensión superiores y evitas que se formen bolas de hilo debajo de la tela.",
-        "**Coloca la bobina Clase 15 dibujando la letra 'P' (giro antihorario):** en todos los canilleros horizontales superiores *Drop-In*, el hilo debe salir por el lado izquierdo.",
-        "**Cambia el calibre de la aguja según la tela:** `70/10` para visillos y gasa, `80/12` para algodón y camisas, `90/14` para cortinas y pantalones de vestir, `100/16 Jeans` para mezclilla y `Ballpoint/Stretch` para camisetas.",
-        "**Deja que los dientes de arrastre muevan la tela solos:** nunca tires de la tela por detrás del prensatelas para no doblar la aguja contra la placa metálica."
+        "**A mayor grosor de tela, mayor largo de puntada**: como parte de la longitud del hilo se consume atravesando verticalmente el espesor del material, una puntada de **2.0 mm** en mezclilla o lona gruesa quedará enterrada, debilitará la tela por exceso de perforaciones y trabará el avance; sube siempre el dial de largo a **3.5 mm o 4.0 mm** en jeans, mochilas y cortinas pesadas.",
+        "**En telas elásticas está prohibida la puntada recta común**: si coses el bajo o las costuras laterales de una camiseta con puntada recta normal, el hilo estallará apenas estires la prenda al vestirse; selecciona una puntada elástica de rayo (*lightning stitch*), triple recta elástica o un zigzag estrecho de **1.0 a 1.5 mm de ancho por 2.5 mm de largo**.",
+        "**Hilo grueso de pespunte solo en la aguja superior**: cuando uses hilo grueso decorativo para bajos de pantalones vaqueros en máquinas como la **Singer Heavy Duty 4423** o **Brother ST371HD**, colócalo en la aguja **100/16** pero mantén hilo de poliéster normal en la bobina **Clase 15** para no atascar el muelle del canillero.",
+        "**Sobrehilado en tejidos que se deshilachan**: en lino, gabardina o loneta para cortinas, remata el margen de costura con un zigzag de **4.5 mm a 5.0 mm de ancho** y **2.0 mm de largo** apoyándote en el prensatelas de sobrehilado **G** para que el borde quede encapsulado sin enrollarse."
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo Leer el Código de Colores en el Hombro de tus Agujas Domésticas"
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Los fabricantes de agujas del sistema **130/705 H** (como **Schmetz** y **Singer**) pintan bandas de color debajo del cabo plano para que no las mezcles en el alfiletero. En el estándar internacional de doble banda, la franja superior indica el **tipo de punta** (sin color = Universal, amarillo/dorado = Stretch/Ballpoint para tejidos elásticos, azul = Jeans/Denim de punta aguda reforzada) y la franja inferior indica el **grosor** (naranja/rojo = **80/12**, azul = **90/14**, morado = **100/16**).",
+      "title": "Identifica tus agujas sueltas de un vistazo sin usar lupa"
+    },
+    {
+      "type": "cta",
+      "text": "¿No sabes qué aguja o puntada elegir para tu próximo arreglo de ropa o cortina? Consulta en segundos a nuestro Asesor IA o revisa los surtidos de agujas 130/705 H e hilos de poliéster disponibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué guías incluye la sección de Guía de Telas, Hilos y Configuración de Puntadas (Largo y Ancho Exacto)?",
-      "a": "Incluye 50 artículos prácticos y comparativas sobre tablas de configuración de largo y ancho de puntada para mezclilla, algodón, lino de cortinas, licra, punto y gasa, elección de hilo 100 % poliéster y uso de puntada recta, zigzag y elástica, con tablas de compatibilidad de agujas 130/705 H, bobinas Clase 15 y prensatelas, más enlaces directos a Amazon Estados Unidos."
+      "q": "¿Por qué necesito una aguja punta bola (Ballpoint) para coser camisetas?",
+      "a": "Porque el tejido de punto está formado por bucles entrelazados. Una aguja **Ballpoint (2045)** tiene la punta redondeada para apartar los bucles de fibra sin cortarlos, mientras que una aguja universal afilada rompe las hebras o deja que la tela elástica atrape el hilo causando puntadas saltadas."
     },
     {
-      "q": "¿Las recomendaciones sirven para quien compra su primera máquina de coser?",
-      "a": "Sí, todo el portal está pensado en español claro para principiantes, explicando cada paso desde cero sin dar nada por sentado."
+      "q": "¿Qué hilo es mejor para tener siempre en casa: algodón o poliéster?",
+      "a": "El hilo de **100 % poliéster de fibra larga** es el más versátil y fiable para máquinas domésticas porque combina alta resistencia a la tracción, mínima pelusa y una ligera elasticidad natural que acompaña tanto telas planas (pantalones, cortinas) como tejidos de punto."
     },
     {
-      "q": "¿Puedo consultar qué repuesto exacto lleva mi modelo de máquina?",
-      "a": "Por supuesto: abre el chat de la Asesora de Costura IA en la esquina inferior derecha, escribe la marca y modelo de tu máquina y te dirá al instante qué aguja, bobina y prensatelas comprar en Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Brother USA Support – Home Sewing Machine Manuals & Accessories",
-      "url": "https://www.brother-usa.com/"
-    },
-    {
-      "label": "Schmetz Needles North America – Domestic Needle Guide 130/705 H",
-      "url": "https://www.schmetzneedles.com/"
+      "q": "¿Cada cuánto tiempo hay que cambiar la aguja de la máquina de coser?",
+      "a": "La vida útil real de una aguja doméstica **130/705 H** es de **8 a 10 horas** de costura activa (o al terminar un proyecto grande como un par de cortinas o dos pantalones). En telas sintéticas como polar o lona, la punta se desgasta antes y empieza a sonar con un golpe sordo al perforar."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/tabla-de-configuracion-de-largo-de-puntada-en-milimetros-segun-el-grosor-de-la-tela/",
-    "/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/",
-    "/telas-hilos-y-puntadas/que-significan-los-numeros-de-grosor-del-hilo-40-2-50-30-y-no-100/",
-    "/telas-hilos-y-puntadas/regla-del-color-del-hilo-elegir-siempre-un-tono-mas-oscuro-que-la-tela/"
+    "/telas-hilos-y-puntadas/como-coser-mezclilla-denim-en-maquina-domestica-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-coser-tela-de-punto-jersey-de-algodon-camisetas-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-coser-lona-canvas-y-tela-de-mochilas-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-coser-tela-polar-fleece-y-franela-configuracion-completa/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/telas-hilos-y-puntadas.webp"
 }

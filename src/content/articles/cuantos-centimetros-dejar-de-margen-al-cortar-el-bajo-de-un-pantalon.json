@@ -4,161 +4,122 @@
   "path": "/arreglos-de-ropa-y-pantalones/cuantos-centimetros-dejar-de-margen-al-cortar-el-bajo-de-un-pantalon/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto dejar de dobladillo al cortar un pantalon",
   "title": "Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón",
-  "seoTitle": "Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón | Guía de Costura",
-  "metaDescription": "Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón: En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso.",
-  "quickAnswer": "Sobre cuanto dejar de dobladillo al cortar un pantalon: En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón | guiadecostura.com",
+  "metaDescription": "Descubre cuánto dejar de dobladillo al cortar un pantalón según el tejido: márgenes exactos en centímetros y pulgadas para jeans, chinos y lana de vestir.",
+  "excerpt": "Tabla de márgenes de corte para bajos de pantalón a máquina: evita que la bastilla se retuerza o pierda caída calculando el doblez exacto para mezclilla, gabardina y sastrería.",
+  "quickAnswer": "El margen que debes dejar antes de cortar depende del grosor del tejido y del tipo de acabado. En pantalones vaqueros de mezclilla se dejan 3 cm totales para un doblez doble de 1.5 cm + 1.5 cm, en pantalones chinos 3.5 cm, y en pantalones de vestir con puntada invisible entre 4.5 cm y 5 cm para aportar peso y caída limpia al tobillo.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón: En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón' (cuanto dejar de dobladillo al cortar un pantalon) for guiadecostura.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a clean stone countertop with neatly arranged accessories, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuántos Centímetros (o Pulgadas) Dejar Antes de Cortar la Tela Sobrante de un Pantalón"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **cuanto dejar de dobladillo al cortar un pantalon** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Arreglos De Ropa Y Pantalones](/arreglos-de-ropa-y-pantalones/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Dar el tijeretazo por debajo de la línea de tiza sin calcular el grosor del pliegue es el error más caro al aprender a subir una bastilla: si dejas apenas **1 cm** en un pantalón de vestir, el bajo perderá plomo y flotará como papel al caminar; si dejas **5 cm** en un jean entubado, el exceso de tela formará arrugas diagonales imposibles de planchar. Dentro de nuestro [centro de arreglos de ropa y pantalones](/arreglos-de-ropa-y-pantalones/), la regla de corte depende siempre del gramaje del tejido y del sistema de pespunte que vayas a ejecutar en tu máquina."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: cuanto dejar de dobladillo al cortar un pantalon"
+      "text": "Márgenes Exactos de Corte en Centímetros y Pulgadas según el Tejido"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **cuanto dejar de dobladillo al cortar un pantalon**:"
+      "text": "La línea marcada con alfileres representa el **doblez final terminado**, nunca la línea de tijera. A partir de esa marca hacia abajo debes sumar el ancho del dobladillo visible más el primer pliegue interno que esconde los hilos cortados. Por ejemplo, al aplicar la técnica para [hacer un dobladillo invisible a máquina en pantalón chino o mezclilla fina](/arreglos-de-ropa-y-pantalones/como-hacer-un-dobladillo-invisible-a-maquina-en-pantalon-de-mezclilla-fina/) con el **Prensatelas R** incluido en la **Brother CS7000X** o **Brother XM2701**, necesitas una solapa amplia de **4 cm** que sostenga el pliegue en zeta sin volcarse; en cambio, si vas a [arreglar un pantalón de cuero sintético o polipiel](/arreglos-de-ropa-y-pantalones/como-arreglar-un-pantalon-de-cuero-sintetico-o-polipiel-sin-que-se-pegue/), el corte es simple de una sola vuelta porque el material sintético no se deshilacha."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: cuanto dejar de dobladillo al cortar un pantalon",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de Pantalón y Tejido",
+        "Margen Total antes de Cortar",
+        "Distribución de los Pliegues",
+        "Aguja 130/705 H y Puntada"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Jean / Vaquero de mezclilla (12 a 14 oz)",
+          "3.0 cm (1.25 pulgadas)",
+          "1.5 cm primer doblez + 1.5 cm segundo doblez",
+          "Aguja 100/16 Jeans, recta a 3.0 - 3.5 mm"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Pantalón Chino o Gabardina de algodón",
+          "3.5 cm (1.37 pulgadas)",
+          "1.0 cm primer doblez + 2.5 cm segundo doblez",
+          "Aguja 90/14 Universal, recta a 2.5 - 3.0 mm"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Pantalón de Vestir (Lana fría / Poliéster)",
+          "4.5 a 5.0 cm (1.75 a 2 pulgadas)",
+          "0.8 cm sobrehilado + 4.0 cm de subida interna",
+          "Aguja 80/12, puntada invisible o mano"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
+          "Pantalón Escolar Infantil (reserva de crecimiento)",
+          "6.0 a 7.0 cm (2.5 pulgadas)",
+          "2.0 cm primer doblez + 4.5 cm segundo doblez",
+          "Aguja 80/12, puntada larga de 3.5 mm fácil de soltar"
         ],
         [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Polipiel, Vinilo o Cuero Sintético",
+          "2.0 a 2.5 cm (0.8 a 1 pulgada)",
+          "Un solo pliegue limpio sin doble vuelta (corte vivo)",
+          "Aguja 90/14 + prensatelas de teflón a 3.5 mm"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre cuanto dejar de dobladillo al cortar un pantalon",
-      "text": "En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Margen total a dejar debajo de la línea de largo final antes de cortar la tela sobrante"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar cuanto dejar de dobladillo al cortar un pantalon en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando cuanto dejar de dobladillo al cortar un pantalon en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Cómo Marcar y Cortar el Sobrante sin Desviar la Tijera"
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "**Traza dos líneas paralelas con regla de patchwork:** Con el pantalón extendido en plano, dibuja primero la línea de doblez definitivo con tiza y luego marca debajo la línea de corte a **3 cm** (en jeans) o **4.5 cm** (en vestir) verificando la distancia en al menos cuatro puntos del contorno.",
+        "**Corta una sola capa a la vez o sujeta con alfileres verticales:** Si cortas la pernera cerrada de un solo tajo con tijeras domésticas cortas, la capa inferior se desplaza hasta **6 mm** hacia adelante. Introduce la hoja inferior de una tijera de sastre de **8 pulgadas** por dentro del tubo del pantalón para cortar una sola cara.",
+        "**Desbasta los cruces de costura en mezclilla gruesa:** Antes de doblar los **1.5 cm + 1.5 cm** en un vaquero, rebaja con la tijera un triángulo de **3 mm** dentro del margen interno de la costura sobrecargada para reducir de **12 capas a 8 capas** bajo la aguja de tu **Singer Heavy Duty 4423** o **Brother ST371HD Strong & Tough**.",
+        "**Guarda los anillos sobrantes en tu caja de costura:** Esos cilindros de tela original de **5 cm a 12 cm** que acabas de cortar son oro puro para futuros parches invisibles de entrepierna, trabillas rotas o cuñas de ensanche en la cintura con el mismo lavado exacto de fábrica."
       ]
     },
     {
       "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
+      "text": "La Trampa de los Pantalones Entubados o Corte Slim al Subir el Bajo"
     },
     {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Cuando acortas un pantalón de corte cónico (*tapered* o *slim*) más de **6 cm**, la circunferencia del borde donde vas a coser es más estrecha que la zona de la pantorrilla donde debe alojarse. Si dejas un margen ancho de **4 cm**, la tela tirará y formará bolsas alrededor de toda la costura. En pantalones entubados, **limita el margen de corte a 2.5 cm totales** (**1 cm + 1.5 cm**) o descose **3 cm** de las costuras laterales dentro del dobladillo para abrir ligeramente el embudo antes de planchar.",
+      "title": "Cuidado con el efecto embudo en perneras estrechas"
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas tijeras de corte preciso, agujas para jeans o tu primera máquina reforzada? Pregunta a nuestro Asesor IA o comprueba la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre cuanto dejar de dobladillo al cortar un pantalon?",
-      "a": "En jeans deja 3 cm (1.5 cm primer doblez + 1.5 cm segundo doblez); en pantalón de vestir clásico deja 4 a 5 cm para que tenga caída y peso. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cuánto margen debo dejar si quiero subir un jean conservando el dobladillo desgastado original?",
+      "a": "Para conservar y trasplantar el borde desgastado original de fábrica no debes cortar el bajo viejo y desecharlo. Se mide la mitad exacta de los centímetros que sobran, se hace un pliegue en sándwich justo por encima de la cadena original con el prensatelas para cremalleras y solo se recorta el sobrante interno si supera los 2.5 cm."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿De qué ancho queda la bastilla visible de un pantalón vaquero como los de tienda?",
+      "a": "El estándar industrial de Levi's, Wrangler y Lee utiliza un acabado terminado de 1.2 cm a 1.5 cm de alto visto por fuera. Para conseguirlo en casa sin que asomen hilos deshilachados por dentro, deja exactamente 3 cm debajo de la marca de largo y plancha dos vueltas iguales de 1.5 cm."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué hago si corté el pantalón dejando solo 2 cm de margen por error?",
+      "a": "En pantalones de vestir de lana o gabardina fina puedes abrir con la uña y la plancha el pliegue superior de 0.8 cm para coser una cinta de talón (heel tape) o sobrehilar el canto vivo en zigzag con tu máquina, ganando así casi 1 cm extra de caída interna para que el bajo no quede rígido."
     }
   ],
   "related": [
-    "/arreglos-de-ropa-y-pantalones/",
-    "/arreglos-de-ropa-y-pantalones/como-estrechar-la-cintura-de-un-pantalon-vaquero-jean-por-detras/",
-    "/arreglos-de-ropa-y-pantalones/como-medir-y-marcar-el-largo-exacto-de-un-pantalon-con-zapatos-puestos/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/arreglos-de-ropa-y-pantalones/como-hacer-ojales-en-telas-gruesas-de-abrigo-o-mezclilla/",
+    "/arreglos-de-ropa-y-pantalones/como-hacer-un-dobladillo-invisible-a-maquina-en-pantalon-de-mezclilla-fina/",
+    "/arreglos-de-ropa-y-pantalones/como-poner-coderas-de-tela-o-gamuza-en-un-sueter-o-camisa/",
+    "/arreglos-de-ropa-y-pantalones/como-arreglar-un-pantalon-de-cuero-sintetico-o-polipiel-sin-que-se-pegue/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/cuantos-centimetros-dejar-de-margen-al-cortar-el-bajo-de-un-pantalon.webp"
 }

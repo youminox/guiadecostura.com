@@ -4,161 +4,122 @@
   "path": "/agujas-compatibles-y-calibres/como-funciona-y-como-elegir-una-aguja-doble-twin-needle/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que significan las medidas de la aguja doble",
   "title": "Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros",
-  "seoTitle": "Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80) | Guía de Costura",
-  "metaDescription": "Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros: El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch.",
-  "quickAnswer": "Sobre que significan las medidas de la aguja doble: El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros | guiadecostura.com",
+  "metaDescription": "Aprende qué significan las medidas de la aguja doble (2.0/80, 3.0/90 y 4.0/75): cómo elegir la separación en milímetros y el tipo de punta según tu tela.",
+  "excerpt": "Desciframos la nomenclatura de las agujas gemelas: qué indica el primer número en milímetros, cuál es la diferencia entre Twin Universal y Twin Stretch y cómo lograr bajos elásticos de camiseta en casa.",
+  "quickAnswer": "Para entender qué significan las medidas de la aguja doble como 2.0/80 o 4.0/90, debes leer ambos valores por separado: el primer número con decimal indica la distancia exacta en milímetros entre las dos puntas (de 1.6 mm a 6.0 mm), mientras que el segundo número señala el calibre métrico de cada aguja (75, 80, 90 o 100). Ambas comparten un único cabo plano 130/705 H compatible con máquinas domésticas.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros: El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros' (que significan las medidas de la aguja doble) for guiadecostura.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de la Aguja Doble (Twin Needle 2.0/80, 3.0/90 y 4.0/80): Qué Significa laSeparación en Milímetros"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **que significan las medidas de la aguja doble** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Agujas Compatibles Y Calibres](/agujas-compatibles-y-calibres/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cuando miras el dobladillo inferior o las mangas de cualquier camiseta comprada en tienda, ves dos costuras rectas paralelas por el derecho y una malla en zigzag elástico por el revés. Muchos principiantes creen que hace falta una máquina recubridora industrial (*coverstitch*) para hacer ese arreglo en casa, sin saber que su **Brother XM2701**, **Brother CS7000X**, **Singer Heavy Duty 4423** o **Janome 2212** puede replicarlo en minutos instalando una **aguja doble (Twin Needle)**. El problema surge al buscar el repuesto dentro de la sección de [agujas compatibles y calibres](/agujas-compatibles-y-calibres/) y encontrarse con cajas rotuladas con cifras como **2.0/80**, **3.0/90** o **4.0/75**: elegir la combinación equivocada puede fruncir tu camiseta como un túnel o hacer que las puntas choquen contra la placa de tu máquina."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: que significan las medidas de la aguja doble"
+      "text": "Cómo leer los dos números de una aguja doble: separación en milímetros y calibre de asta"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **que significan las medidas de la aguja doble**:"
+      "text": "La nomenclatura de toda aguja gemela del sistema doméstico **130/705 H ZWI** se divide siempre mediante una barra diagonal. **El primer número (con punto decimal) indica la distancia exacta en milímetros de centro a centro entre las dos agujas** (por ejemplo, **1.6 mm**, **2.0 mm**, **2.5 mm**, **3.0 mm**, **4.0 mm** o hasta **6.0 mm**), lo que determina qué tan separadas se verán las dos líneas de costura paralelas sobre tu prenda. **El segundo número entero indica el calibre métrico europeo de cada una de las agujas** (**70**, **75**, **80**, **90** o **100**). Así, una aguja **4.0/80** tiene dos puntas de calibre **80/12** separadas **4 milímetros** entre sí, unidas en la parte superior a un único travesaño plástico con **un solo cabo plano** que entra en la barra de aguja normal de tu máquina. Para enhebrar ambos ojos sin forzar la vista (ya que el enhebrador automático no sirve en agujas dobles), aplica [el truco de poner un papel blanco detrás de la aguja para ver el ojo al instante](/agujas-compatibles-y-calibres/como-enhebrar-la-aguja-con-un-papelito-blanco-detras-del-ojo/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: que significan las medidas de la aguja doble",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Medida y versión",
+        "Separación entre costuras",
+        "Calibre y tipo de punta",
+        "Proyecto ideal en máquina doméstica"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "2.0/80 Universal",
+          "2.0 mm (estrecha)",
+          "Calibre 80/12, punta estándar",
+          "Jaretas finas (pintucks) en blusas de algodón, popelín y ropa infantil"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "2.5/75 Stretch (130/705 H-S ZWI)",
+          "2.5 mm (media-estrecha)",
+          "Calibre 75/11, punta de bola media",
+          "Dobladillos en camisetas finas de lycra, viscosa elástica y ropa interior"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "4.0/75 o 4.0/80 Stretch / Jersey",
+          "4.0 mm (ancha profesional)",
+          "Calibre 75/11 u 80/12, punta de bola",
+          "Bajo original de camisetas de algodón (T-shirts), polos y sudaderas ligeras"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "4.0/90 o 4.0/100 Jeans Twin",
+          "4.0 mm (ancha reforzada)",
+          "Calibre 90/14 o 100/16, punta aguda",
+          "Doble pespunte decorativo en bolsillos de jeans, faldas vaqueras y gabardina"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre que significan las medidas de la aguja doble",
-      "text": "El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Guía rápida de medidas y tipos de punta en agujas dobles (Twin Needles 130/705 H ZWI)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar que significan las medidas de la aguja doble en tu máquina de coser"
+      "text": "No solo importa la medida: diferencia crítica entre Aguja Doble Universal y Aguja Doble Stretch"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "h2",
+      "text": "Cómo evitar el «efecto túnel» (costura abultada en medio) al coser con aguja doble"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Instala el segundo portacarretes vertical en la tapa superior de tu máquina",
+          "text": "Todas las máquinas modernas como la Brother CS7000X, Singer Heavy Duty 4423 o Janome 2212 traen en su bolsa de accesorios un pivote extra para colocar un segundo cono de hilo; si no tienes dos carretes del mismo color, devana una bobina Clase 15 extra y úsala como segundo carrete superior."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Guía ambos hilos juntos por el recorrido superior y sepáralos justo antes de las agujas",
+          "text": "Pasa los dos hilos superiores a la vez por los discos de tensión y la palanca tira-hilos; al llegar a la guía inferior sobre la barra de aguja, enhebra el hilo izquierdo en el ojo izquierdo y el derecho en el ojo derecho sin que se crucen."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Alarga la puntada a 3.0 mm – 3.5 mm y baja ligeramente la tensión superior (o usa una aguja 2.5 mm en telas finas)",
+          "text": "Si la tela forma un cordón abultado («túnel») entre las dos costuras paralelas, significa que el hilo único de la bobina inferior está tirando con demasiada fuerza de ambos hilos superiores; reducir la tensión superior a 3 y alargar la puntada aplana el dobladillo de inmediato."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Guarda o desecha la aguja con precaución si una de las dos puntas se dobla",
+          "text": "Nunca intentes enderezar con alicates una punta doblada de una aguja gemela, ya que alteras la separación milimétrica y chocará contra la placa; descártala de forma segura en un envase rígido cerrado."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando que significan las medidas de la aguja doble en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Quieres saber qué anchura máxima de aguja doble admite el modelo exacto de tu máquina? Consulta a nuestro Asesor IA o revisa la disponibilidad actual de agujas dobles Schmetz Stretch 2.5/75, 4.0/75 y Universal 2.0/80 en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre que significan las medidas de la aguja doble?",
-      "a": "El primer número (2.0, 3.0 o 4.0 mm) es la distancia entre las dos agujas; para dobladillos de camisetas deportivas el estándar favorito es 4.0/80 Stretch. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Hasta qué separación en milímetros de aguja doble cabe en una máquina Brother, Singer o Janome?",
+      "a": "En el 95 % de las máquinas domésticas modernas (como la Brother CS7000X, Brother XM2701, Singer Heavy Duty 4423 o Janome 2212), el agujero de la placa de aguja y del prensatelas estándar mide entre 5.0 mm y 7.0 mm de ancho, por lo que admiten sin problema agujas dobles de 2.0 mm, 2.5 mm, 3.0 mm y 4.0 mm en puntada recta central."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Necesito poner dos bobinas abajo en el canillero para coser con aguja doble?",
+      "a": "No. La máquina utiliza siempre una sola bobina inferior (como la Clase 15 estándar). El gancho rotativo o lanzadera toma ese único hilo inferior y lo entrelaza alternativamente en zigzag entre la aguja izquierda y la aguja derecha, creando por sí solo una costura elástica que se estira con la tela."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué medida es mejor para subir el bajo de una camiseta: 2.5/75 o 4.0/80?",
+      "a": "Para camisetas de algodón de peso medio y sudaderas ligeras, la medida favorita es la 4.0/75 o 4.0/80 Stretch (imita la separación ancha de fábrica). Si la tela es muy fina, como viscosa elástica o lencería, la 2.5/75 Stretch evita que el tejido se abulte entre las dos líneas."
     }
   ],
   "related": [
-    "/agujas-compatibles-y-calibres/",
-    "/agujas-compatibles-y-calibres/por-que-se-rompe-la-aguja-doble-si-olvidas-poner-puntada-recta/",
-    "/agujas-compatibles-y-calibres/para-que-sirve-la-aguja-de-quilting-acolchado-banda-verde/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/agujas-compatibles-y-calibres/como-desechar-las-agujas-rotas-o-viejas-de-forma-segura-en-casa/",
+    "/agujas-compatibles-y-calibres/como-enhebrar-la-aguja-con-un-papelito-blanco-detras-del-ojo/",
+    "/agujas-compatibles-y-calibres/que-aguja-usar-para-coser-gabardina-sarga-y-pantalones-chinos/",
+    "/agujas-compatibles-y-calibres/que-aguja-usar-para-coser-cintas-de-mochila-correas-de-nylon-y-polipropileno/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-funciona-y-como-elegir-una-aguja-doble-twin-needle.webp"
 }

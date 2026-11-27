@@ -4,161 +4,122 @@
   "path": "/bobinas-canillas-y-enhebrado/por-que-se-rompe-el-hilo-de-la-bobina-inferior-al-coser/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que se rompe el hilo de la bobina inferior",
   "title": "Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba)",
-  "seoTitle": "Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba) | Guía de Costura",
-  "metaDescription": "Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba): Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco.",
-  "quickAnswer": "Sobre por que se rompe el hilo de la bobina inferior: Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba) | guiadecostura.com",
+  "metaDescription": "¿Se rompe el hilo de la bobina inferior al coser mientras el superior sigue intacto? Cómo detectar rebabas de aguja, exceso de tensión en el canillero y nudos.",
+  "excerpt": "Diagnóstico técnico cuando el hilo del canillero se corta constantemente: desde picotazos de aguja en la canasta negra y pelusa bajo el muelle de tensión hasta bobinas devanadas con poca presión.",
+  "quickAnswer": "Cuando **se rompe el hilo de la bobina inferior** y no el superior, la causa principal suele ser una **rebaba cortante** provocada por un picotazo previo de aguja en la canasta plástica o en la placa metálica. También ocurre si la bobina **Clase 15 (11.5 mm)** se devanó floja (haciendo que una espira se clave entre las inferiores) o si el tornillo del muelle del canillero supera los **35 gramos de tensión**.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba): Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba)' (por que se rompe el hilo de la bobina inferior) for guiadecostura.com, featuring equipment in deep navy blue with satin metallic trim, in a well-organized domestic utility area with natural plants nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Se Corta o Rompe el Hilo de la Bobina Inferior (y Casi Nunca el de Arriba)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **por que se rompe el hilo de la bobina inferior** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Bobinas Canillas Y Enhebrado](/bobinas-canillas-y-enhebrado/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "En la costura doméstica lo habitual es que se corte el hilo superior, porque atraviesa el ojo de la aguja decenas de veces por centímetro antes de quedar tejido en la tela. Por eso, cuando coses con tu **Singer Heavy Duty 4423**, tu **Brother CS7000X** o tu **Janome 2212** y descubres que el hilo de arriba sigue intacto pero **el hilo de la bobina inferior aparece cortado a ras dentro del canillero**, estás ante una anomalía muy específica. El hilo inferior recorre menos de **4 centímetros** desde que abandona la canilla **Clase 15 (11.5 mm)** hasta que se entrelaza en la tela, lo que reduce los culpables a cuatro puntos físicos exactos que puedes diagnosticar con nuestro [centro técnico de bobinas, canillas y enhebrado](/bobinas-canillas-y-enhebrado/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: por que se rompe el hilo de la bobina inferior"
+      "text": "Las 4 Causas Reales que Cortan el Hilo de la Canilla Inferior al Coser"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **por que se rompe el hilo de la bobina inferior**:"
+      "text": "A diferencia del hilo superior, la hebra inferior solo se rompe por **cizallamiento mecánico (una rebaba cortante)** o por **bloqueo súbito de rotación de la bobina**. El caso número uno ocurre después de que una aguja se dobla o se rompe al tirar de un pantalón grueso: la punta de acero deja un **picotazo o rebaba microscópica** en el borde de la canasta plástica negra (en sistemas Drop-In de **Brother** y **Singer**) o en el agujero de la placa metálica, actuando como un bisturí cada vez que el lazo inferior pasa rozándola. El segundo culpable directo aparece cuando ignoras [por qué nunca debes rellenar una bobina a mano sin usar el devanador](/bobinas-canillas-y-enhebrado/por-que-no-debes-rellenar-una-bobina-a-mano-sin-usar-el-devanador/) o no corriges a tiempo [qué hacer si la bobina se llena en forma de cono](/bobinas-canillas-y-enhebrado/que-hacer-si-la-bobina-se-llena-solo-por-arriba-o-solo-por-abajo-en-cono/), ya que una espira floja se entierra entre las capas inferiores y clava la bobina en seco mientras el tirahilos tira hacia arriba con fuerza."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: por que se rompe el hilo de la bobina inferior",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Cómo aparece el extremo del hilo roto",
+        "Causa mecánica dentro del canillero",
+        "Prueba de verificación en 30 segundos",
+        "Solución definitiva"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Corte limpio como hecho con tijera a pocos milímetros de la placa",
+          "Rebaba o picotazo de aguja en la canasta plástica Drop-In o en el orificio de la placa metálica",
+          "Pasar una media de nylon fina o un bastoncillo de algodón por el borde de la canasta: si engancha fibras, hay rebaba",
+          "Pulir suavemente la marca con lija al agua grano 1500/2000 o reemplazar la canasta portabobina si el corte es profundo"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Extremo deshilachado y estirado; la bobina cuesta sacarla o el hilo está hundido en sí mismo",
+          "Bobina devanada floja / esponjosa o con hilo viejo debajo que atrapa la hebra al tirar",
+          "Presionar el hilo enrollado con la uña: si se hunde como una esponja, le faltó pasar por el disco pretensor",
+          "Vaciar la bobina y volver a devanarla pasando el hilo firmemente bajo el disco pretensor superior"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Se rompe al acelerar o al pasar costuras transversales gruesas (jeans)",
+          "Exceso de tensión en el muelle del canillero (>40 g) por pelusa compactada bajo la lámina metálica o tornillo muy apretado",
+          "Tirar del hilo inferior enhebrado: debe salir suave con una resistencia ligera (18–25 g en Drop-In)",
+          "Pasar una esquina de papel firme o hilo dental sin cera bajo la lámina de tensión del canillero para expulsar la pelusa"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Se traba al inicio mismo de la costura y corta la hebra inferior de golpe",
+          "La cola del hilo inferior quedó atrapada en la cuchilla lateral o bajo el borde en telas muy finas",
+          "Revisar si dejaste el hilo en la ranura cortahilos tras usar el sistema Quick-Set en tul o visillos",
+          "Sacar ambos hilos hacia arriba manualmente y sujetarlos hacia atrás al dar las primeras 3 puntadas"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre por que se rompe el hilo de la bobina inferior",
-      "text": "Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Diagnóstico técnico cuando se rompe exclusivamente el hilo de la bobina inferior"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar por que se rompe el hilo de la bobina inferior en tu máquina de coser"
+      "text": "Cómo una Mota de Pelusa Bajo la Lámina del Canillero Multiplica por Tres la Tensión Inferior"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "h2",
+      "text": "Protocolo en 4 Pasos para Eliminar las Roturas del Hilo Inferior"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Haz la prueba del hisopo de algodón en la canasta negra y la placa de aguja",
+          "text": "Retira los **2 tornillos** de la placa metálica, saca la canasta portabobinas de tu **Brother CS7000X**, **Brother XM2701** o **Singer Heavy Duty 4423 / 4452** y frota un hisopo de algodón seco alrededor del borde donde baja la aguja. Si el algodón deja hebras enganchadas en una muesca blanca, alisa esa rebaba con una lima de pulir uñas ultrafina (buffing block)."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Inspecciona los bordes de tu bobina Clase 15 (11.5 mm)",
+          "text": "Revisa que las dos caras de la bobina no tengan grietas ni muescas en el borde exterior y que cuando la sujetes por el hilo no tenga espiras flojas. Al empezar en tejidos delicados, recuerda [cuándo sí conviene sacar el hilo de la bobina hacia arriba manualmente](/bobinas-canillas-y-enhebrado/cuando-si-conviene-sacar-el-hilo-de-la-bobina-hacia-arriba-aunque-tengas-quick-set/) para que la cola inicial no se anude abajo."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Limpia bajo la lámina tensora del canillero con una tira de cartulina limpia",
+          "text": "Desliza con cuidado la esquina de una tarjeta de presentación o papel grueso por la ranura de tensión del canillero en el mismo sentido en que sale el hilo. Esto arrastra las semillas de pelusa sin doblar el fleje metálico."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Comprueba que el hilo superior no esté tirando con tensión excesiva (Dial en 4)",
+          "text": "Si el dial de tensión superior está en **7, 8 o 9**, el tirahilos superior jalará con tanta violencia del hilo de la bobina inferior en cada puntada que terminará reventándolo si este es más fino o de algodón antiguo. Devuelve la tensión superior a **4** y usa hilo de poliéster de buena calidad arriba y abajo."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando por que se rompe el hilo de la bobina inferior en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Tu canasta portabobinas tiene picotazos de aguja o necesitas bobinas Clase 15 (SA156) y agujas nuevas 130/705 H para evitar desvíos? Revisa la disponibilidad actual en las tarjetas de Amazon de esta página o consulta a nuestro Asesor IA para encontrar el repuesto exacto de tu máquina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre por que se rompe el hilo de la bobina inferior?",
-      "a": "Ocurre cuando el hilo quedó mal pasado por la ranura de tensión del canillero, cuando la bobina tiene una astilla en el borde o cuando usas hilo viejo reseco. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cómo es la prueba del yoyó para saber si mi caja de bobina metálica frontal tiene la tensión correcta?",
+      "a": "Coloca la bobina **Clase 15 (11.5 mm)** dentro del portabobinas metálico, pasa el hilo por la ranura y el muelle, y sostén el conjunto en el aire agarrando solo la punta del hilo. El portabobinas no debe caer por su propio peso, pero al dar un pequeño sacudón suave de muñeca debe descender entre **2 y 5 centímetros** y detenerse."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Usar hilo viejo o barato en la bobina inferior para ahorrar hace que se rompa más?",
+      "a": "Sí. El hilo de algodón viejo o guardado en lugares húmedos pierde hasta el **50 % de su resistencia a la tracción**. Haz la prueba del tirón con las manos: si una hebra se rompe sin esfuerzo como papel mojado, no la uses tampoco en la bobina inferior porque el tirón brusco del garfio la cortará a alta velocidad."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Debo cambiar toda la canasta negra del canillero si tiene un picotazo de aguja?",
+      "a": "Si la marca es superficial, basta con pulirla con papel de lija al agua de grano **1500 o 2000** hasta que al pasar la uña se sienta totalmente lisa. Si la aguja perforó el plástico dejando un cráter profundo o rompió el tope metálico de rotación, debes cambiar la canasta portabobinas (Bobbin Case) por una nueva compatible."
     }
   ],
   "related": [
-    "/bobinas-canillas-y-enhebrado/",
-    "/bobinas-canillas-y-enhebrado/prueba-del-sol-para-saber-si-un-carrete-de-hilo-viejo-ya-no-sirve-para-tu-bobina/",
-    "/bobinas-canillas-y-enhebrado/como-devanar-una-bobina-mientras-sigues-cosiendo-o-desde-otro-carrete/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/bobinas-canillas-y-enhebrado/que-hacer-si-la-bobina-se-llena-solo-por-arriba-o-solo-por-abajo-en-cono/",
+    "/bobinas-canillas-y-enhebrado/por-que-no-debes-rellenar-una-bobina-a-mano-sin-usar-el-devanador/",
+    "/bobinas-canillas-y-enhebrado/para-que-sirve-la-muesca-interior-del-eje-en-las-bobinas-clase-15/",
+    "/bobinas-canillas-y-enhebrado/cuando-si-conviene-sacar-el-hilo-de-la-bobina-hacia-arriba-aunque-tengas-quick-set/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-se-rompe-el-hilo-de-la-bobina-inferior-al-coser.webp"
 }

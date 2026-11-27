@@ -4,161 +4,133 @@
   "path": "/telas-hilos-y-puntadas/como-fruncir-tela-a-maquina-con-dos-lineas-paralelas-de-puntada-larga/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como fruncir tela con la maquina de coser",
   "title": "Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar",
-  "seoTitle": "Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar | Guía de Costura",
-  "metaDescription": "Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar: Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente.",
-  "quickAnswer": "Sobre como fruncir tela con la maquina de coser: Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar | guiadecostura.com",
+  "metaDescription": "Aprende cómo fruncir tela con la máquina de coser trazando dos líneas paralelas de puntada larga (4.5 mm) y baja tensión sin que el hilo se rompa al tirar.",
+  "excerpt": "Domina la técnica clásica de doble hilván a máquina para repartir pliegues uniformes en faldas, volantes y cabeceras de cortina sin nudos, roturas de hilo ni pellizcos al unir las piezas.",
+  "quickAnswer": "Para lograr un fruncido uniforme y resistente, configura el largo de puntada al máximo (**4.0 mm a 5.0 mm**), baja la tensión superior a **2 o 3** y cose **dos líneas paralelas** separadas por **6 mm** dentro del margen de costura, dejando hebras libres de **15 cm** sin rematar. Al tirar simultáneamente de los **dos hilos de la bobina**, la tela se desliza con suavidad y mantiene los pliegues alineados.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): Home sewing tutorial illustrating Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar: Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar' (como fruncir tela con la maquina de coser) for guiadecostura.com, featuring equipment in warm sand beige with matte black hardware, on a warm walnut table beside a sunlit window, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Fruncir Tela (para Cortinas, Cojines o Faldas) Haciendo 2 Costuras Paralelas con Largo 4.5 mm Sin Rematar"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como fruncir tela con la maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Pocas cosas resultan más frustrantes en costura doméstica que pasar diez minutos tirando con cuidado de un único hilo para rizar una falda de dos metros de ancho y que, justo cuando ya tenías los pliegues repartidos, la hebra se parta por la mitad y la tela vuelva a abrirse de golpe. Dentro de nuestro [catálogo de técnicas de telas, hilos y puntadas](/telas-hilos-y-puntadas/), el secreto de taller para que un fruncido jamás se rompa ni se tuerza al pasar bajo el prensatelas consiste en trazar **dos costuras paralelas** con el largo de puntada al máximo y modificar ligeramente la tensión del hilo antes de empezar."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como fruncir tela con la maquina de coser"
+      "text": "Por qué necesitas dos líneas paralelas y de cuál hilo debes tirar siempre"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como fruncir tela con la maquina de coser**:"
+      "text": "Cuando intentas fruncir con una sola línea de hilván a máquina, los pliegues pivotan libremente sobre ese único eje: en cuanto bajas el prensatelas para unir el volante al cuerpo de la prenda, la zapata metálica empuja las ondas hacia adelante y las aplasta de forma irregular. En cambio, al trazar **dos líneas paralelas separadas por 6 mm** entre sí —por ejemplo, una a **10 mm** del borde crudo y otra a **16 mm** si tu margen de costura definitivo es de **15 mm**—, los pliegues quedan bloqueados como raíles paralelos y puedes coser justo en medio de ambas líneas (a **13 mm**). Además, al bajar la tensión del hilo superior de **4 a 2** en tu **Brother CS7000X**, **Singer Heavy Duty 4452** o **Janome 2212**, el hilo de la bobina **Clase 15 de 11.5 mm** queda tendido casi recto por debajo de la tela sin entrelazarse con fuerza; por eso debes **tirar siempre de los dos hilos de la bobina** al mismo tiempo. Esta técnica es indispensable tanto al [preparar y coser franela de algodón](/telas-hilos-y-puntadas/como-coser-franela-de-algodon-para-pijamas-y-sabanas-de-invierno/) en batas infantiles como al [hacer costuras francesas impecables en cortinas vistas a contraluz](/telas-hilos-y-puntadas/como-hacer-costura-inglesa-o-francesa-en-cortinas-sin-forro-vistas-a-contraluz/)."
+    },
+    {
+      "type": "h2",
+      "text": "Proporción de tela, largo de puntada y tensión según el gramaje"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como fruncir tela con la maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de tejido",
+        "Ratio de ancho de corte",
+        "Largo de puntada",
+        "Tensión superior",
+        "Aguja 130/705 H recomendada"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Batista, gasa o visillo fino",
+          "2.5x a 3x el ancho final",
+          "4.0 mm",
+          "2.0 (Baja)",
+          "70/10 Universal o Microtex"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Popelina, percal o algodón medio",
+          "2x el ancho final",
+          "4.5 mm",
+          "2.5 (Media-baja)",
+          "80/12 Universal"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Franela, lino o loneta ligera de cojín",
+          "1.5x a 1.75x el ancho final",
+          "5.0 mm (Máximo)",
+          "3.0 (Ligeramente reducida)",
+          "90/14 Universal"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Tul o malla para faldas con volumen",
+          "3x el ancho final",
+          "4.5 mm - 5.0 mm",
+          "2.0 (Baja)",
+          "75/11 Punta de bola"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como fruncir tela con la maquina de coser",
-      "text": "Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Configuración de máquina y ratio de corte según el peso del tejido a fruncir"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como fruncir tela con la maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Procedimiento exacto sobre cómo fruncir tela con la maquina de coser sin roturas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Divide la pieza en cuartos o mitades con piquetes de 3 mm",
+          "text": "Dobla la tira que vas a fruncir por la mitad y luego otra vez por la mitad, marcando esos cuatro puntos con alfileres o diminutos cortes de 3 mm en el margen. Haz exactamente lo mismo en la pieza plana donde irá cosida para repartir el volumen de forma simétrica."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Cose las dos líneas paralelas a 10 mm y 16 mm sin rematar",
+          "text": "Selecciona puntada recta con largo de 4.5 mm a 5.0 mm y tensión superior en 2.5. Cose la primera línea a 10 mm del borde crudo y la segunda a 16 mm, prohibido pisar la palanca de retroceso al inicio o al final; deja colas de hilo sueltas de 15 cm en ambos extremos."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Tira de los dos hilos de bobina y bloquea en forma de ocho",
+          "text": "Sujeta juntas las dos hebras inferiores (las de la canilla) en un extremo y desliza la tela con suavidad hacia el centro hasta igualar las marcas de los cuartos con la pieza base. Clava un alfiler vertical en el extremo y enrolla los hilos en forma de número ocho alrededor del alfiler para que no se aflojen."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Une las piezas con puntada normal de 2.5 mm entre ambos hilvanes",
+          "text": "Restaura el largo de puntada a 2.5 mm y la tensión a 4. Cose ambas piezas derecho contra derecho pasando la aguja exactamente por el carril central (a 13 mm del borde, entre las dos líneas de fruncido) y, una vez terminado, tira del hilo de hilván que quedó visible a 16 mm para retirarlo en un segundo."
         }
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca intentes fruncir un paño de cortina o un volante de falda de **más de 1 metro de longitud** con una sola costura continua de extremo a extremo. La fricción acumulada en tramos largos supera la resistencia a la tracción del hilo estándar; interrumpe la costura en cada marca de mitad o cuarto, deja hebras de **15 cm** y frunce por sectores independientes de **50 a 70 cm**.",
+      "title": "La regla de oro para tramos de más de 1 metro de largo"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como fruncir tela con la maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Buscas una máquina que incluya control de velocidad o prensatelas fruncidor compatible para tus cortinas y prendas? Consulta a nuestro Asesor IA o revisa el catálogo actualizado en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como fruncir tela con la maquina de coser?",
-      "a": "Deja colas largas de 15 cm sin hacer remate, tira suavemente de los DOS hilos de la bobina al mismo tiempo y reparte los pliegues uniformemente. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cómo distingo rápido cuáles son los hilos de la bobina al terminar de coser?",
+      "a": "Coloca en la bobina inferior un hilo de un color diferente al del carrete superior. Así sabrás al instante cuál es la hebra de la canilla de la que debes tirar, y además será mucho más fácil localizarla y extraerla cuando hayas terminado de unir la prenda."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué la costura definitiva debe pasar en medio de las dos líneas de fruncido?",
+      "a": "Si coses justo encima de la línea de hilván con puntada corta de 2.5 mm, clavarás la aguja dentro de la hebra larga y luego te costará sacarla sin dejar restos de hilo atrapados. Al coser en el canal central entre las líneas de 10 mm y 16 mm, la costura definitiva sujeta los pliegues pero deja libre el hilván para retirarlo de un tirón."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué hago si la tela es tan pesada que incluso dos hilos de poliéster se rompen al tirar?",
+      "a": "Para lonetas gruesas o mezclilla donde el hilo normal puede ceder, coloca un cordón fino o hilo de tapicería sobre el margen y cose por encima un zigzag ancho (ancho 4.0 mm, largo 2.5 mm) sin pinchar el cordón. Luego tiras del cordón interior para fruncir sin riesgo de rotura."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/como-hacer-aplicaciones-applique-con-puntada-feston-o-zigzag-tupido-satin-stitch/",
-    "/telas-hilos-y-puntadas/que-es-la-cinta-al-bies-bias-tape-y-como-doblarla-para-rematar-curvas/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/como-coser-franela-de-algodon-para-pijamas-y-sabanas-de-invierno/",
+    "/telas-hilos-y-puntadas/como-hacer-costura-inglesa-o-francesa-en-cortinas-sin-forro-vistas-a-contraluz/",
+    "/telas-hilos-y-puntadas/como-hacer-un-ojal-con-cordoncillo-gimp-para-chaquetas-y-pantalones-gruesos/",
+    "/telas-hilos-y-puntadas/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-fruncir-tela-a-maquina-con-dos-lineas-paralelas-de-puntada-larga.webp"
 }

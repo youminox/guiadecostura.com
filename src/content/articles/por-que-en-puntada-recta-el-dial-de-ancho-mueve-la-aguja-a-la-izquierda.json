@@ -4,161 +4,129 @@
   "path": "/primera-maquina-y-principiantes/por-que-en-puntada-recta-el-dial-de-ancho-mueve-la-aguja-a-la-izquierda/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cambiar posicion de la aguja centro o izquierda",
   "title": "Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas",
-  "seoTitle": "Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas | Guía de Costura",
-  "metaDescription": "Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas: En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre.",
-  "quickAnswer": "Sobre cambiar posicion de la aguja centro o izquierda: En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas | guiadecostura.com",
+  "metaDescription": "Descubre cómo cambiar la posición de la aguja al centro o a la izquierda con el dial de ancho en puntada recta para coser cierres, vivos y pespuntes.",
+  "excerpt": "Aprende por qué el selector de ancho de puntada desplaza lateralmente la barra de la aguja cuando eliges costura recta y cómo aprovecharlo para pegar cremalleras o asentar dobladillos al milímetro.",
+  "quickAnswer": "En puntada recta no existe oscilación lateral, por lo que el **control de ancho de puntada (0 a 5 mm o 7 mm)** funciona como selector de **posición de aguja**. En máquinas como **Brother CS7000X** o **Brother XM2701**, ajustar el ancho a **0.0 mm** coloca la aguja a la izquierda y **3.5 mm** la sitúa al centro, mientras que en **Singer Heavy Duty 4423** el valor **0** la mantiene centrada.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): Home sewing tutorial illustrating Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas: En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, crisp bright editorial studio lighting with neutral warm tones. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas' (cambiar posicion de la aguja centro o izquierda) for guiadecostura.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Mover la Posición de la Aguja en Puntada Recta (Centro vs Izquierda) para Coser Cierres y Orillas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **cambiar posicion de la aguja centro o izquierda** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Primera Maquina Y Principiantes](/primera-maquina-y-principiantes/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Estás a punto de coser tu primera cremallera en un cojín o quieres pasar un pespunte de acabado a escasos **2 milímetros** del borde de un cuello, bajas el prensatelas y descubres que la aguja cae demasiado lejos de los dientes del cierre porque el plástico o metal del pie te impide acercar más la tela. Intentar empujar el tejido de lado solo provoca que la costura salga torcida y la aguja roce el metal. La solución ya viene integrada en el cabezal de tu máquina: cuando trabajas en **puntada recta**, el control de **ancho de puntada** deja de hacer oscilar la aguja y se convierte en un **desplazador micrométrico de posición lateral** (centro, izquierda o derecha), una función indispensable al aplicar la [técnica de la plancha y la regla para un dobladillo doble recto](/primera-maquina-y-principiantes/como-hacer-un-dobladillo-doble-simple-sin-que-quede-torcido/) o al coser cierres invisibles."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: cambiar posicion de la aguja centro o izquierda"
+      "text": "Por qué en Brother el 0 es izquierda y en Singer el 0 es centro: diferencias por marca"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **cambiar posicion de la aguja centro o izquierda**:"
-    },
-    {
-      "type": "table",
-      "caption": "Parámetros de taller verificados para: cambiar posicion de la aguja centro o izquierda",
-      "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
-      ],
-      "rows": [
-        [
-          "Clave técnica principal",
-          "En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
-        ],
-        [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
-        ],
-        [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
-        ]
-      ]
+      "text": "No todas las marcas codifican los milímetros del desplazador lateral en el mismo sentido, y desconocerlo explica por qué muchos usuarios creen que su aguja está \"descentrada de fábrica\". En máquinas computarizadas y mecánicas de **Brother** (como la **Brother CS7000X** o la **Brother ST371HD Strong & Tough**), cuando seleccionas la puntada recta estándar, el valor **0.0 mm coloca la aguja totalmente a la izquierda**, el valor **3.5 mm la sitúa exactamente en el centro** del orificio de la placa, y el valor **7.0 mm la desplaza al extremo derecho**. En modelos como la **Brother XM2701** o la **Janome 2212**, el selector de puntadas incluye directamente dos iconos de línea recta: uno con el punto al centro y otro con el punto a la izquierda. En cambio, en la serie **Singer Heavy Duty 4423 y 4452**, la máquina cuenta con una rueda dedicada de **3 posiciones de aguja (Izquierda - Centro - Derecha)** y el dial de **ancho en 0 mantiene la aguja centrada**, moviéndola hacia los lados conforme subes el ancho hacia **6.0 mm**. Al trabajar muy cerca de la orilla con la aguja desplazada a la izquierda, recuerda [usar el truco del retal guía al iniciar en esquinas](/primera-maquina-y-principiantes/el-truco-de-la-aranita-de-tela-leader-and-ender-para-empezar-costuras/) y [aprovechar la doble altura de la palanca del prensatelas](/primera-maquina-y-principiantes/para-que-sirve-la-palanca-elevadora-del-prensatelas-en-dos-alturas/) si estás pasando sobre el tope grueso de una cremallera de pantalón."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre cambiar posicion de la aguja centro o izquierda",
-      "text": "En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      "variant": "aviso",
+      "text": "Antes de pisar el pedal tras cambiar la posición de la aguja, comprueba qué prensatelas tienes puesto. Si usas un **prensatelas para cierres (letra I)** o un pie de puntada recta con agujero redondo pequeño, mover la aguja al lado equivocado hará que la punta **130/705 H** impacte contra el acero del prensatelas. Gira siempre el volante hacia ti una vuelta manual para verificar que entra libremente en la muesca.",
+      "title": "Peligro de impacto al usar el prensatelas de cremalleras (letra I)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar cambiar posicion de la aguja centro o izquierda en tu máquina de coser"
+      "text": "Equivalencia de posiciones de aguja en los modelos más vendidos de Amazon EE. UU."
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "table",
+      "headers": [
+        "Modelo de máquina",
+        "Aguja en el Centro",
+        "Aguja a la Izquierda",
+        "Aguja a la Derecha",
+        "Uso principal recomendado"
+      ],
+      "rows": [
+        [
+          "Brother CS7000X (computarizada)",
+          "Puntada 01 (Izq) a 3.5 mm / Puntada 02 (Centro)",
+          "Puntada 01 en ancho 0.0 mm (predeterminado)",
+          "Puntada 01 o 02 subida a 7.0 mm",
+          "Ajuste de precisión cada 0.5 mm para cierres y vivos"
+        ],
+        [
+          "Brother XM2701 (mecánica)",
+          "Puntada n.º 2 (Recta central)",
+          "Puntada n.º 3 (Recta izquierda)",
+          "No disponible (fija en centro o izquierda)",
+          "Cambio rápido girando el dial lateral de patrones"
+        ],
+        [
+          "Singer Heavy Duty 4423 / 4452",
+          "Palanca de posición al centro y ancho en 0",
+          "Palanca a la izquierda y subir dial de ancho",
+          "Palanca a la derecha y subir dial de ancho",
+          "Pespuntes gruesos en mezclilla y tapicería ligera"
+        ],
+        [
+          "Janome 2212 / Janome HD3000",
+          "Selector en Recta Central (ancho en 0)",
+          "Selector en Recta Izquierda (o ancho a 5.0 mm)",
+          "En HD3000 variable según dial de ancho",
+          "Costura con margen exacto de 1/4 o 5/8 de pulgada"
+        ]
+      ],
+      "caption": "Cómo colocar la aguja al centro, a la izquierda o a la derecha según tu modelo de máquina"
+    },
+    {
+      "type": "h2",
+      "text": "3 situaciones reales donde mover la aguja salva tu proyecto de costura"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "1. Coser pegado a los dientes de un cierre o cordón de tapicería (Piping)",
+          "text": "Cuando el prensatelas choca contra el relieve plástico de una cremallera o el cordón de un cojín, mantén el borde del pie apoyado contra el bulto y desplaza la aguja **1.5 a 2.5 mm hacia la izquierda (o derecha)**. Así acercas la línea de puntada al diente del cierre sin perder el apoyo plano de los dientes de arrastre."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "2. Pespuntear al filo (Edgestitching) de un dobladillo o cuello de camisa",
+          "text": "En lugar de intentar llevar la tela al ras del centro del prensatelas —donde el tejido suele resbalarse hacia un lado—, alinea el doblez del dobladillo con el **borde interior de la patilla izquierda del prensatelas J** y mueve la aguja **2.0 mm a la izquierda**. Obtendrás una línea paralela a **1.5 mm del canto** con apoyo total de ambos lados del pie."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "3. Aprovechar los dientes de arrastre exteriores en telas finas o elásticas",
+          "text": "El centro de la placa de aguja tiene un hueco ovalado de **5 a 7 mm** para permitir el zigzag. Si coses gasa, seda o satén con la aguja centrada, la tela tiende a hundirse en ese vacío; al cambiar la aguja a la **posición izquierda (0.0 mm en Brother)**, la punta clava directamente sobre la hilera izquierda de metal sólido y dientes de arrastre, eliminando frunces."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando cambiar posicion de la aguja centro o izquierda en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Buscas una máquina que te permita ajustar la posición de la aguja milímetro a milímetro desde una pantalla iluminada? Consulta a nuestro Asesor IA o revisa la disponibilidad actual de la Brother CS7000X, la Singer Heavy Duty 4423 y los prensatelas para cierres en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre cambiar posicion de la aguja centro o izquierda?",
-      "a": "En muchas máquinas, al elegir puntada recta y mover el selector de Ancho entre 0 y 5, la aguja se desplaza lateralmente para acercarse al borde del cierre. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué mi máquina Brother pone la aguja a la izquierda cada vez que la enciendo?",
+      "a": "En máquinas computarizadas de Brother como la CS7000X, la puntada número 01 viene programada de fábrica en posición izquierda (0.0 mm) porque ofrece mayor soporte sobre los dientes de arrastre izquierdos. Si prefieres arrancar siempre al centro, selecciona la puntada 02 o sube el ancho a 3.5 mm."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Puedo mover la posición de la aguja mientras está clavada en la tela?",
+      "a": "Detén el pedal de inmediato y sube la aguja hasta su punto más alto girando el volante hacia ti. Si mueves el dial de ancho o de posición mientras la punta está dentro del tejido, doblarás la aguja sistema 130/705 H y rasgarás las fibras de la prenda."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Cambiar la aguja a la izquierda altera las medidas grabadas en la placa metálica?",
+      "a": "El margen estándar de confección de ropa (5/8 de pulgada o 1.5 cm) y las líneas grabadas en la placa metálica de la máquina están calibradas tomando como referencia la posición central de la aguja. Si mueves la aguja 3.5 mm a la izquierda sin cambiar de guía, tu margen real aumentará a casi 1.9 cm."
     }
   ],
   "related": [
-    "/primera-maquina-y-principiantes/",
+    "/primera-maquina-y-principiantes/para-que-sirve-la-palanca-elevadora-del-prensatelas-en-dos-alturas/",
+    "/primera-maquina-y-principiantes/como-hacer-costura-francesa-para-no-necesitar-remalladora/",
     "/primera-maquina-y-principiantes/como-hacer-un-dobladillo-doble-simple-sin-que-quede-torcido/",
-    "/primera-maquina-y-principiantes/que-significa-el-ancho-y-largo-de-puntada-explicado-para-novatos/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/primera-maquina-y-principiantes/el-truco-de-la-aranita-de-tela-leader-and-ender-para-empezar-costuras/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-en-puntada-recta-el-dial-de-ancho-mueve-la-aguja-a-la-izquierda.webp"
 }

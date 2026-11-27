@@ -4,161 +4,128 @@
   "path": "/mantenimiento-cuidado-y-taller/como-hacer-un-cuaderno-de-muestras-de-tus-puntadas-y-telas-con-notas-de-aguja-y-tension/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuaderno de muestras y ajustes de maquina de coser",
   "title": "Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4'",
-  "seoTitle": "Tu Bitácora de Costura | Guía de Costura",
-  "metaDescription": "Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4': Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después.",
-  "quickAnswer": "Sobre cuaderno de muestras y ajustes de maquina de coser: Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4' | guiadecostura.com",
+  "metaDescription": "Crea tu cuaderno de muestras y ajustes de máquina de coser: archiva retales reales con datos exactos de aguja 130/705 H, largo de puntada y tensión ideal.",
+  "excerpt": "Deja de perder media hora adivinando qué configuración funcionó la última vez que cosiste lino, lycra o mezclilla. Arma un archivo físico de retales dobles con la receta exacta de tu máquina doméstica.",
+  "quickAnswer": "Para crear un cuaderno de muestras y ajustes funcional, cose cuadrados de tela doblados en **2 capas de 8 x 8 cm** usando hilo superior e inferior de colores contrastados, grápalos por su borde superior en hojas de cartulina de **200 g/m²** dentro de una carpeta de anillas y anota seis datos clave: **tipo de tela, aguja 130/705 H (calibre y punta), largo/ancho de puntada, dial de tensión superior, prensatelas y temperatura de planchado**.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Three-quarter editorial angle from slightly above on a bright worktable (50mm lens): Home sewing tutorial illustrating Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4': Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, crisp bright editorial studio lighting with neutral warm tones. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4'' (cuaderno de muestras y ajustes de maquina de coser) for guiadecostura.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tu Bitácora de Costura: Cómo Guardar un Retal Cosido con la Nota 'Cortina Lino: Aguja 90, Largo 3, Tensión 4'"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **cuaderno de muestras y ajustes de maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Mantenimiento Cuidado Y Taller](/mantenimiento-cuidado-y-taller/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Hace seis meses cosiste unas cortinas de lino en tu **Brother CS7000X** o subiste el bajo de unos jeans elásticos en tu **Singer Heavy Duty 4452** y la puntada quedó digna de escaparate; hoy vuelves a poner exactamente la misma tela bajo el prensatelas y pierdes veinticinco minutos entre puntadas fruncidas, bucles debajo de la tela y dudas sobre si aquella vez usaste una aguja **80/12** o **90/14**, largo **2.5 mm** o **3.5 mm** y tensión **3** o **5**. La memoria falla de un proyecto a otro, pero un **cuaderno de muestras y ajustes** (*Sewing Swatch Book*) con retales reales cosidos transforma cada prueba exitosa en una receta instantánea dentro de tu [sistema de mantenimiento, cuidado y taller](/mantenimiento-cuidado-y-taller/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: cuaderno de muestras y ajustes de maquina de coser"
+      "text": "Los 6 parámetros técnicos que toda ficha de tu bitácora de costura debe registrar"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **cuaderno de muestras y ajustes de maquina de coser**:"
+      "text": "Un muestrario útil no es un álbum decorativo de trozos de tela pegados al azar, sino un archivo de calibración mecánica vinculado específicamente a tu máquina de coser. Cada vez que des con la combinación exacta para un tejido nuevo, corta con precisión un cuadrado de **8 x 16 cm** —aprovechando lo aprendido sobre [cómo usar un cortador rotatorio de 45 mm y base de corte autocicatrizante](/mantenimiento-cuidado-y-taller/como-usar-un-cortador-rotatorio-de-45-mm-y-base-de-corte-autocicatrizante-para-cortinas-y-cojines/)—, dóblalo por la mitad a **8 x 8 cm** para que represente siempre las **2 capas reales de una costura** (jamás hagas pruebas en una sola capa de tela) y pásale tres líneas de costura: una recta en el sentido del hilo, una recta al bies (**45 grados**) y un sobrehilado o zigzag en el borde. Además, si acabas de lubricar tu máquina aplicando [la regla de una sola gota de aceite en el canillero](/mantenimiento-cuidado-y-taller/donde-poner-la-unica-gota-de-aceite-en-el-canillero-sin-manchar-tus-telas/) o moldeaste la muestra curva sobre un [cojín o jamón de sastre (Tailor's Ham)](/mantenimiento-cuidado-y-taller/como-hacer-un-cojin-o-jamon-de-sastre-tailors-ham-para-planchar-curvas-y-tiros-de-pantalon/), anota también cómo reaccionó el tejido al calor de la plancha."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: cuaderno de muestras y ajustes de maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tejido y número de capas",
+        "Aguja 130/705 H usada",
+        "Largo y ancho de puntada",
+        "Dial de tensión superior y prensatelas"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Cortina de lino rústico (240 g/m², 2 capas)",
+          "Universal 90/14 (código azul Schmetz)",
+          "Recta: largo 3.0 mm / Sobrehilado: zigzag 3.5 x 2.5 mm",
+          "Tensión 4.0 con prensatelas estándar J o doble arrastre"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Bajo de jeans vaqueros (13 oz, 3 capas en dobladillo)",
+          "Jeans / Denim 100/16 (código azul oscuro)",
+          "Recta: largo 3.5 mm a 4.0 mm (hilo pespunte arriba, universal en bobina Clase 15)",
+          "Tensión 4.5 a 5.0 ayudando en el cruce con nivelador de altura (Jean-a-ma-jig)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Visillo fino de poliéster / gasa (2 capas)",
+          "Microtex 70/10 o Universal 70/10 (código verde)",
+          "Recta corta: largo 2.0 mm (evita que la tela se frunza)",
+          "Tensión 3.0 a 3.5 con placa o inicio sobre papel de seda si se hunde"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Punto camiseta / Jersey con elastano (2 capas)",
+          "Stretch 75/11 o Ballpoint Jersey 80/12 (amarillo/naranja)",
+          "Zigzag estrecho: ancho 1.0 mm, largo 2.5 mm (o puntada elástica triple)",
+          "Tensión 3.5 reduciendo presión del prensatelas si el modelo lo permite"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre cuaderno de muestras y ajustes de maquina de coser",
-      "text": "Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Ejemplos reales de fichas de calibración para tu bitácora de costura doméstica"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar cuaderno de muestras y ajustes de maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Cómo montar tu carpeta de anillas de 8 x 8 cm para consultarla en 10 segundos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Elegir hojas de cartulina de 200 g/m² perforadas en carpeta de anillas A4 o Carta",
+          "text": "A diferencia de un cuaderno encuadernado en espiral fija —que se abomba y no cierra en cuanto pegas diez retales gruesos de mezclilla o cortina—, una carpeta de **2 o 3 anillas** con hojas de cartulina de **200 g/m²** te permite reorganizar las fichas por familias de tela y añadir páginas sin límite."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Coser la muestra doble de 8 x 8 cm con hilos de dos colores contrastados",
+          "text": "Para tus muestras de archivo, enhebra siempre un color claro arriba (ej. blanco o crema) y un color vivo en la bobina **Clase 15 de 11.5 mm** (ej. rojo o azul marino); así podrás ver con solo levantar la esquina del retal si el nudo del enlace quedó oculto exactamente en el centro de las dos capas."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Sujetar solo el borde superior del retal con una grapa o puntada a máquina",
+          "text": "No pegues el retal entero con pegamento escolar a la cartulina: sujétalo únicamente por su **borde superior con una grapa plana o un pespunte directo sobre el papel** para que puedas levantar la tela con los dedos, tocar su caída y examinar cómo quedó la puntada por el revés."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Completar la casilla de datos técnicos justo debajo de cada muestra",
+          "text": "Escribe junto al retal la fórmula abreviada: **Tela + Aguja 130/705 H + Hilo + Nº de Puntada + Largo/Ancho + Tensión Superior + Temperatura de Plancha**, añadiendo cualquier observación crítica (como *\"se deshilacha mucho: cortar margen de 2 cm\"*)."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "La página especial para el catálogo visual de las puntadas de tu máquina"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Reserva la primera hoja de tu carpeta para crear un **mapa real de las puntadas de tu propia máquina**. Los dibujos serigrafiados en la carcasa de una **Brother XM2701** (**27 puntadas**), una **Singer Heavy Duty 4452** (**32 puntadas**) o la tarjeta lateral de una **Brother CS7000X** (**70 puntadas**) están impresos a escala reducida y no muestran cómo luce la costura en tamaño real. Corta una tira de **lona de algodón crudo (muselina o lienzo) de 12 x 25 cm**, plancha entretela termoadhesiva firme por detrás y cose una fila de **4 cm** de cada una de las puntadas utilitarias y elásticas de tu máquina anotando con rotulador textil indeleble el código numérico y su largo óptimo al lado de cada línea.",
+      "title": "El mapa en lienzo real de las 12, 27, 32 o 70 puntadas de tu máquina"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando cuaderno de muestras y ajustes de maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Te faltan agujas clasificadas por color para cada tipo de tela, bobinas transparentes Clase 15 o prensatelas especiales para completar tu bitácora? Pregunta a nuestro Asesor IA o revisa las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre cuaderno de muestras y ajustes de maquina de coser?",
-      "a": "Engrapar un cuadradito de cada proyecto exitoso en una libreta con los ajustes que usaste te permite repetir el resultado perfecto meses después. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué la muestra del cuaderno siempre debe coserse con la tela doblada en dos capas?",
+      "a": "Porque nunca coses una prenda en una sola capa: tanto las costuras de unión como los dobladillos atraviesan como mínimo **2 o 3 capas de tejido**. Si calibras la tensión sobre una sola capa fina, el nudo del hilo quedará descompensado cuando pases a coser las dos piezas reales de la cortina o el pantalón."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué conviene anotar también la marca y el código de color de la aguja en la ficha?",
+      "a": "Porque con el paso del tiempo muchas agujas pierden su marca grabada en el vástago o solo se distinguen con lupa. Si anotas *\"Aguja Schmetz Universal 90/14 (franja azul + marrón)\"* o *\"Jeans 100/16 (azul + morado)\"*, podrás identificar la aguja en tu alfiletero de un solo vistazo."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Debo hacer fichas nuevas si cambio de máquina de coser o compro una segunda máquina?",
+      "a": "Sí. Aunque dos máquinas compartan agujas **130/705 H** y bobinas **Clase 15 de 11.5 mm**, el muelle del tensor superior y la presión de fábrica del prensatelas varían entre una **Singer Heavy Duty**, una **Brother** y una **Janome**. Anota en la esquina de la ficha en qué modelo hiciste la muestra."
     }
   ],
   "related": [
-    "/mantenimiento-cuidado-y-taller/",
-    "/mantenimiento-cuidado-y-taller/como-limpiar-manchas-de-tiza-o-aceite-de-maquina-en-una-prenda-recien-cosida/",
-    "/mantenimiento-cuidado-y-taller/que-es-la-regla-curva-francesa-y-la-regla-de-cadera-para-ajustar-pantalones/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/mantenimiento-cuidado-y-taller/por-que-nunca-debes-usar-aire-comprimido-en-spray-para-limpiar-tu-maquina-de-coser/",
+    "/mantenimiento-cuidado-y-taller/donde-poner-la-unica-gota-de-aceite-en-el-canillero-sin-manchar-tus-telas/",
+    "/mantenimiento-cuidado-y-taller/como-usar-un-cortador-rotatorio-de-45-mm-y-base-de-corte-autocicatrizante-para-cortinas-y-cojines/",
+    "/mantenimiento-cuidado-y-taller/como-hacer-un-cojin-o-jamon-de-sastre-tailors-ham-para-planchar-curvas-y-tiros-de-pantalon/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-hacer-un-cuaderno-de-muestras-de-tus-puntadas-y-telas-con-notas-de-aguja-y-tension.webp"
 }

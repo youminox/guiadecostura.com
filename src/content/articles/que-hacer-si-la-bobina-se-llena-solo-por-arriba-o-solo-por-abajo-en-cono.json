@@ -4,161 +4,114 @@
   "path": "/bobinas-canillas-y-enhebrado/que-hacer-si-la-bobina-se-llena-solo-por-arriba-o-solo-por-abajo-en-cono/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "bobina se llena solo de un lado maquina de coser",
   "title": "Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos",
-  "seoTitle": "Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos | Guía de Costura",
-  "metaDescription": "Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos: El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo.",
-  "quickAnswer": "Sobre bobina se llena solo de un lado maquina de coser: El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos | guiadecostura.com",
+  "metaDescription": "¿Tu bobina se llena solo de un lado en la máquina de coser formando un cono? Aprende a nivelar la altura del disco pretensor con un destornillador plano.",
+  "excerpt": "Cuando el hilo se acumula solo en la parte superior o inferior de la canilla, la altura del guía-hilos pretensor está descalibrada. Te explicamos cómo subirlo o bajarlo paso a paso sin herramientas caras.",
+  "quickAnswer": "Si la bobina se llena solo de un lado en tu máquina de coser formando un cono o pirámide, se debe a que el **guía-hilos del disco pretensor** está desnivelado respecto al centro de la canilla de **11.5 mm**. Para corregirlo, afloja media vuelta el tornillo central del pretensor, **baja el disco** si se llena demasiado por arriba o **súbelo** si se acumula abajo, y vuelve a apretar.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos: El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, soft natural morning window daylight with gentle warm shadows. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos' (bobina se llena solo de un lado maquina de coser) for guiadecostura.com, featuring equipment in graphite gray with subtle amber indicator details, beside a neat storage shelf in a sunlit modern room, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Tu Bobina Se Llena Más de un Lado que del Otro (En Forma de Cono) y Cómo Nivelar el Guía-Hilos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **bobina se llena solo de un lado maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Bobinas Canillas Y Enhebrado](/bobinas-canillas-y-enhebrado/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Colocas una canilla vacía en tu **Singer Heavy Duty 4423**, **Janome 2212** o **Brother XM2701**, pisas el pedal y a los pocos segundos observas que el hilo se amontona únicamente en la mitad inferior (o superior) del cilindro, formando una pirámide cónica que termina desbordando por un disco mientras la otra mitad sigue vacía. Si intentas coser con esa canilla deformada, la base ancha del cono frotará contra la caja portabobinas y bloqueará el desenrollado a mitad de una costura recta. Saber por qué la bobina se llena solo de un lado en la máquina de coser y cómo calibrar su guía forma parte del mantenimiento práctico que cubrimos en nuestro [especial de bobinas, canillas y enhebrado](/bobinas-canillas-y-enhebrado/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: bobina se llena solo de un lado maquina de coser"
+      "text": "Las dos causas reales del llenado en cono: bobina mal encajada o pretensor desnivelado"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **bobina se llena solo de un lado maquina de coser**:"
+      "text": "Antes de tocar ningún tornillo, comprueba que la bobina **Clase 15 (11.5 mm)** haya bajado hasta el fondo del eje del devanador: el poste metálico tiene una pequeña chaveta o muesca lateral con resorte que debe calzar dentro de la ranura interna del núcleo de la canilla. Si colocas la bobina sin alinear esa muesca, queda levantada **2 a 3 mm** por encima de su asiento y todo el hilo entra por la parte baja, creando un cono invertido. También debes verificar que el carrete gire con suavidad apoyado sobre el [circulito de fieltro del portacarretes vertical](/bobinas-canillas-y-enhebrado/para-que-sirve-el-circulito-de-fieltro-rojo-o-blanco-del-portacarretes-vertical/) y descartar fallos de embrague si [el devanador no gira cuando mueves el eje a la derecha](/bobinas-canillas-y-enhebrado/por-que-el-devanador-no-gira-cuando-mueves-el-eje-a-la-derecha/). Si la bobina ya hizo «clic» hasta la base y aun así carga en diagonal, la causa es que la altura del poste pretensor está desplazada respecto al plano medio (**5.75 mm** de altura) de la canilla."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: bobina se llena solo de un lado maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Forma que toma el hilo en la bobina",
+        "Causa geométrica de la entrada",
+        "Ajuste exacto del poste pretensor"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Cono ancho arriba y vacío abajo (forma de V)",
+          "El hilo llega desde un ángulo demasiado alto (> 7 mm)",
+          "Aflojar tornillo y BAJAR el guía-hilos pretensor 1 a 2 mm"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Pirámide ancha abajo y vacía arriba (forma de A)",
+          "El hilo entra demasiado bajo (< 4 mm) o la bobina no bajó al tope",
+          "Presionar la bobina hasta el clic o SUBIR el pretensor 1 a 2 mm"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Hilo enrollado debajo de la bobina en el eje",
+          "El hilo escapó de los platillos del pretensor al arrancar",
+          "Reenhebrar en forma de 8 asegurando que encaje en el muelle"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre bobina se llena solo de un lado maquina de coser",
-      "text": "El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Tabla de calibración de altura del disco pretensor según la forma del cono en la bobina Clase 15"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar bobina se llena solo de un lado maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Cómo nivelar el tornillo del guía-hilos pretensor en 3 pasos exactos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "1. Localiza el tornillo de regulación en el poste pretensor",
+          "text": "Observa la cabeza del disco pretensor de devanado (situado a la izquierda del devanador en **Brother CS7000X**, **Singer Heavy Duty 4452** o **Janome HD3000**): en su centro tiene un tornillo de cabeza plana o Phillips que fija la altura de la guía."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "2. Afloja solo media vuelta sin desmontar el resorte",
+          "text": "Con el destornillador plano incluido con tu máquina, gira el tornillo **1/2 vuelta en sentido antihorario** (nunca lo retires por completo para evitar que salte el muelle de compresión inferior)."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "3. Desliza la altura en dirección opuesta al bulto de hilo y aprieta",
+          "text": "Si la bobina se llenaba más por arriba, baja el disco pretensor **1 mm a 1.5 mm**; si se llenaba más por abajo, súbelo **1 mm a 1.5 mm**. Sujétalo firme en esa cota, aprieta el tornillo y comprueba el llenado con una canilla vacía."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "Por qué nunca debes coser con una bobina cónica ni guiar el hilo con el dedo desnudo"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca instales una bobina cargada en forma de cono dentro del canillero Drop-In ni intentes rellenar el hueco vacío empujando el hilo a toda velocidad con el dedo desnudo, ya que el poliéster a 1.000 rpm quema y corta la piel por fricción. Desenrolla el tramo mal cargado, ajusta el tornillo del pretensor un milímetro y vuelve a devanar desde cero para que las capas suban y bajen por sí solas de pared a pared.",
+      "title": "Qué hacer con una bobina a medio llenar en forma de pirámide"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando bobina se llena solo de un lado maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas bobinas Clase 15 indeformables o un juego de destornilladores de precisión para el mantenimiento de tu máquina? Consulta al Asesor IA del sitio o revisa la disponibilidad en tiempo real en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre bobina se llena solo de un lado maquina de coser?",
-      "a": "El disco pretensor superior tiene un tornillo: girarlo media vuelta sube o baja la altura de entrada del hilo para que se reparta plano de arriba a abajo. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué mi máquina nueva empezó a llenar las bobinas en cono si nunca toqué el tornillo?",
+      "a": "Suele ocurrir por dos motivos muy simples: o estás usando una bobina **Clase 66 (10.8 mm y caras curvas)** por error en una máquina diseñada para **Clase 15 (11.5 mm y caras planas)**, o la canilla no bajó hasta enganchar la muesca metálica con resorte del poste del devanador."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Qué pasa si el tornillo del pretensor de mi máquina gira pero el disco no sube ni baja a mano?",
+      "a": "En varias máquinas domésticas, el poste del pretensor tiene una rosca interna de elevación: en lugar de tirar de él hacia arriba o empujarlo con la mano, al girar el tornillo central con el destornillador el propio soporte del guía-hilos sube o desciende milimétricamente sobre su eje roscado."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué el hilo se mete por debajo de la bobina y se enreda en el eje metálico?",
+      "a": "Eso sucede cuando el disco pretensor está regulado tan bajo que la hebra pasa por debajo del disco inferior de la bobina **Clase 15**, o cuando olvidaste meter el hilo entre los platillos tensores y la hebra baila suelta sin tensión al arrancar."
     }
   ],
   "related": [
-    "/bobinas-canillas-y-enhebrado/",
-    "/bobinas-canillas-y-enhebrado/para-que-sirve-el-tope-blanco-del-devanador-de-bobinas/",
-    "/bobinas-canillas-y-enhebrado/por-que-es-obligatorio-pasar-el-hilo-por-el-inicio-de-la-bobina-de-adentro-hacia-afuera/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/bobinas-canillas-y-enhebrado/clips-sujeta-bobinas-para-guardar-la-bobina-junto-a-su-carrete-de-hilo-del-mismo-color/",
+    "/bobinas-canillas-y-enhebrado/para-que-sirve-el-circulito-de-fieltro-rojo-o-blanco-del-portacarretes-vertical/",
+    "/bobinas-canillas-y-enhebrado/por-que-el-hilo-se-enrolla-en-el-poste-del-portacarretes-y-frena-la-costura/",
+    "/bobinas-canillas-y-enhebrado/por-que-el-devanador-no-gira-cuando-mueves-el-eje-a-la-derecha/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/que-hacer-si-la-bobina-se-llena-solo-por-arriba-o-solo-por-abajo-en-cono.webp"
 }

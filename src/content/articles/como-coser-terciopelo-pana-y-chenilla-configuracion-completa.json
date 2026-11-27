@@ -4,161 +4,128 @@
   "path": "/telas-hilos-y-puntadas/como-coser-terciopelo-pana-y-chenilla-configuracion-completa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "configuracion maquina de coser para terciopelo y pana",
   "title": "Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo",
-  "seoTitle": "Ficha Técnica para Coser Terciopelo y Pana | Guía de Costura",
-  "metaDescription": "Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo: Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre.",
-  "quickAnswer": "Sobre configuracion maquina de coser para terciopelo y pana: Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo | guiadecostura.com",
+  "metaDescription": "Evita que el terciopelo, la pana y la chenilla patinen o se aplasten al coser: prensatelas Walking Foot, puntada 3.0-3.5 mm y costura a favor del pelo.",
+  "excerpt": "Aprende a controlar el desplazamiento del pelo en terciopelo, pana acanalada y chenilla mediante doble arrastre, hilván diagonal y ajustes de longitud de puntada que protegen la textura.",
+  "quickAnswer": "Para coser terciopelo, pana y chenilla sin que las capas se desfasen por el roce del pelo, instala un **prensatelas de doble arrastre (Walking Foot)**, cose siempre **a favor de la dirección del pelo** y fija previamente los márgenes con hilván diagonal. Configura un largo de puntada de **3.0 mm a 3.5 mm** con aguja **80/12** (terciopelo fino) o **90/14** (pana gruesa y chenilla de tapicería).",
+  "readingMinutes": 8,
   "image": {
-    "prompt": "Realistic editorial photography, Three-quarter editorial angle from slightly above on a bright worktable (50mm lens): Home sewing tutorial illustrating Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo: Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo' (configuracion maquina de coser para terciopelo y pana) for guiadecostura.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Ficha Técnica para Coser Terciopelo y Pana: Prensatelas Walking Foot y Costura a Favor del Pelo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **configuracion maquina de coser para terciopelo y pana** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Enfrentar dos piezas de terciopelo o de pana acanalada derecho contra derecho y meterlas directamente bajo el prensatelas estándar produce un fenómeno desconcertante: aunque empezaste con las esquinas perfectamente alineadas, al llegar al final de una costura de **50 cm** la capa superior sobresale entre **1.5 cm y 3 cm** respecto a la inferior y toda la unión presenta arrugas diagonales. Los miles de filamentos verticales del pelo (*nap* o *pile*) chocan entre sí y actúan como pequeños rodillos que empujan una tela sobre la otra. Aplicar la puesta a punto específica de nuestro [espacio técnico de telas, hilos y puntadas](/telas-hilos-y-puntadas/) evita tanto este desfase de capas como las marcas brillantes de aplastamiento."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: configuracion maquina de coser para terciopelo y pana"
+      "text": "Doble Arrastre (Walking Foot) y Costura a Favor del Pelo: Cómo Frenar el Efecto Escalera"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **configuracion maquina de coser para terciopelo y pana**:"
+      "text": "Para neutralizar el desplazamiento entre capas en terciopelo, pana de **8 a 21 canales** y chenilla de tapicería o cortinas, sustituye el pie normal por el **prensatelas de doble arrastre (Walking Foot)** incluido en modelos como la **Brother CS7000X** o la **Singer Heavy Duty 4452**. Además, si tu máquina cuenta con regulador de presión del prensatelas (presente en la **Janome HD3000** y en la serie **Singer Heavy Duty**), redúcelo un **30 % a 40 %** para que la suela no deje carriles aplastados sobre el pelo. Antes de coser, pasa la palma de la mano por el tejido para identificar el sentido suave y cose siempre **a favor de la dirección del pelo**. En tejidos de tapicería densos, combínalo con un [hilo de poliéster con núcleo continuo (Core-Spun)](/telas-hilos-y-puntadas/diferencia-entre-hilo-de-poliester-hilado-spun-y-poliester-con-nucleo-core-spun/) o consulta [hasta qué grosor de hilo de tapicería acepta una máquina doméstica](/telas-hilos-y-puntadas/que-hilo-usar-para-coser-cuero-bolsos-y-tapiceria-nylon-bondeado-vs-poliester-fuerte/) cuando confecciones cojines y butacas de chenilla."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: configuracion maquina de coser para terciopelo y pana",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tejido con Pelo / Textura",
+        "Aguja Recomendada (130/705 H)",
+        "Largo de Puntada y Tensión",
+        "Prensatelas y Sujeción Previa"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Terciopelo de seda o viscosa (vestidos/cortinas finas)",
+          "Microtex o Universal 70/10 – 80/12",
+          "3.0 mm / Tensión 3.5–3.8",
+          "Walking Foot + hilván diagonal con hilo fino"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Terciopelo elástico (Stretch velvet / patinaje y fiesta)",
+          "Stretch 130/705 H-S 75/11 o 80/12",
+          "Zigzag 1.5 x 2.8 mm o rayo / Tensión 3.5",
+          "Walking Foot + alfileres transversales cada 2 cm"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Pana fina (Babycord, 16–21 canales/pulgada)",
+          "Universal 80/12",
+          "2.8 mm – 3.0 mm / Tensión 4.0",
+          "Walking Foot + casado de canales en costuras"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Pana gruesa (8 canales) y Chenilla de tapicería/cortina",
+          "Universal o Jeans 90/14 – 100/16",
+          "3.5 mm / Tensión 4.2–4.8",
+          "Walking Foot + sobrehilado previo de bordes en chenilla"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre configuracion maquina de coser para terciopelo y pana",
-      "text": "Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Parámetros de aguja, puntada y arrastre para terciopelo, pana y chenilla"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar configuracion maquina de coser para terciopelo y pana en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Hilván Diagonal en Espiga y Sujeción en el Margen para No Dejar Cicatrices"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Corta todas las piezas del patrón con el pelo orientado en el mismo sentido",
+          "text": "El terciopelo y la pana cambian radicalmente de tono según les incida la luz: con el pelo hacia arriba el color se ve profundo y mate; con el pelo hacia abajo luce más claro y brillante. Marca una flecha en el revés de cada pieza antes de cortar para que toda la prenda o pareja de cortinas apunte en idéntica dirección."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Aplica alfileres finos o hilván en diagonal dentro del margen de costura",
+          "text": "En terciopelo delicado, sigue la regla sobre cómo sujetar tejidos delicados clavando alfileres extrafinos solo dentro del margen de costura para no dejar marcas en el cuerpo visible. Para costuras largas de cortinas o pantalones, realiza un hilván a mano en punto diagonal (espiga) a 2 mm de la línea de máquina: las puntadas oblicuas bloquean por completo el deslizamiento vertical entre las dos caras de pelo."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Alarga la puntada entre 3.0 mm y 3.5 mm y cose a velocidad moderada",
+          "text": "El volumen de los penachos de terciopelo, pana y chenilla añade espesor entre las bases tejidas. Ajusta el largo de puntada a 3.0 mm (3.5 mm en chenilla o pana gruesa) y mantén una velocidad constante de 400 a 500 puntadas por minuto siguiendo siempre la caída natural del pelo."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Vaporiza en vertical o sobre una cama de terciopelo sobrante",
+          "text": "Para abrir los márgenes sin aplastar el pelo, jamás apoyes la plancha sobre una tabla dura. Extiende un retal grande del mismo terciopelo o una toalla gruesa con el pelo hacia arriba sobre la mesa, coloca tu costura cara contra cara sobre ese colchón y aplica solo chorros de vapor a 1 cm de distancia, cepillando suavemente con un cepillo de ropa al enfriar."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "Control del Deshilachado Extremo (\"EfectoOruga\") al Cortar Chenilla de Tapicería y Cortinas"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "La chenilla se fabrica atrapando fibras cortas de pelo entre dos hilos de núcleo retorcidos. En cuanto pasas las tijeras por el tejido, esos penachos transversales empiezan a desprenderse en forma de pelusa gruesa (\"efecto oruga\") y un margen de costura de **1 cm** puede deshacerse en pocos minutos de manipulación. Al confeccionar cojines o cortinas de chenilla, deja márgenes generosos de **1.5 cm a 2.0 cm** y **sobrehila cada pieza por separado inmediatamente después de cortarla** (con remalladora o puntada de zigzag ancho **5.0 mm x 2.0 mm** en tu máquina doméstica) antes siquiera de hilvanar o ensamblar el proyecto.",
+      "title": "Sella los bordes de la chenilla en el mismo minuto en que la cortes"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando configuracion maquina de coser para terciopelo y pana en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas un prensatelas de doble arrastre (Walking Foot), agujas finas Microtex o agujas Stretch para terciopelo? Consulta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre configuracion maquina de coser para terciopelo y pana?",
-      "a": "Pasa la mano por la tela y cose siempre siguiendo la dirección suave del pelo con el prensatelas de doble arrastre. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Es mejor cortar el terciopelo y la pana con el pelo hacia arriba o hacia abajo?",
+      "a": "En confección de prendas de vestir y cortinas de alta decoración se prefiere orientar el pelo hacia arriba porque los filamentos abiertos absorben la luz y ofrecen un tono mucho más rico, saturado y profundo. En tapicería de asientos o pantalones de pana de uso diario se orienta hacia abajo para mayor resistencia al roce. Lo innegociable es que todas las piezas lleven la misma dirección."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo puedo recuperar una zona de terciopelo o pana que quedó brillante y aplastada por error?",
+      "a": "Si aún no se ha fijado de forma térmica irreversible, sujeta la prenda por el revés, aplica abundante vapor de plancha a 2 cm de distancia sin tocar la tela y pasa un cepillo de cerdas suaves o un trozo sobrante del propio terciopelo a contrapelo mientras la fibra está húmeda y caliente para levantar los filamentos."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué el hilván normal no basta en terciopelo y se recomienda el hilván diagonal?",
+      "a": "El hilván recto convencional permite que la capa superior se deslice longitudinalmente unos milímetros en cada puntada. En cambio, el hilván diagonal o punto de cruz (basting en espiga) cruza perpendicularmente el sentido de avance, frenando el movimiento de los pelos enfrentados antes de pasar bajo el Walking Foot."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/como-coser-tela-polar-fleece-y-franela-configuracion-completa/",
-    "/telas-hilos-y-puntadas/como-coser-cuero-sintetico-polipiel-y-vinilo-configuracion-completa/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/como-coser-lonas-de-toldo-y-fundas-impermeables-de-barbacoa-o-muebles-de-jardin/",
+    "/telas-hilos-y-puntadas/que-hilo-usar-para-coser-cuero-bolsos-y-tapiceria-nylon-bondeado-vs-poliester-fuerte/",
+    "/telas-hilos-y-puntadas/como-coser-seda-natural-y-raso-sin-usar-alfileres-que-dejen-marcas/",
+    "/telas-hilos-y-puntadas/diferencia-entre-hilo-de-poliester-hilado-spun-y-poliester-con-nucleo-core-spun/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-coser-terciopelo-pana-y-chenilla-configuracion-completa.webp"
 }

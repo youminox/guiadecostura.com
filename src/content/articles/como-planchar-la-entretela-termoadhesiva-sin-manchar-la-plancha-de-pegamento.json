@@ -4,161 +4,133 @@
   "path": "/telas-hilos-y-puntadas/como-planchar-la-entretela-termoadhesiva-sin-manchar-la-plancha-de-pegamento/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como pegar entretela termoadhesiva con la plancha",
   "title": "De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla",
-  "seoTitle": "De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla | Guía de Costura",
-  "metaDescription": "De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla: Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha.",
-  "quickAnswer": "Sobre como pegar entretela termoadhesiva con la plancha: Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla | guiadecostura.com",
+  "metaDescription": "Aprende cómo pegar entretela termoadhesiva con la plancha identificando el lado rugoso de resina y aplicando calor en seco sin manchar la suela.",
+  "excerpt": "Descubre cómo distinguir al tacto y a contraluz la cara con resina de la entretela, qué temperatura programar según el gramaje y por qué nunca debes deslizar la plancha ni usar vapor al fijarla.",
+  "quickAnswer": "La entretela termoadhesiva siempre tiene el pegamento en la cara que se siente **áspera al tacto** y muestra pequeños **puntitos brillantes de resina** al inclinarla bajo una lámpara. Para fijarla sin arruinar la plancha, coloca esa cara rugosa contra el **revés de la tela principal**, cubre con un paño de algodón seco y presiona verticalmente durante **10 a 15 segundos** a temperatura media (**130 °C - 150 °C**) sin arrastrar la suela.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla: Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla' (como pegar entretela termoadhesiva con la plancha) for guiadecostura.com, featuring equipment in deep navy blue with satin metallic trim, on a light terrazzo surface in a contemporary living space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "De Qué Lado Tiene el Pegamento la Entretela (El Lado con Puntitos Brillantes/Rugosos) y Cómo Plancharla"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como pegar entretela termoadhesiva con la plancha** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Basta con apoyar la suela caliente durante tres segundos sobre la cara equivocada de una entretela para escuchar un siseo químico y descubrir que una costra pegajosa de poliamida fundida acaba de arruinar tanto la base de tu plancha como el cuello de la camisa que estabas armando. Dentro de nuestra [guía técnica de telas, hilos y puntadas](/telas-hilos-y-puntadas/), uno de los tropiezos más frecuentes al estructurar vistas, puños o pretinas es no distinguir a primera vista cuál de las dos caras lleva la resina termoadhesiva o aplicar el calor arrastrando el electrodoméstico como si se tratara de quitar arrugas normales."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como pegar entretela termoadhesiva con la plancha"
+      "text": "Cómo identificar la cara con resina termoadhesiva al tacto y a contraluz"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como pegar entretela termoadhesiva con la plancha**:"
+      "text": "Toda entretela fusible —ya sea de papel no tejido tipo celulosa, de punto tricot o de algodón tejido como la clásica **Pellon SF101**— tiene una cara completamente mate y suave (el soporte textil) y otra recubierta con microgotas de adhesivo termoactivo. Para reconocerla sin margen de error, pasa las yemas de los dedos por ambos lados: el lado del pegamento se percibe **áspero, granulado o ligeramente azucarado**, mientras que el reverso es liso. Si la entretela es ultrafina y el tacto resulta dudoso, inclínala a **45 grados** bajo una lámpara de luz directa o junto a una ventana; verás miles de **puntitos brillantes de resina** distribuidos en cuadrícula. Esa cara rugosa y brillante debe colocarse siempre mirando hacia el **revés de tu tela principal**. Además, antes de aplicar calor, recorta **entre 3 mm y 5 mm** de todo el contorno de la entretela para que no invada los márgenes de costura, una precaución vital cuando combinas refuerzos internos con [técnicas para sujetar seda y satén delicado sin dejar marcas](/telas-hilos-y-puntadas/como-coser-seda-natural-y-raso-sin-usar-alfileres-que-dejen-marcas/) ni engrosar los bordes que luego coserás con un `[hilo de poliéster con núcleo core-spun](/telas-hilos-y-puntadas/diferencia-entre-hilo-de-poliester-hilado-spun-y-poliester-con-nucleo-core-spun/)` en tu **Brother CS7000X** o **Janome 2212**."
+    },
+    {
+      "type": "h2",
+      "text": "Parámetros de temperatura y tiempo según el tipo de entretela"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como pegar entretela termoadhesiva con la plancha",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de entretela",
+        "Textura del adhesivo",
+        "Temperatura de plancha",
+        "Tiempo de presión vertical",
+        "Uso recomendado"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "No tejida ligera (25 - 35 g/m²)",
+          "Puntitos finos apenas perceptibles",
+          "120 °C - 130 °C (Seda / Sintético)",
+          "8 a 10 segundos en seco",
+          "Vistas de blusas, gasas y viscosa"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Tejida de algodón (55 - 65 g/m²)",
+          "Granulado uniforme y brillante",
+          "140 °C - 150 °C (Lana / Algodón medio)",
+          "12 a 15 segundos con paño húmedo",
+          "Cuellos camiseros, puños y pretinas"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Punto tricot elástico (40 - 50 g/m²)",
+          "Resina elástica microscópica",
+          "130 °C - 140 °C (Lana suave)",
+          "10 a 12 segundos sin arrastrar",
+          "Prendas de jersey, chaquetas de punto y sastrería"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Rígida para bolsos (100+ g/m²)",
+          "Capa continua o grano grueso denso",
+          "150 °C - 165 °C (Algodón)",
+          "15 a 18 segundos por ambas caras",
+          "Bolsos estructurados, viseras y cinturones"
         ]
-      ]
+      ],
+      "caption": "Tiempos de presión y ajustes térmicos según la familia de entretela termoadhesiva"
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como pegar entretela termoadhesiva con la plancha",
-      "text": "Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      "variant": "aviso",
+      "text": "Si deslizas la plancha hacia adelante y hacia atrás mientras la resina está derretida, empujarás la entretela un par de milímetros fuera de su sitio y crearás bolsas de aire conocidas como «piel de naranja». El calor debe aplicarse mediante **presión vertical estática**: levanta la plancha, bájala en el bloque contiguo solapando **2 cm** y deja enfriar la pieza completamente en horizontal durante **5 minutos** antes de moverla para que el polímero cristalice.",
+      "title": "Por qué deslizar la plancha genera burbujas y despega los bordes"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como pegar entretela termoadhesiva con la plancha en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a paso sobre cómo pegar entretela termoadhesiva con la plancha limpia"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Protege la tabla y rebaja los márgenes a 5 mm",
+          "text": "Corta la pieza de entretela con la misma forma del patrón pero vaciando 5 mm de todo el perímetro exterior (y las esquinas a 45°) para que el pegamento no sobresalga ni manche la funda de la tabla de planchar."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Arma el sándwich con papel de hornear o muselina de algodón",
+          "text": "Coloca la tela principal con el revés hacia arriba, apoya encima la entretela con los puntitos rugosos hacia abajo (cara con pegamento contra revés de la tela) y cubre todo con un pliego de papel sulfurizado de cocina o un retal de lienzo blanco de algodón."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Presiona en vertical durante 12 segundos por sección",
+          "text": "Con el selector en temperatura de lana/algodón medio (140 °C), posa la plancha con firmeza cargando el peso de tu brazo durante 12 segundos. Si el fabricante pide humedad, humedece ligeramente el paño protector con un pulverizador en lugar de disparar chorros violentos de vapor que enfrían la resina antes de fundirla."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Comprueba la fusión en una esquina y deja enfriar en plano",
+          "text": "Una vez fría la pieza tras 5 minutos de reposo, intenta levantar una esquina con la uña: si los puntitos desaparecieron y ambas capas se mueven como una sola tela, ya puedes pasar a la máquina de coser con una aguja universal 130/705 H de grosor 80/12."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como pegar entretela termoadhesiva con la plancha en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Tienes dudas sobre qué gramaje de entretela o qué aguja universal 130/705 H elegir para tu proyecto? Consulta a nuestro Asesor IA o revisa la disponibilidad en tiempo real de máquinas y accesorios de costura en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como pegar entretela termoadhesiva con la plancha?",
-      "a": "Toca ambas caras: los puntitos ásperos y brillantes son la resina adhesiva que debe mirar CONTRA el revés de tu tela; presiona 10 segundos sin arrastrar la plancha. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cómo limpio la suela de la plancha si ya se manchó con pegamento de entretela?",
+      "a": "Apaga la plancha y, mientras la suela aún esté tibia, frota una hoja de papel encerado o un paño de algodón impregnado con bicarbonato de sodio y unas gotas de agua. Nunca uses estropajos metálicos ni cuchillas, ya que rayarían el recubrimiento cerámico o de teflón de la base."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué la entretela se despega o hace burbujas después del primer lavado?",
+      "a": "Ocurre por dos motivos: la temperatura de la plancha era demasiado baja para fundir por completo la resina de poliamida, o moviste la tela antes de que se enfriara. Para corregirlo, vuelve a cubrir con un paño de algodón ligeramente húmedo y presiona con peso firme durante 15 segundos completos."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿En qué dirección se debe cortar la entretela termoadhesiva?",
+      "a": "La entretela tejida o de tricot tiene hilo longitudinal (urdimbre) y transversal (trama); debes cortarla respetando la misma dirección del hilo de tu tela exterior para que no deforme la caída. En cambio, la entretela no tejida de celulosa no tiene dirección de hilo y puede cortarse en cualquier ángulo."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/que-es-la-cinta-al-bies-bias-tape-y-como-doblarla-para-rematar-curvas/",
-    "/telas-hilos-y-puntadas/que-es-la-entretela-interfacing-termoadhesiva-y-por-que-da-acabado-profesional/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/que-hilo-usar-para-coser-cuero-bolsos-y-tapiceria-nylon-bondeado-vs-poliester-fuerte/",
+    "/telas-hilos-y-puntadas/como-coser-seda-natural-y-raso-sin-usar-alfileres-que-dejen-marcas/",
+    "/telas-hilos-y-puntadas/diferencia-entre-hilo-de-poliester-hilado-spun-y-poliester-con-nucleo-core-spun/",
+    "/telas-hilos-y-puntadas/como-rematar-una-costura-en-telas-muy-finas-anudando-a-mano-o-con-puntada-corta/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-planchar-la-entretela-termoadhesiva-sin-manchar-la-plancha-de-pegamento.webp"
 }

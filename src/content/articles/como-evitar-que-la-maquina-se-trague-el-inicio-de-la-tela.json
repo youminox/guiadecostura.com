@@ -4,161 +4,128 @@
   "path": "/primera-maquina-y-principiantes/como-evitar-que-la-maquina-se-trague-el-inicio-de-la-tela/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que la maquina de coser se traga la tela al empezar",
   "title": "Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo)",
-  "seoTitle": "Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo) | Guía de Costura",
-  "metaDescription": "Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo): Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas.",
-  "quickAnswer": "Sobre por que la maquina de coser se traga la tela al empezar: Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo) | guiadecostura.com",
+  "metaDescription": "Descubre por qué la máquina de coser se traga la tela al empezar por el agujero de la placa y aplica 4 técnicas infalibles para arrancar sin atascos.",
+  "excerpt": "Evita que la aguja empuje las esquinas y telas finas hacia la caja de la bobina en la primera puntada sujetando las hebras traseras, adelantando el punto de inicio o usando papel de seda.",
+  "quickAnswer": "La máquina de coser se traga el inicio de la tela porque, al pinchar en el extremo mismo del borde, los **dientes de arrastre delanteros** aún no sujetan el tejido y la aguja lo empuja por el **orificio ovalado de 7 mm** de la placa metálica. Para evitarlo, sujeta los dos hilos hacia atrás con firmeza durante las primeras **3 puntadas** y clava la aguja a **1.5 cm** del borde superior.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo): Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo)' (por que la maquina de coser se traga la tela al empezar) for guiadecostura.com, featuring equipment in deep navy blue with satin metallic trim, on a light terrazzo surface in a contemporary living space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Máquina 'Se Come' o Hunde la Punta de la Tela al Empezar a Coser (y Cómo Evitarlo)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **por que la maquina de coser se traga la tela al empezar** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Primera Maquina Y Principiantes](/primera-maquina-y-principiantes/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Colocas la esquina de tu tela bajo el prensatelas, pisas el pedal para dar la primera puntada y, en lugar de avanzar, escuchas un golpe seco: la aguja ha empujado la punta del tejido hacia adentro del agujero metálico de la placa, la máquina se queda trabada en el sitio y al levantar el pie descubres que la tela está atrapada en la caja de la bobina con un nudo de seis hilos. Este fenómeno —conocido en cualquier taller como que \"la máquina se come o se traga la tela al empezar\"— no significa que tu equipo esté defectuoso. Es una consecuencia física de la geometría entre el **orificio ovalado de 5 a 7 mm** de la placa de aguja y la posición de los **dientes de arrastre**, y puedes erradicarlo para siempre aprendiendo a sujetar las colas de hilo o a [aplicar el truco de la arañita o retal guía (Leader Fabric)](/primera-maquina-y-principiantes/el-truco-de-la-aranita-de-tela-leader-and-ender-para-empezar-costuras/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: por que la maquina de coser se traga la tela al empezar"
+      "text": "La física debajo del prensatelas: por qué falla la primera puntada en el borde"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **por que la maquina de coser se traga la tela al empezar**:"
-    },
-    {
-      "type": "table",
-      "caption": "Parámetros de taller verificados para: por que la maquina de coser se traga la tela al empezar",
-      "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
-      ],
-      "rows": [
-        [
-          "Clave técnica principal",
-          "Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
-        ],
-        [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
-        ],
-        [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
-        ]
-      ]
+      "text": "Si observas la placa de acero inoxidable de tu **Singer Heavy Duty 4423**, **Brother XM2701** o **Janome 2212**, verás que los dientes de arrastre forman una **U invertida** alrededor del agujero por donde baja la aguja, pero la barra principal de tracción está situada **detrás del orificio**. Cuando colocas la orilla misma de la tela (**a 1 o 2 mm del borde**) justo debajo de la aguja, la mitad trasera del prensatelas cae en el vacío y se inclina hacia atrás; en el instante en que la aguja **130/705 H** desciende para perforar el tejido, no hay metal debajo que sostenga las fibras ni dientes traseros que tiren de ellas, por lo que la punta de la aguja hunde la esquina directamente hacia el canillero de la **bobina Clase 15**. Además, si las dos hebras de hilo (superior e inferior) están sueltas, la palanca tirahilos da un tirón brusco en el primer ciclo y arrastra esa cola hacia abajo. Para evitarlo en costuras delicadas —como al [hacer una costura francesa limpia en tejidos finos](/primera-maquina-y-principiantes/como-hacer-costura-francesa-para-no-necesitar-remalladora/)—, combina siempre la sujeción manual de los hilos con la opción de [desplazar la posición de la aguja en puntada recta](/primera-maquina-y-principiantes/por-que-en-puntada-recta-el-dial-de-ancho-mueve-la-aguja-a-la-izquierda/) hacia la izquierda para apoyar la tela sobre metal sólido."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre por que la maquina de coser se traga la tela al empezar",
-      "text": "Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      "variant": "aviso",
+      "text": "Si la punta de la tela ya se hundió dentro del agujero de la placa, **jamás tires de la prenda con fuerza hacia arriba** porque doblarás la barra de la aguja o descolocarás el portabobinas negro. Primero sube la aguja al máximo con el volante, levanta el prensatelas, abre la tapa transparente de la bobina y corta con tijera fina los hilos enredados abajo; la tela saldrá sola sin rasgarse.",
+      "title": "Cómo liberar la tela tragada sin desajustar el canillero de la bobina"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar por que la maquina de coser se traga la tela al empezar en tu máquina de coser"
+      "text": "Causas mecánicas por las que se hunde la tela y su solución inmediata"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "table",
+      "headers": [
+        "Causa exacta del atasco",
+        "Qué ocurre bajo el prensatelas",
+        "En qué telas pasa más",
+        "Solución técnica definitiva"
+      ],
+      "rows": [
+        [
+          "Empezar exactamente en el filo (a 0–2 mm)",
+          "Los dientes traseros no tocan la tela y el pie queda inclinado",
+          "Cualquier tejido, especialmente esquinas en ángulo agudo",
+          "Clavar la aguja a 1.5 cm del borde, dar 2 puntadas atrás y avanzar"
+        ],
+        [
+          "Dejar los dos hilos sueltos al pisar el pedal",
+          "La palanca tirahilos absorbe la cola suelta y la anuda en la bobina",
+          "Algodón, popelina y reparaciones cotidianas",
+          "Sujetar ambos hilos tensos hacia atrás y a la izquierda en las primeras 3 puntadas"
+        ],
+        [
+          "Aguja despuntada o demasiado gruesa (ej. 100/16 en gasa)",
+          "La punta golpea la fibra sin perforarla y la empuja como un émbolo",
+          "Seda, gasa, viscosa, satén y punto fino (jersey)",
+          "Cambiar a aguja nueva 70/10 o Microtex 60/8 de punta aguda"
+        ],
+        [
+          "Orificio ancho de 7 mm para zigzag usado en costura recta",
+          "Queda una cámara vacía demasiado grande debajo de la aguja central",
+          "Telas blandas, encajes y tiras estrechas",
+          "Mover la aguja a posición izquierda (0.0 mm) o poner papel de seda debajo"
+        ]
+      ],
+      "caption": "Diagnóstico rápido cuando la máquina hunde el inicio del tejido en el orificio de la placa"
+    },
+    {
+      "type": "h2",
+      "text": "4 técnicas paso a paso para que tu máquina arranque limpia desde el primer milímetro"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "1. Sujeta las dos hebras de hilo de 12 cm hacia atrás con tu mano izquierda",
+          "text": "Antes de bajar la aguja, asegúrate de que tanto el hilo de la aguja como el de la bobina pasen **por debajo de la ranura del prensatelas hacia atrás**. Sujétalos con dos dedos manteniendo una tensión suave durante las **primeras 3 puntadas**; eso impide físicamente que sean succionados hacia el canillero."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "2. Arranca a 1.5 cm del borde y usa el botón de retroceso hacia la orilla",
+          "text": "Nunca claves la primera puntada en el vacío del borde. Coloca la tela de modo que la aguja baje **1.5 cm (media pulgada) dentro del tejido**, donde todos los dientes de arrastre ya muerden la prenda. Da **2 o 3 puntadas en reversa** hasta llegar al borde, suelta el botón de retroceso y cose hacia adelante con normalidad."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "3. Coloca un trozo de papel de seda o filtro de café debajo de telas muy finas",
+          "text": "Cuando cosas gasa, tul, encaje o jersey ultraligero que se hunde incluso a mitad de costura, pon una tira de **papel de seda (tissue paper)** o papel de horno debajo de la esquina inicial. El papel cubre el hueco de **7 mm** de la placa metálica y se arranca con los dedos sin esfuerzo al terminar la costura."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "4. Revisa que tu aguja 130/705 H tenga menos de 8 horas de uso real",
+          "text": "Una aguja con la punta microdoblada tras haber chocado con un alfiler no corta entre los hilos de la tela, sino que actúa como un martillo romo que empuja la tela hacia el agujero inferior. Instala una aguja nueva calibre **75/11 o 80/12** siempre que inicies un proyecto en tejido delicado."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando por que la maquina de coser se traga la tela al empezar en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas renovar tu juego de agujas universales 130/705 H por calibres o buscar una máquina con arranque suave electrónicamente controlado? Consulta a nuestro Asesor IA o revisa la disponibilidad actual de las agujas Singer/Schmetz y de la Brother CS7000X en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre por que la maquina de coser se traga la tela al empezar?",
-      "a": "Empieza a clavar la aguja a 1 cm del borde trasero (no en el filo mismo) y sujeta las dos colas de hilo hacia atrás durante las primeras 3 puntadas. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué mi máquina se traga la tela justo cuando presiono el botón de retroceso al empezar?",
+      "a": "Cuando presionas la palanca de marcha atrás desde el primer milímetro, los dientes empujan el borde de la tela hacia ti (hacia la parte delantera del agujero de la placa, donde hay menos soporte metálico). Siempre debes dar primero 2 o 3 puntadas hacia adelante antes de accionar el retroceso."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Para qué sirve una placa de aguja de agujero redondo (Straight Stitch Plate)?",
+      "a": "Una placa de puntada recta tiene un único orificio circular diminuto de unos 1.5 a 2.0 mm en lugar de la ranura ovalada de 7 mm. Como el metal rodea la aguja por completo sin dejar vacío, es físicamente imposible que la tela se hunda, aunque solo sirve para costura recta central."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué siempre hay que levantar el prensatelas antes de intentar sacar una tela atascada?",
+      "a": "Al levantar el prensatelas arriba del todo, los discos de tensión superiores se abren y liberan el hilo que estaba tenso haciendo el nudo debajo de la placa. Si intentas tirar de la tela con el prensatelas abajo, los discos frenan el hilo superior y aprietan aún más el atasco."
     }
   ],
   "related": [
-    "/primera-maquina-y-principiantes/",
+    "/primera-maquina-y-principiantes/como-hacer-costura-francesa-para-no-necesitar-remalladora/",
+    "/primera-maquina-y-principiantes/por-que-en-puntada-recta-el-dial-de-ancho-mueve-la-aguja-a-la-izquierda/",
     "/primera-maquina-y-principiantes/el-truco-de-la-aranita-de-tela-leader-and-ender-para-empezar-costuras/",
-    "/primera-maquina-y-principiantes/que-hago-si-me-desvio-de-la-linea-recta-a-mitad-de-la-costura/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/primera-maquina-y-principiantes/como-saber-si-el-hilo-entro-bien-en-los-discos-de-tension/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-evitar-que-la-maquina-se-trague-el-inicio-de-la-tela.webp"
 }

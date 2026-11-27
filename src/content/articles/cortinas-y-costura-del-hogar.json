@@ -3,159 +3,130 @@
   "pillar": "cortinas-y-costura-del-hogar",
   "path": "/cortinas-y-costura-del-hogar/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "cómo coser cortinas en máquina de coser doméstica",
   "title": "Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso",
-  "seoTitle": "Cómo Coser Cortinas Rectas, Blackout y Cojines con tu Máquina de Coser",
-  "metaDescription": "Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso: hub completo con 55 guías sobre cálculo de metros de tela, confección de cortinas rectas, con cinta fruncidora, ojales o forro blackout usando el prensatelas de doble arrastre (Walking Foot), fundas de cojín y manteles y ofertas en Amazon EE. UU.",
-  "excerpt": "Explora las 55 guías especializadas de este silo sobre cálculo de metros de tela, confección de cortinas rectas, con cinta fruncidora, ojales o forro blackout usando el prensatelas de doble arrastre (Walking Foot), fundas de cojín y manteles.",
-  "quickAnswer": "En esta sección principal de Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso reunimos 55 guías verificadas sobre cálculo de metros de tela, confección de cortinas rectas, con cinta fruncidora, ojales o forro blackout usando el prensatelas de doble arrastre (Walking Foot), fundas de cojín y manteles, diseñadas para ayudarte a elegir tu primera máquina de coser, dominar proyectos desde arreglar un pantalón hasta coser cortinas y acertar con agujas, bobinas y prensatelas compatibles en Amazon.",
-  "readingMinutes": 8,
+  "seoTitle": "Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso | guiadecostura.com",
+  "metaDescription": "Guía práctica sobre cómo coser cortinas en máquina de coser doméstica: manejo de 3 metros de tela, dobladillos sin ondas, cinta de ollaos y blackout.",
+  "excerpt": "Evita que los laterales de tus cortinas tiren o se ondulen al colgarlas: técnicas de taller para gestionar metros de lino, terciopelo o blackout en una mesa doméstica con acabado de tapicero.",
+  "quickAnswer": "El secreto de cómo coser cortinas en máquina de coser doméstica sin que las costuras laterales queden fruncidas consiste en anular el tirón por gravedad de los 2,5 o 3 metros de tela apoyando todo el paño a la izquierda de la máquina y aumentando el largo de puntada a 3,5 mm. En tejidos pesados como blackout, terciopelo o chenilla, es imprescindible instalar el prensatelas de doble arrastre (Walking Foot) con aguja 90/14.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Natural beige linen curtain fabric being sewn straight on a sewing machine with an wide extension table and walking foot near a bright window, realistic interior photo",
-    "alt": "Confección de cortinas de lino natural en máquina de coser con mesa extensible y prensatelas de doble arrastre"
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso' (cómo coser cortinas en máquina de coser doméstica) for guiadecostura.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a warm walnut table beside a sunlit window, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub central de **Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso** en **GuiaDeCostura.com**. Aquí reunimos toda la experiencia práctica de taller, pruebas reales de costura y criterios de compra sobre **cálculo de metros de tela, confección de cortinas rectas, con cinta fruncidora, ojales o forro blackout usando el prensatelas de doble arrastre (Walking Foot), fundas de cojín y manteles**, organizados bajo una arquitectura sin canibalización para que encuentres el modelo de máquina o el repuesto 100 % compatible antes de comprar en Amazon Estados Unidos (`amazon.com`) o España (`amazon.es`)."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres tu primera máquina de coser fácil y completa con mesa ancha como la **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, un motor potente para subir dobladillos de jeans y coser cortinas pesadas como la **[Singer Heavy Duty 4423](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)** o la opción económica n.º 1 por menos de $150 como la **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, dominar las guías de este silo te ahorrará tiempo, dinero y agujas rotas."
+      "text": "Compras seis metros de lino o tela térmica para las ventanas del salón, dedicas la tarde a medir con cinta métrica sobre el suelo, pasas la máquina por los laterales y, cuando cuelgas la cortina en la barra, descubres que ambos bordes hacen ondas y tiran hacia arriba como si el hilo hubiera encogido. Ese defecto clásico de confección casera rara vez se debe al dial de tensión: ocurre porque mientras cosías una costura recta de **2,60 metros**, el peso del paño que colgaba por fuera de tu mesa tiraba de la tela hacia atrás, acortando cada puntada y desfasando las capas. Antes incluso de poner la tijera sobre la tela, revisa [por qué debes lavar siempre el algodón y el lino antes de cortar tus cortinas para evitar un encogimiento del 5 %](/cortinas-y-costura-del-hogar/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas/)."
     },
     {
       "type": "h2",
-      "text": "Qué aprenderás en Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso"
+      "text": "Cómo coser cortinas en máquina de coser doméstica sin que las capas se desfasen"
     },
     {
       "type": "p",
-      "text": "En cada una de las **55 guías especializadas** de esta categoría verificamos datos reales que los folletos comerciales suelen omitir: el **presupuesto real en dólares**, la **facilidad de enhebrado y control del pedal para principiantes**, los **proyectos que puedes hacer con cada modelo** (desde arreglar un pantalón de vestir o un jean hasta confeccionar cortinas con forro blackout) y la **compatibilidad milimétrica de agujas (`130/705 H`), bobinas (`Clase 15 / SA156`, `15J`, `66`) y prensatelas de caña baja (`Low Shank Snap-On`)**."
+      "text": "Al aprender cómo coser cortinas en máquina de coser doméstica, el reto mecánico no es la complejidad del patrón —al fin y al cabo son líneas rectas—, sino controlar el volumen y la fricción de entre **2,5 y 3 metros de tejido continuo**. Máquinas que incluyen mesa extensible amplia como la **Brother CS7000X**, o modelos con cama de acero inoxidable y chasis pesado como la **Singer Heavy Duty 4452** y la **Janome HD3000**, facilitan enormemente el deslizamiento si mantienes todo el paño recogido sobre la mesa a tu izquierda y colocas una silla detrás para recibir la tela cosida. Además, en tejidos gruesos, engomados o con pelo —como forros **blackout**, pana, chenilla y terciopelo—, los dientes inferiores arrastran la capa de abajo más rápido de lo que el pie normal deja avanzar la capa superior. Para evitar esas arrugas diagonales resulta decisivo aplicar nuestras técnicas sobre [cómo coser cortinas de terciopelo o chenilla respetando la dirección del pelo con Walking Foot](/cortinas-y-costura-del-hogar/como-coser-cortinas-de-terciopelo-o-pana-en-direccion-del-pelo/) y [cómo hacer el bajo de una cortina de salón con el prensatelas de puntada invisible](/cortinas-y-costura-del-hogar/como-usar-el-prensatelas-de-puntada-invisible-para-el-bajo-de-las-cortinas/)."
     },
     {
       "type": "table",
-      "caption": "Índice destacado de guías en Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso",
       "headers": [
-        "Guía Especializada de Costura",
-        "Acceso Directo"
+        "Tejido del Hogar",
+        "Aguja y Calibre (130/705 H)",
+        "Largo de Puntada",
+        "Prensatelas Recomendado",
+        "Dobladillo Inferior Estándar"
       ],
       "rows": [
         [
-          "Cómo Medir tu Ventana y Calcular Exactamente Cuántos Metros (o Yardas) de Tela Comprar para Cortinas",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-medir-una-ventana-y-calcular-cuanta-tela-comprar-para-cortinas/)"
+          "Visillo ligero / Voile de poliéster",
+          "Microtex / Sharp 70/10 o 80/12",
+          "2,5 a 3,0 mm (tensión 3,5)",
+          "Prensatelas estándar con papel de seda si resbala",
+          "Doble pliegue de 5 cm + 5 cm o cinta de plomo"
         ],
         [
-          "Cómo Coser Cortinas con Cinta Fruncidora en Casa Paso a Paso (Sin que los Lados Se Encojan)",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-coser-cortinas-rectas-con-cinta-fruncidora-paso-a-paso/)"
+          "Lino / Loneta de algodón para salón",
+          "Universal 90/14",
+          "3,0 a 3,5 mm",
+          "Prensatelas de puntada invisible (bajo) y estándar",
+          "Doble pliegue de 10 cm + 10 cm para dar caída"
         ],
         [
-          "5 Secretos para que las Costuras Laterales de 2.5 Metros de una Cortina No Queden Fruncidas ni Onduladas",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-evitar-que-las-costuras-largas-de-las-cortinas-se-frunzan-o-arruguen/)"
+          "Blackout térmico engomado",
+          "Microtex 90/14 o Jeans 90/14",
+          "3,5 a 4,0 mm (menos perforaciones)",
+          "Doble arrastre (Walking Foot) o Teflón antiadherente",
+          "Pliegue de 8 cm + 8 cm sujetado con pinzas (sin alfileres)"
         ],
         [
-          "Error Clásico en Cortinas: Por Qué Nunca Debes Coser una Línea de la Cinta Fruncidora de Ida y Otra de Vuelta",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/por-que-debes-coser-las-lineas-de-la-cinta-fruncidora-en-la-misma-direccion/)"
-        ],
-        [
-          "Cómo Coser Cortinas con Presillas o Trabillas Superiores (Tab Top) para Barra de Madera o Metal",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-trabillas-o-lazos-superiores-tab-top-curtains/)"
-        ],
-        [
-          "Cómo Hacer Cortinas con Jareta o Túnel para Barra (Rod Pocket Curtains) en Menos de 1 Hora",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-bolsillo-para-barra-rod-pocket-faciles/)"
-        ],
-        [
-          "Cómo Coser Telas Blackout Térmicas y Opacas en tu Máquina Doméstica sin que Se Peguen ni Rompan Agujas",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-coser-cortinas-blackout-gruesas-que-bloquean-el-100-de-la-luz/)"
-        ],
-        [
-          "Cómo Forrar una Cortina de Lino o Estampada con Tela Blackout para Protegerla del Sol y Aislar el Ruido",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-unir-un-forro-blackout-a-una-cortina-de-lino-o-algodon/)"
-        ],
-        [
-          "Cómo Hacer Cortinas de Ollaos (Aros Grandes para Barra): Cinta con Ollaos Integrados vs Aros a Presión",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-ollaos-u-ojales-metalicos-o-cinta-de-ollaos/)"
-        ],
-        [
-          "Cómo Hacer la Esquina en Diagonal (Inglete de 45°) donde Se Juntan el Lateral y el Bajo de la Cortina",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/como-hacer-la-esquina-ingleteada-perfecta-en-el-bajo-de-las-cortinas/)"
-        ],
-        [
-          "Por Qué el Bajo de una Cortina Debe Tener un Dobladillo Doble Ancho de 8 a 10 cm (Efecto Plomada)",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/cuantos-centimetros-debe-medir-el-dobladillo-inferior-de-una-cortina/)"
-        ],
-        [
-          "Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %)",
-          "[Ver guía completa](/cortinas-y-costura-del-hogar/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas/)"
+          "Terciopelo, chenilla o tapicería de cojín",
+          "Jeans/Universal 90/14 o 100/16",
+          "3,5 a 4,0 mm",
+          "Doble arrastre (Walking Foot) obligatorio",
+          "Bajo de 10 cm cosido a mano o puntada ciega floja"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Compatibilidad universal verificada (Aguja 130/705 H · Bobina Clase 15 · Caña Baja)",
-      "text": "Antes de comprar agujas, bobinas o prensatelas en Amazon, recuerda la regla de compatibilidad doméstica: Brother (CS7000X, XM2701, GX37, ST371HD), Singer Heavy Duty (4411, 4423, 4432, 4452, M1500) y Janome (2212, HD3000) utilizan agujas de cabo plano sistema 130/705 H, bobinas transparentes Clase 15 de 11.5 mm (SA156) y prensatelas de Caña Baja (Low Shank Snap-On)."
+      ],
+      "caption": "Tabla técnica de confección para cortinas, visillos y cojines en casa"
     },
     {
       "type": "h2",
-      "text": "Cómo aprovechar nuestras comparativas y enlaces a Amazon Estados Unidos"
+      "text": "Orden profesional de costura para que las esquinas inferiores queden a escuadra"
     },
     {
-      "type": "ol",
+      "type": "callout",
+      "variant": "tip",
+      "text": "Cuando fijes una cinta fruncidora o cinta de ollaos en la cabecera de la cortina mediante dos o tres costuras paralelas horizontales, cose TODAS las líneas en la misma dirección (siempre de izquierda a derecha), cortando el hilo al terminar y volviendo al extremo inicial. Si coses una línea de ida y la paralela de vuelta en sentido contrario, el arrastre diferencial creará bolsas diagonales imposibles de eliminar con la plancha.",
+      "title": "La regla de sentido único al coser cintas fruncidoras o cabeceras"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos de taller para confeccionar un paño de cortina con caída de plomada"
+    },
+    {
+      "type": "steps",
       "items": [
-        "**Filtra por tu proyecto principal y presupuesto:** si vas a coser cortinas largas y ropa variada, prioriza una máquina con mesa extensible y prensatelas de doble arrastre (*Walking Foot*) como la [Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/); si tu prioridad son los dobladillos de jeans, mira la [Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/) o la [Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/).",
-        "**Añade el pack de agujas y bobinas compatibles desde el día 1:** acompañar tu máquina con el [combo de agujas Schmetz 130/705 H (Universal, Jeans 100/16 y Ballpoint)](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/) y un [pack de bobinas Clase 15 SA156](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/) evita el 85 % de los atascos iniciales.",
-        "**Revisa las ofertas actualizadas en Amazon:** todas nuestras tarjetas apuntan por defecto a **Amazon Estados Unidos (`guiadecostura-20`)** y permiten cambiar con un clic a **Amazon España (`guiadecostura-21`)**."
+        {
+          "name": "Eliminación del orillo de fábrica (Selvedge)",
+          "text": "Corta con tijera la tira compacta de **1,5 a 2 cm** de ambos bordes laterales del rollo o haz piquetes diagonales cada **20 cm**; el orillo sale más tenso del telar industrial y si lo dejas dentro del dobladillo encogerá y arrugará los lados de la cortina."
+        },
+        {
+          "name": "Dobladillos laterales de 2,5 + 2,5 cm con puntada larga",
+          "text": "Plancha y cose primero los dos laterales de arriba hacia abajo con largo de puntada de **3,5 mm**, asegurándote de que ningún tramo de tela cuelgue fuera de la mesa hacia el suelo."
+        },
+        {
+          "name": "Confección del cabezal y marcado del bajo colgado",
+          "text": "Cose la cabecera superior —revisa nuestra comparativa entre [cinta con ollaos integrados frente a aros a presión](/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-ollaos-u-ojales-metalicos-o-cinta-de-ollaos/)—, cuelga la cortina en su barra durante **24 horas** para que el tejido ceda por gravedad y marca entonces a ras de suelo el bajo definitivo de **10 + 10 cm**."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿No sabes qué máquina de coser, aguja, bobina o prensatelas de este silo necesitas? Pregúntale en vivo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Las 5 reglas de oro para coser sin atascos en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebra siempre con la palanca del prensatelas LEVANTADA:** así se abren los discos de tensión superiores y evitas que se formen bolas de hilo debajo de la tela.",
-        "**Coloca la bobina Clase 15 dibujando la letra 'P' (giro antihorario):** en todos los canilleros horizontales superiores *Drop-In*, el hilo debe salir por el lado izquierdo.",
-        "**Cambia el calibre de la aguja según la tela:** `70/10` para visillos y gasa, `80/12` para algodón y camisas, `90/14` para cortinas y pantalones de vestir, `100/16 Jeans` para mezclilla y `Ballpoint/Stretch` para camisetas.",
-        "**Deja que los dientes de arrastre muevan la tela solos:** nunca tires de la tela por detrás del prensatelas para no doblar la aguja contra la placa metálica."
-      ]
+      "text": "¿Necesitas una máquina con mesa ancha o un prensatelas de doble arrastre (Walking Foot) para tus cortinas? Revisa la disponibilidad en las tarjetas de Amazon integradas en esta página o consulta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué guías incluye la sección de Cómo Coser Cortinas, Cojines, Manteles y Costura del Hogar Paso a Paso?",
-      "a": "Incluye 55 artículos prácticos y comparativas sobre cálculo de metros de tela, confección de cortinas rectas, con cinta fruncidora, ojales o forro blackout usando el prensatelas de doble arrastre (Walking Foot), fundas de cojín y manteles, con tablas de compatibilidad de agujas 130/705 H, bobinas Clase 15 y prensatelas, más enlaces directos a Amazon Estados Unidos."
+      "q": "¿Por qué las costuras laterales de mis cortinas quedan fruncidas o tiran hacia arriba al colgarlas?",
+      "a": "Se fruncen por tres motivos: dejaste sin cortar el orillo rígido de fábrica, usaste una puntada demasiado corta (2,0 mm en lugar de 3,5 mm) o permitiste que el peso de los 2,5 metros de cortina colgara fuera de la mesa tirando de la aguja mientras cosías."
     },
     {
-      "q": "¿Las recomendaciones sirven para quien compra su primera máquina de coser?",
-      "a": "Sí, todo el portal está pensado en español claro para principiantes, explicando cada paso desde cero sin dar nada por sentado."
+      "q": "¿Cómo coser cortinas blackout engomadas sin que se peguen ni queden agujeros de luz?",
+      "a": "Las telas blackout tienen un recubrimiento acrílico o engomado que se frena contra el metal y queda perforado para siempre si clavas alfileres. Sujeta los dobladillos con pinzas de costura (Wonder Clips), instala el prensatelas de doble arrastre (Walking Foot) o de teflón, usa aguja Microtex 90/14 y alarga la puntada a 3,5-4,0 mm."
     },
     {
-      "q": "¿Puedo consultar qué repuesto exacto lleva mi modelo de máquina?",
-      "a": "Por supuesto: abre el chat de la Asesora de Costura IA en la esquina inferior derecha, escribe la marca y modelo de tu máquina y te dirá al instante qué aguja, bobina y prensatelas comprar en Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Brother USA Support – Home Sewing Machine Manuals & Accessories",
-      "url": "https://www.brother-usa.com/"
-    },
-    {
-      "label": "Schmetz Needles North America – Domestic Needle Guide 130/705 H",
-      "url": "https://www.schmetzneedles.com/"
+      "q": "¿Puedo coser cortinas gruesas de salón con una máquina doméstica como la Brother CS7000X o XM2701?",
+      "a": "Sí. Aunque en máquinas pesadas como la Singer Heavy Duty 4452 o Janome HD3000 el par motor ayuda en telas gruesas, en una Brother CS7000X o XM2701 puedes coser cortinas de salón perfectas usando su mesa extensible, aguja 90/14, prensatelas de doble arrastre y apoyando todo el peso del paño sobre la mesa."
     }
   ],
   "related": [
-    "/cortinas-y-costura-del-hogar/como-medir-una-ventana-y-calcular-cuanta-tela-comprar-para-cortinas/",
-    "/cortinas-y-costura-del-hogar/como-coser-cortinas-rectas-con-cinta-fruncidora-paso-a-paso/",
-    "/cortinas-y-costura-del-hogar/como-evitar-que-las-costuras-largas-de-las-cortinas-se-frunzan-o-arruguen/",
-    "/cortinas-y-costura-del-hogar/por-que-debes-coser-las-lineas-de-la-cinta-fruncidora-en-la-misma-direccion/"
+    "/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-ollaos-u-ojales-metalicos-o-cinta-de-ollaos/",
+    "/cortinas-y-costura-del-hogar/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas/",
+    "/cortinas-y-costura-del-hogar/como-usar-el-prensatelas-de-puntada-invisible-para-el-bajo-de-las-cortinas/",
+    "/cortinas-y-costura-del-hogar/como-coser-cortinas-de-terciopelo-o-pana-en-direccion-del-pelo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/cortinas-y-costura-del-hogar.webp"
 }

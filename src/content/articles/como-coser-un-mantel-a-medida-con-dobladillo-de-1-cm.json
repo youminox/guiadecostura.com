@@ -4,161 +4,123 @@
   "path": "/cortinas-y-costura-del-hogar/como-coser-un-mantel-a-medida-con-dobladillo-de-1-cm/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como hacer un mantel de mesa a maquina",
   "title": "Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado",
-  "seoTitle": "Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado | Guía de Costura",
-  "metaDescription": "Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado: Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm.",
-  "quickAnswer": "Sobre como hacer un mantel de mesa a maquina: Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado | guiadecostura.com",
+  "metaDescription": "Guía exacta sobre cómo hacer un mantel de mesa a máquina: fórmula para calcular la caída de 25 a 30 cm, prelavado de encogimiento y dobladillo fino de 1 cm.",
+  "excerpt": "Calcula cuánta tela necesitas para tu mesa rectangular o cuadrada sin desperdiciar material. Incluye tabla de medidas según número de comensales y técnica de planchado previo para dobladillos de 1 cm.",
+  "quickAnswer": "Para hacer un mantel de mesa a máquina a medida, mide el largo y el ancho de tu tablero, suma **50 a 60 cm** a cada dimensión (para lograr una caída de **25 a 30 cm por lado**) y añade **4 cm adicionales** para un dobladillo doble de **1+1 cm**. Prelava siempre la tela antes de cortar, marca el doblez con plancha de vapor y plantilla de cartón, y cose con **aguja 80/12** y puntada de **3.0 mm**.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado: Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado' (como hacer un mantel de mesa a maquina) for guiadecostura.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Medir tu Mesa de Comedor y Coser un Mantel a Medida con Caída de 25 a 30 cm por Lado"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como hacer un mantel de mesa a maquina** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Cortinas Y Costura Del Hogar](/cortinas-y-costura-del-hogar/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Comprar un mantel comercial suele obligarte a elegir entre medidas genéricas que o bien quedan ridículamente cortas en los extremos o bien arrastran sobre los muslos de los invitados cada vez que se sientan. Aprender **cómo hacer un mantel de mesa a máquina** a partir de las dimensiones reales de tu tablero te permite clavar la caída ideal —situada técnicamente entre **25 y 30 cm por cada uno de los cuatro lados**— y rematar el contorno con un **dobladillo doble fino de 1 cm** que resiste cientos de ciclos de lavadora sin deshilacharse ni combarse."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como hacer un mantel de mesa a maquina"
+      "text": "Ergonomía de la caída del mantel y fórmula matemática de compra de tela"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como hacer un mantel de mesa a maquina**:"
+      "text": "La altura estándar de una mesa de comedor es de **75 cm** desde el suelo y el asiento de una silla se sitúa a **45 cm**, lo que deja exactamente **30 cm de espacio libre** entre ambos planos. Por eso, en nuestro [portal de cortinas y costura del hogar](/cortinas-y-costura-del-hogar/) distinguimos dos medidas de caída: **20 a 25 cm por lado** para un mantel de diario (cómodo y sin roces con las piernas) y **30 cm por lado** para un mantel de cena formal. Para calcular el corte de tela exacto después del prelavado, aplica siempre la fórmula: **Largo de corte = Largo de la mesa + (Caída × 2) + 4 cm de margen de dobladillo** (ya que doblaremos **1 cm + 1 cm** en cada extremo). Si tu mesa es circular, el método de dobladillo cambia por completo, por lo que te recomendamos revisar el tutorial sobre [cómo hacer el dobladillo de un mantel redondo con cinta al bies](/cortinas-y-costura-del-hogar/como-coser-el-dobladillo-de-un-mantel-redondo-con-cinta-al-bies/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como hacer un mantel de mesa a maquina",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tamaño de la mesa (Comensales)",
+        "Caída recomendada por lado",
+        "Margen para dobladillo (1+1 cm por lado)",
+        "Medida total de corte (tras prelavado)"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "120 × 80 cm (4 personas)",
+          "25 cm (+50 cm al largo y ancho)",
+          "+ 4 cm al largo y + 4 cm al ancho",
+          "174 × 134 cm (rollo de 150 cm de ancho)"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "160 × 90 cm (6 personas)",
+          "25 cm (+50 cm al largo y ancho)",
+          "+ 4 cm al largo y + 4 cm al ancho",
+          "214 × 144 cm (rollo de 150 cm de ancho)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "200 × 100 cm (8 personas)",
+          "27 cm (+54 cm al largo y ancho)",
+          "+ 4 cm al largo y + 4 cm al ancho",
+          "258 × 158 cm (requiere tela de 160-280 cm de ancho)"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "240 × 110 cm (10 personas)",
+          "30 cm (+60 cm al largo y ancho)",
+          "+ 4 cm al largo y + 4 cm al ancho",
+          "304 × 174 cm (usar rollo de 280 cm de ancho)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como hacer un mantel de mesa a maquina",
-      "text": "Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Medidas de corte de tela para manteles rectangulares con caída de 25 cm y dobladillo de 1+1 cm"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como hacer un mantel de mesa a maquina en tu máquina de coser"
+      "text": "Cómo domar 2.5 metros de tela en la plancha y en la máquina sin torcer el dobladillo de 1 cm"
     },
     {
       "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como hacer un mantel de mesa a maquina en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Intentar doblar a ojo un margen estrecho de **1 cm + 1 cm** directamente bajo la aguja a lo largo de **8 o 10 metros de perímetro total** garantiza que el borde acabe retorcido como una cuerda. La clave está en preparar el dobladillo completo en la tabla de planchar usando una regleta de cartón duro donde hayas marcado una línea a **1 cm** y otra a **2 cm** del borde, desplazando el paño por tramos tal como enseñamos en la guía para [planchar los dobladillos de una cortina grande en una tabla normal](/cortinas-y-costura-del-hogar/como-planchar-los-dobladillos-de-una-cortina-grande-en-una-tabla-normal/). Además, para que el peso de más de dos metros de loneta o lino no tire de la aguja hacia el suelo mientras coses en tu **Brother CS7000X** o **Singer Heavy Duty 4423**, aplica el [truco de poner una silla a tu izquierda al coser piezas grandes](/cortinas-y-costura-del-hogar/como-apoyar-el-peso-de-una-cortina-usando-una-silla-a-la-izquierda-de-la-maquina/)."
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "**Prelavado con centrifugado suave:** Lava el corte de algodón, loneta o lino a **30 o 40 °C** antes de medir y cortar; un mantel de **2.50 metros** de algodón sin prelavar puede encoger hasta **15 cm de largo** en su primer paso por la lavadora.",
+        "**Escuadrado por hilo tirado:** Para que los cuatro lados sean rectos, haz un pequeño corte en la esquina, extrae un hilo transversal de la trama tirando de él hasta que frunza la tela y corta con la tijera siguiendo ese canal vacío.",
+        "**Configuración de máquina para dobladillo de 1 cm:** Usa **aguja universal 130/705 H calibre 80/12 o 90/14**, largo de puntada de **2.8 a 3.0 mm** y guía el pliegue interior del dobladillo alineándolo con el borde interno de la patilla izquierda del prensatelas estándar (letra J en Brother), lo que deja un pespunte uniforme a **2 mm** del borde doblado."
       ]
     },
     {
       "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
+      "text": "Terminación de las 4 esquinas: plegado simple en sobre frente a inglete"
     },
     {
       "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "En un dobladillo estrecho de **1 cm** sobre telas de gramaje medio (**160 a 220 g/m²**), puedes planchar y coser primero los dos lados largos completos de punta a punta y luego doblar los dos lados cortos por encima, siempre que recortes un pequeño cuadradito interior de **8×8 mm** de la primera capa para reducir el grosor de **9 capas a solo 5 capas**. Si trabajas en una máquina compacta y mecánica como la **Janome 2212** o la **Singer Heavy Duty 4452**, este alivio de grosor en los vértices evita que el prensatelas se incline hacia atrás al arrancar la costura de cada esquina."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si al empezar a coser la esquina gruesa de 1×1 cm notas que la máquina da tres puntadas en el mismo sitio sin avanzar, coloca un retal doblado de la misma tela justo detrás del talón del prensatelas para nivelarlo horizontalmente (o pulsa el botón negro de nivelación lateral en el prensatelas J de Brother).",
+      "title": "Solución al atasco inicial en las 4 esquinas del mantel"
+    },
+    {
+      "type": "cta",
+      "text": "¿Dudas sobre qué ancho de rollo comprar para tu mesa o qué modelo de máquina tracciona mejor telas antimanchas? Consulta al Asesor IA de la web o revisa la disponibilidad actual de la **Brother CS7000X**, la **Singer Heavy Duty 4423** y prensatelas de dobladillo en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como hacer un mantel de mesa a maquina?",
-      "a": "Fórmula exacta: Ancho de la mesa + 60 cm (30 cm de caída a cada lado) + 4 cm para dobladillos dobles de 1+1 cm. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Qué hago si el ancho de mi mesa más la caída supera el rollo normal de 150 cm de tela?",
+      "a": "Si tu mesa mide más de 100 cm de ancho, sumando 50 cm de caída y 4 cm de dobladillos necesitarás 154 cm de ancho total. Como los rollos estándar de confección miden 140 o 150 cm, busca tejidos de tapicería o mantelería de 'doble ancho' (280 cm), que te permiten sacar el mantel de una sola pieza sin costuras longitudinales."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo se cose una tela de mantel antimanchas resinada sin que se pegue al prensatelas?",
+      "a": "Para coser telas con recubrimiento acrílico, teflón o resina antimanchas sin que se frenen bajo el metal, utiliza un prensatelas antiadherente de teflón (incluido de serie en la Singer Heavy Duty 4452), una aguja Microtex o universal 80/12 nueva y alarga la puntada a 3.2 mm para no perforar en exceso el tratamiento impermeable."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Conviene usar un prensatelas de dobladillo enrollado para coser un mantel grande?",
+      "a": "Un prensatelas de dobladillo enrollado (rolled hem foot) funciona muy bien en telas finas y fluidas para hacer bordes de 3 a 6 mm en recto, pero al llegar a las 4 esquinas de 90 grados de un mantel de loneta o lino grueso tiende a escupir la tela. Para un acabado de 1 cm con esquinas limpias, el planchado previo con plantilla y prensatelas normal es mucho más fiable."
     }
   ],
   "related": [
-    "/cortinas-y-costura-del-hogar/",
-    "/cortinas-y-costura-del-hogar/como-hacer-servilletas-de-tela-de-lino-con-esquinas-ingleteadas/",
-    "/cortinas-y-costura-del-hogar/truco-de-recortar-1-cm-en-las-esquinas-del-cojin-para-que-no-tenga-orejas/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/cortinas-y-costura-del-hogar/como-planchar-los-dobladillos-de-una-cortina-grande-en-una-tabla-normal/",
+    "/cortinas-y-costura-del-hogar/como-coser-el-dobladillo-de-un-mantel-redondo-con-cinta-al-bies/",
+    "/cortinas-y-costura-del-hogar/como-coser-un-bolsillo-organizador-para-el-borde-del-sofa-o-cama/",
+    "/cortinas-y-costura-del-hogar/como-apoyar-el-peso-de-una-cortina-usando-una-silla-a-la-izquierda-de-la-maquina/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-coser-un-mantel-a-medida-con-dobladillo-de-1-cm.webp"
 }

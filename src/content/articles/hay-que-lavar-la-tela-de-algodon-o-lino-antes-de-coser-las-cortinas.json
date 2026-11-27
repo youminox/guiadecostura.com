@@ -4,161 +4,130 @@
   "path": "/cortinas-y-costura-del-hogar/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "lavar tela antes de hacer cortinas encogimiento",
   "title": "Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %)",
-  "seoTitle": "Alerta Antes de Cortar | Guía de Costura",
-  "metaDescription": "Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %): Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva.",
-  "quickAnswer": "Sobre lavar tela antes de hacer cortinas encogimiento: Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %) | guiadecostura.com",
+  "metaDescription": "Descubre por qué debes prelavar el lino y el algodón antes de cortar tus cortinas, cuánto encogen por metro y cómo sobrehilar los orillos en tu máquina.",
+  "excerpt": "Guía técnica sobre el encogimiento residual de fibras naturales en cortinería: aprende a calcular el metraje extra, sellar los bordes contra el deshilachado en lavadora y planchar en húmedo antes del corte.",
+  "quickAnswer": "Sí, es obligatorio lavar las telas de **algodón 100 %** y **lino puro** antes de cortar, ya que sufren un encogimiento por relajación de trama de entre el **4 % y el 8 %** en el primer lavado. En un paño de **2,60 metros** de altura, esto equivale a perder entre **10 y 20 centímetros** de largo, dejando la cortina colgada por encima del zócalo si no prelavas ni compras metraje adicional.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %): Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %)' (lavar tela antes de hacer cortinas encogimiento) for guiadecostura.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Alerta Antes de Cortar: Por Qué Debes Lavar el Lino y el Algodón Antes de Coser tus Cortinas (Encogen un 5 %)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **lavar tela antes de hacer cortinas encogimiento** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Cortinas Y Costura Del Hogar](/cortinas-y-costura-del-hogar/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Nada frustra más tras una tarde entera midiendo, hilvanando y pasando pespuntes rectos que lavar por primera vez unas cortinas de salón y descubrir, al volver a colgarlas aún húmedas, que han encogido **14 centímetros** y ahora flotan ridículamente por encima del rodapié. Este fenómeno, conocido en ingeniería textil como **encogimiento por relajación de tensión de telar**, afecta de forma implacable a todas las fibras celulósicas naturales que exploramos en nuestro [centro de proyectos de cortinas y costura del hogar](/cortinas-y-costura-del-hogar/). Durante la tejeduría industrial, los hilos de urdimbre (los que corren a lo largo del rollo) se mantienen estirados bajo alta tensión mecánica y se fijan con almidones o resinas solubles; en cuanto las fibras de **algodón 100 %, lino puro o cáñamo** entran en contacto con el agua y el movimiento del tambor, recuperan su rizo original y se acortan drásticamente en sentido longitudinal."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: lavar tela antes de hacer cortinas encogimiento"
+      "text": "Cuánto encoge realmente cada fibra y cómo calcular el metraje extra de compra"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **lavar tela antes de hacer cortinas encogimiento**:"
+      "text": "A diferencia del poliéster termofijado, que apenas varía un **0,5 %**, el lino rústico y la loneta de algodón pueden contraerse entre un **5 % y un 8 %** en su primer ciclo de lavado, y hasta un **2 % adicional** en el segundo si se emplea agua tibia. Esto significa que antes de pedir metraje para un ventanal de **2,60 metros de altura**, debes sumar no solo los **20 cm** del dobladillo inferior y los **5 cm** del cabezal superior, sino también un margen de seguridad por contracción de **15 a 22 cm por paño**. Este mismo principio de preencogimiento es obligatorio cuando trabajas con tejidos densos de algodón como al [confeccionar un delantal de cocina o taller en mezclilla y lona](/cortinas-y-costura-del-hogar/como-hacer-un-delantal-de-cocina-o-taller-de-mezclilla-con-bolsillos/) o al [forrar cojines cuadrados con esquinas en caja para sillas de comedor](/cortinas-y-costura-del-hogar/como-forrar-sillas-de-comedor-y-coser-esquinas-en-caja-box-corners/), donde un encogimiento posterior deformaría las cremalleras y reventaría las costuras interiores."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: lavar tela antes de hacer cortinas encogimiento",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Composición del tejido",
+        "Encogimiento en 1.er lavado",
+        "Pérdida real en paño de 2,60 m",
+        "Metraje extra a comprar por paño"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Lino 100 % lavado a la piedra",
+          "3 % – 4 %",
+          "8 a 10,5 cm",
+          "+12 cm sobre patrón final"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Lino 100 % crudo o rústico sin tratar",
+          "6 % – 8 %",
+          "15,5 a 21 cm",
+          "+22 cm sobre patrón final"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Algodón 100 % (loneta, panamá o lienzo)",
+          "5 % – 7 %",
+          "13 a 18 cm",
+          "+20 cm sobre patrón final"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
+          "Mezcla Lino 50 % / Poliéster 50 %",
+          "1,5 % – 2,5 %",
+          "4 a 6,5 cm",
+          "+8 cm sobre patrón final"
         ],
         [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Poliéster 100 % (visillo voile o blackout)",
+          "0 % – 0,5 %",
+          "Menos de 1,3 cm",
+          "No requiere margen de encogimiento"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre lavar tela antes de hacer cortinas encogimiento",
-      "text": "Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Tasa de encogimiento longitudinal y metraje extra necesario para una cortina terminada de 2,60 m de alto"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar lavar tela antes de hacer cortinas encogimiento en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Cómo sellar los cortes crudos en tu máquina antes de meter la tela a la lavadora"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Sobrehilar los dos extremos cortados a tijera",
+          "text": "Nunca metas un corte de lino o loneta directamente al tambor: la fricción soltará metros de hebras que se enredarán formando nudos imposibles de planchar. Pasa por ambos bordes cortados una puntada en zigzag ancho (ancho 5,0 mm y largo 2,0 mm) con aguja universal 90/14 en tu Brother CS7000X o Singer Heavy Duty 4423, o remállalos a 3 hilos."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Lavar con la misma temperatura que usarás en el futuro",
+          "text": "Despliega la tela en acordeón (sin apretar el tambor más de dos tercios de su capacidad) y programa un ciclo delicado a 30 °C con centrifugado suave de máximo 400 a 600 rpm. Un centrifugado de 1.200 rpm quiebra las fibras húmedas del lino y deja marcas blancas permanentes llamadas arrugas de molino."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Planchar en húmedo siguiendo el hilo recto de urdimbre",
+          "text": "Retira el tejido del tambor nada más terminar el ciclo, tiéndelo extendido sin pinzas que deformen las esquinas y plánchalo por el revés cuando aún conserve un 20 % de humedad residual, cuadrando los orillos laterales para recuperar la escuadra antes de apoyar la regla de corte."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "Cuándo está prohibido prelavar la tela de cortina en casa"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Existe un error grave al aplicar la regla del prelavado de forma indiscriminada: **jamás debes meter en la lavadora tejidos con recubrimiento acrílico blackout (espuma engomada blanca o negra en el revés), lonas con tratamiento antimanchas de teflón, sedas naturales ni terciopelos de algodón de pelo alto**. El agua y el roce mecánico despegan la lámina opaca del blackout produciendo microperforaciones de luz, y eliminan los aprestos ignífugos o hidrófugos de fábrica. Si combinas una tela principal de lino (que sí vas a lavar en el futuro) con un forro trasero de algodón o satén, recuerda prelavar **ambas piezas por separado** antes de unirlas; de lo contrario, en la primera colada el lino exterior encogerá un **6 %** mientras que el forro sintético mantendrá su longitud, abombando toda la caída inferior como un globo.",
+      "title": "Peligro al combinar lino natural con cinta fruncidora o forro sin prelavar"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando lavar tela antes de hacer cortinas encogimiento en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Vas a enfrentarte a rollos pesados de loneta o lino grueso en tu salón? Consulta a nuestro Asesor IA para elegir el calibre exacto de aguja y revisa en las tarjetas de Amazon integradas en esta página la disponibilidad actual de máquinas con mesa extensible y agujas universales 130/705 H."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre lavar tela antes de hacer cortinas encogimiento?",
-      "a": "Un paño de lino o algodón de 2.50 metros puede encoger hasta 12 centímetros en el primer lavado si no lo pre-lavas o dejas un doblez de reserva. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿También hay que lavar o mojar la cinta fruncidora antes de coserla a la cortina?",
+      "a": "Sí. La mayoría de las cintas cabeceras de poliéster apenas encogen un 0,5 %, pero existen cintas de mezcla con algodón que se contraen hasta un 4 % con el vapor de la plancha o el primer lavado. Sumergir el rollo de cinta en agua templada durante 15 minutos y plancharlo antes de coser evita que frunza el cabezal sin control."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo lavo una pieza de tela de 6 metros si no cabe bien en mi lavadora doméstica?",
+      "a": "Para una pieza continua de 5 a 8 metros de loneta o lino, nunca la introduzcas doblada como una sábana porque el centro no se hidratará por igual. Métela en el tambor formando un zig-zag suelto desde un extremo al otro; si pesa más de 3,5 kg en seco, divide el metraje en los paños definitivos dejando 25 cm extra por corte antes de lavar."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Puedo meter la tela de algodón o lino en la secadora para acelerar el preencogimiento?",
+      "a": "No utilices secadora salvo que planees secar siempre tus cortinas así, porque el aire caliente a más de 60 °C provoca un encogimiento térmico adicional de hasta el 4 % sobre el encogimiento por agua y fija quebraduras profundas en el lino que ni siquiera una central de vapor doméstica logra eliminar por completo."
     }
   ],
   "related": [
-    "/cortinas-y-costura-del-hogar/",
-    "/cortinas-y-costura-del-hogar/como-acortar-o-subir-el-bajo-de-unas-cortinas-compradas-en-ikea-o-amazon/",
-    "/cortinas-y-costura-del-hogar/cuantos-centimetros-debe-medir-el-dobladillo-inferior-de-una-cortina/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/cortinas-y-costura-del-hogar/como-forrar-sillas-de-comedor-y-coser-esquinas-en-caja-box-corners/",
+    "/cortinas-y-costura-del-hogar/como-hacer-un-delantal-de-cocina-o-taller-de-mezclilla-con-bolsillos/",
+    "/cortinas-y-costura-del-hogar/como-coser-cestas-organizadoras-de-tela-con-entretela-rigida-para-tu-costurero/",
+    "/cortinas-y-costura-del-hogar/como-coser-una-funda-a-medida-para-proteger-tu-maquina-de-coser-del-polvo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas.webp"
 }

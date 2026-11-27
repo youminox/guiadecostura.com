@@ -4,161 +4,122 @@
   "path": "/telas-hilos-y-puntadas/como-coser-guata-y-hacer-acolchado-en-rombos-o-lineas-rectas-con-walking-foot/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como acolchar con prensatelas de doble arrastre",
   "title": "Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues",
-  "seoTitle": "Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues | Guía de Costura",
-  "metaDescription": "Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues: Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot.",
-  "quickAnswer": "Sobre como acolchar con prensatelas de doble arrastre: Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues | guiadecostura.com",
+  "metaDescription": "Aprende cómo acolchar con prensatelas de doble arrastre (Walking Foot) uniendo tela, guata y forro en líneas rectas o rombos sin pliegues ni arrugas.",
+  "excerpt": "Sincroniza el avance de las tres capas del acolchado montando la horquilla del Walking Foot, la barra guía metálica espaciadora y una aguja Quilting 90/14 con puntada de 3.5 mm.",
+  "quickAnswer": "Para **acolchar 3 capas (tela, guata y forro)** sin que salgan pliegues en las intersecciones, instala el **prensatelas de doble arrastre (Walking Foot)** asegurándote de que su horquilla lateral abrace el tornillo de la aguja, usa una aguja **130/705 H Quilting 80/12 o 90/14** y aumenta el largo de puntada recta a **3.0 mm – 3.5 mm**. Fija las capas desde el centro hacia afuera, utiliza la **barra guía metálica** para espaciar las líneas y cose todas las pasadas en la misma dirección.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues: Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, crisp bright editorial studio lighting with neutral warm tones. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues' (como acolchar con prensatelas de doble arrastre) for guiadecostura.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Acolchar 3 Capas (Tela + Guata + Forro) en Líneas Rectas o Rombos sin que SalganPliegues"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como acolchar con prensatelas de doble arrastre** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Preparas con cuidado las tres capas de un neceser acolchado, una colcha o una chaqueta ligera (**tela exterior + guata o bateo de 150 g/m² + forro trasero**), trazas tu cuadrícula de rombos a **4 cm** y empiezas a coser con el prensatelas universal. Al cruzar las líneas diagonales, descubres que la tela superior se ha ido desplazando hacia adelante formando **pequeños pliegues y pellizcos justo en cada intersección**. Esto sucede porque los dientes inferiores de la máquina arrastran el forro trasero a velocidad constante, mientras que el pie metálico normal frena la tela superior sobre la esponjosidad de la guata. Antes de montar las capas, revisa nuestras [4 pistas para distinguir el derecho y el revés en una tela lisa](/telas-hilos-y-puntadas/como-reconocer-el-derecho-y-el-reves-de-una-tela-lisa-de-pantalon-o-cortina/) dentro del [hub de telas, hilos y puntadas](/telas-hilos-y-puntadas/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como acolchar con prensatelas de doble arrastre"
+      "text": "Cómo funciona la horquilla del Walking Foot y la barra guía espaciadora"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como acolchar con prensatelas de doble arrastre**:"
+      "text": "El **prensatelas de doble arrastre (*Walking Foot* o *Even Feed Foot*)** —que ya viene incluido en la caja de modelos como la **Brother CS7000X** y la **Singer Heavy Duty 4452**— incorpora en su suela un juego propio de dientes superiores de goma o metal accionados por una **horquilla lateral que se apoya sobre el tornillo sujeta-agujas**. Cada vez que la barra de aguja sube y baja, el *Walking Foot* da un paso sincronizado con los dientes inferiores de la máquina, moviendo las **3 capas del sándwich de acolchado exactamente a la misma velocidad**. Para que la costura luzca limpia y resistente al lavado, elige el hilo adecuado siguiendo nuestra comparativa de [hilo 100 % poliéster frente a hilo 100 % algodón mercerizado](/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/) y recuerda [por qué nunca debes meter hilo de hilvanar en tu máquina de coser](/telas-hilos-y-puntadas/que-es-el-hilo-de-hilvanar-y-por-que-nunca-debes-usarlo-para-coser-a-maquina/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como acolchar con prensatelas de doble arrastre",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Gramaje y tipo de guata",
+        "Aguja 130/705 H recomendada",
+        "Largo de puntada recta",
+        "Velocidad recomendada de costura"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Guata fina de algodón o bambú (80 a 120 g/m² / 3 mm)",
+          "Quilting 75/11 o 80/12 (punta cónica fina)",
+          "2.8 mm a 3.0 mm",
+          "Media (500 – 600 puntadas/min)"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Guata media termoadhesiva o poliéster (150 a 200 g/m² / 5 mm)",
+          "Quilting 90/14 o Topstitch 90/14",
+          "3.2 mm a 3.5 mm",
+          "Media-baja (400 – 500 puntadas/min)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Guata gruesa de alto volumen o espuma (250 a 300 g/m² / 8 mm)",
+          "Quilting 90/14 o Jeans 100/16",
+          "3.5 mm a 4.0 mm",
+          "Baja y constante (300 – 400 puntadas/min)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como acolchar con prensatelas de doble arrastre",
-      "text": "Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Ajustes de largo de puntada y aguja según el grosor y gramaje de la guata (Batting)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como acolchar con prensatelas de doble arrastre en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a paso para acolchar líneas paralelas y rombos a 45 o 60 grados sin pellizcos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Fijar el sándwich de 3 capas desde el centro hacia los bordes",
+          "text": "Extiende el forro con el revés hacia arriba (dejando **3 cm extra** por cada lado respecto a la tela principal), coloca la guata encima y termina con la tela exterior derecho hacia arriba. Fija las tres capas con **imperdibles curvos de acolchado cada 10 cm** o spray adhesivo temporal **505**, alisando siempre del centro hacia afuera."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Montar el Walking Foot encajando la horquilla sobre el tornillo de la aguja",
+          "text": "Retira el soporte del prensatelas normal, atornilla el **Walking Foot** al vástago de la barra y verifica que la **palanca en forma de U (horquilla derecha)** abrace el tornillo de la aguja (nunca la dejes por debajo del tornillo o se doblará al primer giro). Inserta la **barra guía metálica** en el orificio trasero del pie y ajústala a la distancia deseada (**3 cm a 5 cm**)."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Coser la línea maestra central y avanzar siempre en la misma dirección",
+          "text": "Traza con marcador soluble al agua o tiza únicamente la **primera línea central** (recta o diagonal a **45° o 60°**) y cósela a **3.0 mm – 3.5 mm de largo de puntada**. Para las siguientes líneas, apoya la barra guía metálica sobre la costura anterior y **cose todas las pasadas de arriba hacia abajo** (nunca alternes una línea subiendo y otra bajando)."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Cruzar las diagonales opuestas para formar los rombos",
+          "text": "Una vez completadas todas las paralelas en el primer sentido diagonal, traza la línea central a **60° en sentido opuesto** para estilizar el rombo (o a **45°** para cuadrados al bies) y repite el proceso guiándote con la barra espaciadora. Recorta el sobrante de guata y forro al final."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "El error de colocar la horquilla del Walking Foot debajo del tornillo de la aguja"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El fallo mecánico n.º 1 al estrenar un prensatelas de doble arrastre es atornillarlo a la barra del prensatelas dejando su brazo móvil metálico suelto o por debajo del tornillo que sujeta la aguja. Si la **horquilla en forma de U** no rodea la cabeza del tornillo de la aguja, los dientes superiores del *Walking Foot* no se moverán al coser y, peor aún, el tornillo golpeará el brazo al bajar, pudiendo romper la aguja contra la placa. Gira siempre el volante a mano una vuelta completa antes de pisar el pedal.",
+      "title": "Verifica con el volante a mano que la horquilla suba y baje con la aguja"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como acolchar con prensatelas de doble arrastre en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Tu máquina no trajo el **prensatelas de doble arrastre con barra guía de acolchado** o buscas agujas **Quilting 130/705 H**? Consulta a nuestro Asesor IA o revisa la disponibilidad en tiempo real en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como acolchar con prensatelas de doble arrastre?",
-      "a": "Empieza siempre por la línea central y avanza hacia los bordes llevando todas las líneas en la misma dirección con la barra guía del Walking Foot. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿A qué ángulo debo trazar las líneas para que salgan rombos estilizados y no cuadrados?",
+      "a": "Un rombo clásico y estilizado de sastrería o bolsos (como el acolchado diamante) se consigue trazando las dos familias de líneas diagonales a 60 grados respecto al borde inferior en lugar de 45 grados. Si las trazas a 45 grados respecto a ambos lados, obtendrás cuadrados puestos de punta."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Puedo usar la palanca de retroceso (remate hacia atrás) con el prensatelas de doble arrastre?",
+      "a": "No se recomienda accionar la palanca de retroceso con el Walking Foot instalado sobre guata gruesa, porque el mecanismo interno de dientes superiores está diseñado para empujar hacia adelante y puede atascar la tela en el agujero de la placa. Para asegurar los extremos en acolchado, baja el largo de puntada a 1.0 mm durante las primeras 4 puntadas o anuda los hilos al final."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué no debo coser una línea hacia abajo y la siguiente dando la vuelta hacia arriba?",
+      "a": "Porque al cambiar el sentido de avance entre dos líneas contiguas a 4 cm de distancia, incluso con doble arrastre se genera una mínima tensión opuesta en el tejido que forma ondas oblicuas (\"barriga\") en el centro del canal. Coser todas las líneas desde el mismo borde mantiene el grano de la tela plano."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/como-unir-tiras-de-tela-en-diagonal-para-hacer-tu-propia-cinta-al-bies-continua/",
-    "/telas-hilos-y-puntadas/como-coser-lonas-de-toldo-y-fundas-impermeables-de-barbacoa-o-muebles-de-jardin/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/",
+    "/telas-hilos-y-puntadas/que-es-el-hilo-de-hilvanar-y-por-que-nunca-debes-usarlo-para-coser-a-maquina/",
+    "/telas-hilos-y-puntadas/cuando-usar-la-puntada-triple-recta-elastica-para-tiros-de-pantalon-y-mochilas/",
+    "/telas-hilos-y-puntadas/como-reconocer-el-derecho-y-el-reves-de-una-tela-lisa-de-pantalon-o-cortina/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-coser-guata-y-hacer-acolchado-en-rombos-o-lineas-rectas-con-walking-foot.webp"
 }

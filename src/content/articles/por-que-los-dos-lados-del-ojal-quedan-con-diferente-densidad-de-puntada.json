@@ -4,161 +4,132 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/por-que-los-dos-lados-del-ojal-quedan-con-diferente-densidad-de-puntada/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "un lado del ojal queda mas tupido que el otro",
   "title": "Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo",
-  "seoTitle": "Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo | Guía de Costura",
-  "metaDescription": "Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo: Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha). Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha).",
-  "quickAnswer": "Sobre un lado del ojal queda mas tupido que el otro: Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha). Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo | guiadecostura.com",
+  "metaDescription": "¿Un lado del ojal queda más tupido que el otro en tu máquina de coser? Aprende a calibrar el tornillo de balance de ojales en Brother, Singer y Janome.",
+  "excerpt": "Domina el ajuste micrométrico del tornillo de balance de ojales para igualar la densidad del cordón izquierdo y derecho cuando tu máquina avanza más rápido hacia adelante que hacia atrás.",
+  "quickAnswer": "Si un lado del ojal queda más tupido que el otro, se debe a que los dientes de arrastre empujan la tela con distinta longitud en avance que en retroceso. Para igualar ambas columnas, debes girar entre **15° y 45°** el **tornillo de balance de ojales** (situado junto al volante o en la parte trasera en modelos **Singer Heavy Duty 4423**, **Brother CS7000X** y **Janome 2212**) hacia el signo **+** o **-** según el lado abierto.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Overhead flat-lay composition arranged neatly on a craftsman cutting mat (35mm lens): Home sewing tutorial illustrating Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo: Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha)., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo' (un lado del ojal queda mas tupido que el otro) for guiadecostura.com, featuring equipment in warm sand beige with matte black hardware, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Ajustar el Tornillo de Balance de Ojales Cuando un Lado del Ojal Queda Tupido y el Otro Ralo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **un lado del ojal queda mas tupido que el otro** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha)."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Colocas el botón de tu camisa en la corredera trasera del prensatelas especial de ojales, bajas la palanca sensora y pisas el pedal para que la máquina haga el ojal automático en un solo paso. Sin embargo, al retirar la prenda ves una asimetría evidente: la columna izquierda parece un cordón bordado compacto y satinado, pero en la columna derecha las puntadas están tan separadas entre sí que se ve la tela del fondo como una escalera abierta. Cuando **un lado del ojal queda más tupido que el otro**, no significa que el prensatelas esté defectuoso ni que debas cambiar la tensión del hilo superior: tu máquina solo necesita un giro de medio milímetro en el **tornillo de balance de ojales**."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: un lado del ojal queda mas tupido que el otro"
+      "text": "Por qué la máquina avanza más rápido en una columna del ojal que en la otra"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **un lado del ojal queda mas tupido que el otro**:"
+      "text": "Para bordar un ojal sin que tengas que girar la prenda sobre la mesa, la máquina cose una de las columnas laterales moviendo los dientes de arrastre **hacia atrás (alejando la tela de ti)** y la otra columna moviendo los dientes **hacia adelante (trayendo la tela hacia ti)**. Mecánicamente, el perfil inclinado de los dientes metálicos tiene más agarre cuando tira de la tela hacia atrás que cuando la empuja en reversa, sobre todo si la vista de la camisa lleva entretela termoadhesiva o hay un desnivel de grosor en el borde. Esa diferencia mínima de tracción hace que en el tramo de avance cada puntada avance **0.6 mm** (quedando rala y separada), mientras que en el tramo de retroceso apenas avance **0.25 mm** (quedando muy tupida). Si antes de calibrar el balance quieres confirmar que los hilos superior e inferior cierran en el centro del tejido, realiza primero [la prueba de los dos colores (rojo arriba y blanco abajo) para diagnosticar la tensión al instante](/ajuste-de-tension-y-solucion-de-problemas/como-saber-si-la-tension-superior-esta-muy-alta-o-muy-baja-con-dos-colores-de-hilo/)."
+    },
+    {
+      "type": "h2",
+      "text": "Dónde está el tornillo de balance de ojales en Singer, Brother y Janome"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: un lado del ojal queda mas tupido que el otro",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Modelo / Serie de referencia",
+        "Ubicación exacta del tornillo de balance",
+        "Si el lado DERECHO queda ralo (abierto)",
+        "Si el lado IZQUIERDO queda ralo (abierto)"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha).",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Singer Heavy Duty 4423 / 4452",
+          "En el lateral derecho bajo el volante (o en la parte trasera baja), ranura gris con símbolo de ojal `+` y `-`",
+          "Girar con moneda o destornillador plano 15° a 30° hacia el signo `-` (sentido antihorario)",
+          "Girar 15° a 30° hacia el signo `+` (sentido horario) para igualar la densidad del lado izquierdo"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Brother XM2701 / Brother ST371HD",
+          "En la cara trasera de la máquina o bajo una tapita redonda en el brazo vertical derecho",
+          "Girar ligeramente hacia el signo `+` (cierra el paso de la columna derecha)",
+          "Girar ligeramente hacia el signo `-` (reduce la velocidad del tramo izquierdo)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Brother CS7000X (computarizada)",
+          "Ranura de ajuste de paso fino en la parte posterior / lateral derecho para destornillador plano",
+          "Girar un cuarto de marca hacia `+` o `-` según el diagrama grabado junto a la ranura",
+          "Probar en retal con entretela tras cada microajuste de 15 grados"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Janome 2212 / Janome HD3000",
+          "Detrás del brazo libre o en el panel derecho bajo el volante, ranura plástica gris ranurada",
+          "Girar hacia el símbolo de columna derecha más densa grabado en la carcasa",
+          "Devolver a la línea central neutra al terminar de coser tejidos gruesos o acolchados"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre un lado del ojal queda mas tupido que el otro",
-      "text": "Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha). Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
-    },
-    {
-      "type": "h2",
-      "text": "Tutorial paso a paso para aplicar un lado del ojal queda mas tupido que el otro en tu máquina de coser"
+      ],
+      "caption": "Ubicación del tornillo de balance de ojales y sentido de giro según la marca de tu máquina"
     },
     {
       "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Como el sentido de giro (`+` o `-`) cambia según si la máquina cose primero el lado izquierdo hacia atrás o hacia adelante, lo más seguro es revisar el esquema grabado junto a la ranura de tu carcasa o verificar la página de ojales en tu manual (aquí te explicamos [dónde descargar gratis en PDF y en español el manual oficial de cualquier máquina Brother, Singer o Janome](/ajuste-de-tension-y-solucion-de-problemas/que-hacer-si-perdiste-el-manual-de-tu-maquina-de-coser-brother-singer-o-janome/)). Asimismo, si el ojal se frena al empezar porque estás cosiendo muy cerca de la costura gruesa del cuello o la cinturilla, puedes estabilizar la prenda sin alfileres abultados aplicando [el secreto del Wonder Tape (cinta doble faz soluble al agua)](/ajuste-de-tension-y-solucion-de-problemas/que-es-la-cinta-doble-faz-soluble-al-agua-wonder-tape-para-poner-cierres-y-dobladillos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El tornillo de balance de ojales es un potenciómetro mecánico ultrasensible: su recorrido total de extremo a extremo suele ser de apenas **media vuelta (180 grados)**. Nunca le des dos o tres vueltas completas como si fuera un tornillo de sujeción normal, o desacoplarás la leva interna de regulación. Gíralo siempre en incrementos diminutos equivalentes a **5 minutos en la esfera de un reloj (15° a 30°)** usando una moneda o el destornillador plano incluido con la máquina.",
+      "title": "Cuidado: la regla de los 15 grados al tocar el tornillo de balance"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo calibrar un ojal simétrico sobre un retal idéntico a tu prenda"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Prepara un sándwich de prueba con la misma entretela de tu prenda",
+          "text": "Nunca calibres un ojal sobre una sola capa de tela suelta. Dobla un retal de la misma tela de tu camisa o pantalón e incluye dentro un trozo de la misma **entretela termoadhesiva**, ya que el grosor cambia el agarre de los dientes."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Ajusta el dial de largo de puntada en la zona de ojal (0.3 a 0.5 mm)",
+          "text": "En máquinas mecánicas como la **Singer Heavy Duty 4423**, asegúrate de que el dial de largo de puntada esté dentro del símbolo rectangular **`[ ]` (entre 0.5 y 1)** antes de tocar el tornillo de balance."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Cose un ojal de prueba y gira el tornillo de balance solo 15 a 30 grados",
+          "text": "Observa qué columna quedó más abierta (rala). Introduce un destornillador plano ancho o una moneda en la ranura de balance y gírala **un cuarto de hora (15° a 30°)** hacia el lado que indique el icono de tu carcasa."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Haz un segundo ojal al lado hasta que ambas columnas se vean idénticas",
+          "text": "Cose un nuevo ojal a **2 cm** del primero sobre el mismo retal. Cuando ambos cordones tengan exactamente la misma densidad tupida, pasa a coser los ojales definitivos en tu prenda."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando un lado del ojal queda mas tupido que el otro en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas un prensatelas deslizante de ojales de repuesto, entretela termoadhesiva de sastrería o quieres pasarte a una máquina con ojales automáticos en 1 solo paso como la Brother CS7000X o la Singer Heavy Duty 4423? Revisa las tarjetas de Amazon integradas en esta página o consulta a nuestro Asesor IA ahora mismo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre un lado del ojal queda mas tupido que el otro?",
-      "a": "Tu máquina tiene una pequeña ranura de ajuste con el símbolo de un ojal (girarla con una moneda equilibra la densidad de la columna izquierda y derecha). Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Qué hago si los dos lados del ojal quedan igual de abiertos y ralos al mismo tiempo?",
+      "a": "Porque el dial de largo de puntada está en costura normal (2.5 mm o 3.0 mm) en lugar de estar en la marca de satén o símbolo de ojal (entre 0.3 mm y 0.8 mm). El tornillo de balance solo iguala un lado con el otro, pero la densidad general del bordado la controla el dial de largo de puntada."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Tengo que volver a mover el tornillo de balance cada vez que cambio de tela gruesa a tela fina?",
+      "a": "Sí. En telas acolchadas, pana o lanas esponjosas el prensatelas de ojales encuentra más resistencia al retroceder que en una popelina de camisa lisa. Por eso conviene anotar o fijarse dónde está la línea central neutra del tornillo de balance para devolverlo a su punto original cuando vuelvas a coser algodón fino."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Cuál es el truco del hilo guía o cordoncillo para que los ojales en tela elástica queden parejos?",
+      "a": "Introduce un hilo grueso de ojal o cordoncillo (gimp thread) enganchándolo en el espolón trasero del prensatelas de ojales y pasándolo hacia adelante por debajo de las dos guías antes de bajar el pie. La máquina bordará el zigzag por encima de ese cordón guía, dándole relieve tridimensional y evitando que la tela se estire."
     }
   ],
   "related": [
+    "/ajuste-de-tension-y-solucion-de-problemas/que-es-la-cinta-doble-faz-soluble-al-agua-wonder-tape-para-poner-cierres-y-dobladillos/",
+    "/ajuste-de-tension-y-solucion-de-problemas/que-hacer-si-perdiste-el-manual-de-tu-maquina-de-coser-brother-singer-o-janome/",
     "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-huele-a-caliente-o-plastico-nuevo-en-costuras-largas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-no-hace-zigzag-y-solo-cose-recto-aunque-cambies-el-dial/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/como-saber-si-la-tension-superior-esta-muy-alta-o-muy-baja-con-dos-colores-de-hilo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-los-dos-lados-del-ojal-quedan-con-diferente-densidad-de-puntada.webp"
 }

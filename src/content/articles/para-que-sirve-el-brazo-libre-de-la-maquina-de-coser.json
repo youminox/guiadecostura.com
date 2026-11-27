@@ -4,161 +4,118 @@
   "path": "/primera-maquina-y-principiantes/para-que-sirve-el-brazo-libre-de-la-maquina-de-coser/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que es el brazo libre de una maquina de coser",
   "title": "Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas",
-  "seoTitle": "Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas | Guía de Costura",
-  "metaDescription": "Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas: Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro.",
-  "quickAnswer": "Sobre que es el brazo libre de una maquina de coser: Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas | guiadecostura.com",
+  "metaDescription": "Aprende qué es el brazo libre de una máquina de coser, cómo retirar el cajón de accesorios y cómo enfundar bajos de pantalón y mangas sin coserlos cerrados.",
+  "excerpt": "Guía práctica para desmontar la extensión de cama plana en máquinas Brother, Singer y Janome, colocar perneras tubulares en el cilindro metálico y coser dobladillos circulares sin pliegues.",
+  "quickAnswer": "El **brazo libre** (*free arm*) es el cilindro estrecho que queda expuesto al deslizar hacia la izquierda el cajón de accesorios frontal de la máquina de coser. Sirve para enfundar piezas tubulares cerradas —como bajos de pantalones vaqueros, mangas de camisas o puños— alrededor de la placa de aguja, permitiendo que la prenda gire **360 grados** libremente sin riesgo de coser la capa frontal con la trasera.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas: Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas' (que es el brazo libre de una maquina de coser) for guiadecostura.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a clean stone countertop with neatly arranged accessories, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Es el Brazo Libre (Free Arm) y Cómo Desmontar el Cajón para Coser Bajos de Pantalón y Mangas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **que es el brazo libre de una maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Primera Maquina Y Principiantes](/primera-maquina-y-principiantes/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Intentas subir el dobladillo de un pantalón vaquero o acortar la manga de una camisa infantil sobre la mesa plana de tu máquina y, a la tercera puntada, descubres que acabas de coser la parte delantera de la pernera junto con la trasera, cerrando el tubo por completo. Ese accidente tan habitual ocurre por no convertir la cama plana de la máquina en **brazo libre (*free arm*)**. Casi todas las máquinas domésticas de tamaño estándar —desde la ligera **Brother XM2701** hasta las robustas **Singer Heavy Duty 4423** y **Janome 2212**— incorporan una sección frontal desmontable que deja al descubierto un cilindro estrecho diseñado específicamente para prendas tubulares, donde resulta clave saber [cómo controlar la velocidad del pedal](/primera-maquina-y-principiantes/como-controlar-la-velocidad-del-pedal-de-la-maquina-de-coser/) en tramos cortos."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: que es el brazo libre de una maquina de coser"
+      "text": "Cómo desmontar el cajón de accesorios y qué medidas tiene el brazo libre"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **que es el brazo libre de una maquina de coser**:"
+      "text": "Si observas la base de tu máquina de frente, verás una línea divisoria vertical a la izquierda de la placa metálica de la aguja. Esa pieza plástica en forma de L o U que rodea la zona de costura es la **cama extensible o cajón guarda-accesorios** (donde vienen guardados los prensatelas, las **bobinas Clase 15** y el paquete de agujas **130/705 H**). Para retirarla no necesitas destornillador: basta con sujetarla por su extremo izquierdo y tirar de ella con firmeza **hacia la izquierda** en paralelo a la mesa hasta que se suelte de sus pestañas de anclaje. Al quitarla queda expuesto el brazo libre metálico o recubierto de ABS, cuyo contorno suele medir entre **26 cm y 29 cm de circunferencia** (equivalente a un diámetro plano de **13 cm a 14.5 cm**), lo que te permite enfundar un tubo de tela alrededor de la caja de bobina mientras alineas el borde con las [líneas guía de la placa de aguja](/primera-maquina-y-principiantes/como-usar-las-lineas-guia-de-la-placa-de-aguja-en-pulgadas-y-cm/) usando cualquiera de [las 5 puntadas que necesitas realmente en tu máquina](/primera-maquina-y-principiantes/cuantas-puntadas-necesitas-realmente-en-tu-primera-maquina/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: que es el brazo libre de una maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Configuración de la base",
+        "Proyectos donde es obligatoria",
+        "Por qué mejora la tracción de la tela"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Brazo libre descubierto (sin cajón frontal)",
+          "Bajos de pantalones adultos, mangas de camisas y chaquetas, cinturillas elásticas cerradas y cuellos redondos",
+          "La capa inferior del tubo cuelga por debajo del cilindro metálico y solo la capa superior pasa entre los dientes de arrastre y el prensatelas"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Cama plana instalada (o mesa extensible ancha)",
+          "Cortinas largas, fundas de cojín, sábanas, costura lateral de prendas abiertas y acolchado (quilting)",
+          "Sostiene el peso del tejido a la izquierda de la aguja para evitar que la gravedad tire de la tela hacia abajo y desvíe la costura recta"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Costura \"por dentro del tubo\" sobre cama plana",
+          "Puños de camisa estrechos o perneras de pantalón de bebé (contorno menor a 26 cm)",
+          "Cuando el tubo no cabe alrededor del brazo libre, se coloca el cilindro del pantalón al derecho y se cose por la cara interna del aro superior"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre que es el brazo libre de una maquina de coser",
-      "text": "Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Cuándo coser con el brazo libre descubierto vs. con la cama plana instalada"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar que es el brazo libre de una maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a paso para coser el bajo de un pantalón en el brazo libre sin torcer la pernera"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "1. Retira el cajón deslizándolo hacia la izquierda y prepara el dobladillo",
+          "text": "Desmonta el compartimento de accesorios. Dobla el bajo del pantalón hacia el revés (doble vuelta de 1.5 cm en jeans o 3 cm en pantalón de vestir), plánchalo y sujétalo con alfileres perpendiculares o pinzas de costura por la cara exterior."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "2. Enfunda la boca del pantalón alrededor del cilindro metálico",
+          "text": "Introduce la boca de la pernera en el brazo libre de manera que coserás mirando el interior del dobladillo (o por el derecho si la tela ya está hilvanada), empezando siempre por la costura de la entrepierna para que el remate quede oculto entre las piernas."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "3. Alinea el borde doblado con la marca de 1/2\" o 5/8\" de la placa",
+          "text": "Baja el prensatelas justo después del grueso de la costura interna para que la máquina arranque en plano. Mantén el filo del pantalón rozando la línea guía grabada en la placa de aguja mientras la pernera gira 360 grados alrededor del brazo."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "4. Superpón 1.5 cm sobre el inicio y remata con 3 puntadas atrás",
+          "text": "Completa la vuelta circular rotando el pantalón cada 8 o 10 cm para que no se tense. Al llegar a la costura inicial de la entrepierna, pasa por encima del punto de partida unos 15 mm y pulsa la palanca de retroceso durante 3 puntadas."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "El truco del cajón desmontado para superar el bulto lateral de los jeans vaqueros"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Cuando subes la basta de un pantalón vaquero con aguja **#16 (100/16)** en máquinas como la **Singer Heavy Duty 4452** o la **Brother ST371HD**, llegarás a las dos costuras laterales donde se juntan hasta **9 capas de mezclilla**. Si el prensatelas se inclina hacia arriba al abordar ese escalón, la máquina hará puntadas diminutas en el mismo sitio. Antes de subir la cuesta, detén la máquina con la aguja clavada abajo, levanta el prensatelas y coloca detrás del talón del pie prensatelas un trozo de cartón doblado o la herramienta niveladora (*Jean-a-ma-jig*) del mismo grosor que la costura del jean: así el prensatelas quedará **100 % horizontal** y superará el bulto sin atascarse.",
+      "title": "Cómo nivelar el prensatelas en las costuras gruesas de pantalones vaqueros"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando que es el brazo libre de una maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Quieres ver qué máquinas del catálogo incluyen brazo libre estrecho, motor reforzado para bajos de jeans y mesa ancha desmontable para cortinas? Pregunta a nuestro Asesor IA o revisa la disponibilidad en tiempo real en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre que es el brazo libre de una maquina de coser?",
-      "a": "Al deslizar hacia la izquierda la caja de accesorios, la base queda estrecha para meter la pierna del pantalón sin coser un lado con otro. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Es mejor dejar el brazo libre siempre descubierto para todo tipo de costuras?",
+      "a": "Para proyectos planos (como cortinas, cojines o unir dos piezas abiertas) nunca debes quitar el cajón. Si coses una cortina pesada con el brazo libre descubierto, el peso de la tela caerá por el vacío a la izquierda de la aguja y tirará de la costura hacia un lado, torciendo toda la línea."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo coso el bajo de un pantalón de niño o un puño que es más estrecho que el brazo libre?",
+      "a": "No intentes forzar ni estirar la tela para meterla en el cilindro porque deformarás la costura. Vuelve a colocar el cajón para dejar la cama plana, da la vuelta al pantalón para que quede del derecho, aplasta el círculo solo en el punto superior y cose por dentro de la circunferencia como si fuera la esfera de un reloj."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Cómo se abre el cajón del brazo libre para sacar los prensatelas y bobinas que trae dentro?",
+      "a": "En la mayoría de las Brother (como la XM2701 o ST371HD) la tapa del cajón se abre hacia adelante o hacia arriba estando puesto, mientras que en las Singer Heavy Duty 4423/4452 y Janome 2212 debes deslizar primero el cajón unos centímetros hacia la izquierda para abrir su compartimento trasero o superior."
     }
   ],
   "related": [
-    "/primera-maquina-y-principiantes/",
+    "/primera-maquina-y-principiantes/como-controlar-la-velocidad-del-pedal-de-la-maquina-de-coser/",
+    "/primera-maquina-y-principiantes/ejercicios-en-papel-sin-hilo-para-aprender-a-coser-recto/",
     "/primera-maquina-y-principiantes/como-usar-las-lineas-guia-de-la-placa-de-aguja-en-pulgadas-y-cm/",
-    "/primera-maquina-y-principiantes/hacia-que-lado-se-gira-el-volante-manual-de-la-maquina-de-coser/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/primera-maquina-y-principiantes/cuantas-puntadas-necesitas-realmente-en-tu-primera-maquina/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/para-que-sirve-el-brazo-libre-de-la-maquina-de-coser.webp"
 }

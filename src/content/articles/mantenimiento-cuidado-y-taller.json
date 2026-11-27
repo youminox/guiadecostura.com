@@ -3,159 +3,129 @@
   "pillar": "mantenimiento-cuidado-y-taller",
   "path": "/mantenimiento-cuidado-y-taller/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "cómo limpiar y dar mantenimiento a una máquina de coser",
   "title": "Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura",
-  "seoTitle": "Cómo Limpiar, Aceitar y Organizar tu Máquina de Coser y Taller en Casa",
-  "metaDescription": "Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura: hub completo con 50 guías sobre limpieza de pelusa bajo la placa de aguja y dientes de arrastre, lubricación segura con aceite de máquina de coser, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización y ofertas en Amazon EE. UU.",
-  "excerpt": "Explora las 50 guías especializadas de este silo sobre limpieza de pelusa bajo la placa de aguja y dientes de arrastre, lubricación segura con aceite de máquina de coser, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización.",
-  "quickAnswer": "En esta sección principal de Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura reunimos 50 guías verificadas sobre limpieza de pelusa bajo la placa de aguja y dientes de arrastre, lubricación segura con aceite de máquina de coser, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización, diseñadas para ayudarte a elegir tu primera máquina de coser, dominar proyectos desde arreglar un pantalón hasta coser cortinas y acertar con agujas, bobinas y prensatelas compatibles en Amazon.",
-  "readingMinutes": 8,
+  "seoTitle": "Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura | guiadecostura.com",
+  "metaDescription": "Aprende cómo limpiar la pelusa del portabobinas, lubricar con aceite mineral blanco y organizar las herramientas esenciales de tu rincón de costura en casa.",
+  "excerpt": "Mantén tu máquina de coser silenciosa y precisa: guía paso a paso para retirar la placa de aguja, extraer el fieltro acumulado en los dientes de arrastre y evitar averías mecánicas costosas.",
+  "quickAnswer": "Debes retirar la placa metálica de la aguja y limpiar la pelusa de los dientes de arrastre y la caja de bobina cada **8 a 10 horas** de costura, o inmediatamente después de coser franela, tela polar o mezclilla. Usa siempre una brocha rígida o mini aspiradora; jamás soples con aire comprimido en lata, ya que empuja las fibras hacia los sensores y engranajes internos.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Top view of a sewing machine needle plate removed showing a small brush cleaning lint from the bobbin area and feed dogs, alongside tailor scissors and measuring tape",
-    "alt": "Limpieza de pelusa en los dientes de arrastre y caja de bobina de una máquina de coser doméstica"
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura' (cómo limpiar y dar mantenimiento a una máquina de coser) for guiadecostura.com, featuring equipment in graphite gray with subtle amber indicator details, on a clean stone countertop with neatly arranged accessories, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub central de **Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura** en **GuiaDeCostura.com**. Aquí reunimos toda la experiencia práctica de taller, pruebas reales de costura y criterios de compra sobre **limpieza de pelusa bajo la placa de aguja y dientes de arrastre, lubricación segura con aceite de máquina de coser, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización**, organizados bajo una arquitectura sin canibalización para que encuentres el modelo de máquina o el repuesto 100 % compatible antes de comprar en Amazon Estados Unidos (`amazon.com`) o España (`amazon.es`)."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres tu primera máquina de coser fácil y completa con mesa ancha como la **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, un motor potente para subir dobladillos de jeans y coser cortinas pesadas como la **[Singer Heavy Duty 4423](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)** o la opción económica n.º 1 por menos de $150 como la **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, dominar las guías de este silo te ahorrará tiempo, dinero y agujas rotas."
+      "text": "Terminar de coser un par de prendas de franela o una manta de tela polar y notar a la mañana siguiente que la máquina suena más ronca, vibra sobre el escritorio y empieza a hacer puntadas más cortas de lo programado es una señal clásica de saturación por pelusa. A medida que la aguja perfora el tejido miles de veces por minuto y los dientes metálicos raspan el revés de la tela, las microfibras sueltas caen directamente dentro de la caja de bobina. Mezcladas con la humedad ambiental y el lubricante interno, esas hebras se prensan bajo la placa formando un fieltro duro que frena el garfio rotativo y transmite trepidación a toda la mesa, algo que conviene atacar desde la limpieza interna y al [reducir hasta un 70 % el ruido y la vibración con una alfombrilla antideslizante](/mantenimiento-cuidado-y-taller/como-evitar-que-la-maquina-de-coser-vibre-o-camine-sobre-la-mesa-alfombrilla-antideslizante/)."
     },
     {
       "type": "h2",
-      "text": "Qué aprenderás en Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura"
+      "text": "Desmontaje de la Placa de Aguja y Limpieza Profunda del Portabobinas"
     },
     {
       "type": "p",
-      "text": "En cada una de las **50 guías especializadas** de esta categoría verificamos datos reales que los folletos comerciales suelen omitir: el **presupuesto real en dólares**, la **facilidad de enhebrado y control del pedal para principiantes**, los **proyectos que puedes hacer con cada modelo** (desde arreglar un pantalón de vestir o un jean hasta confeccionar cortinas con forro blackout) y la **compatibilidad milimétrica de agujas (`130/705 H`), bobinas (`Clase 15 / SA156`, `15J`, `66`) y prensatelas de caña baja (`Low Shank Snap-On`)**."
+      "text": "Para limpiar correctamente tu máquina —ya sea de bobina horizontal superior **Drop-In** como la **Brother CS7000X**, **Brother XM2701** y **Singer Heavy Duty 4423**, o de canillero vertical metálico como la **Janome 2212**—, el primer paso obligatorio es **apagar el interruptor y desenchufar el cable de corriente**, además de retirar la aguja **130/705 H** y el prensatelas para trabajar sin riesgo de pinchazos. Con el destornillador plano corto en forma de disco o mariposa que viene en la bolsa de accesorios, afloja los **2 tornillos** de la placa metálica de la aguja y levántala. Extrae la canilla negra de polímero (portabobinas) fijándote en la posición de su tope triangular metálico. Con una brocha de cerdas firmes o un limpiapipas suave, barre las zanjas entre las hileras de los dientes de arrastre y el contorno del garfio rotativo. En cuanto al lubricante, consulta el manual: muchas máquinas actuales llevan bujes autolubricados de fábrica, pero si tu modelo indica aceitar la pista del garfio o la barra de aguja, aplica **una sola gota de aceite mineral blanco puro para máquinas de coser** (viscosidad **ISO VG 10 a 15**), recordando también [limpiar la carcasa exterior sin borrar la serigrafía ni dañar la pantalla LCD](/mantenimiento-cuidado-y-taller/como-limpiar-la-carcasa-exterior-de-la-maquina-sin-borrar-los-numeros-ni-danar-la-pantalla/) y [identificar qué averías requieren servicio técnico mecánico](/mantenimiento-cuidado-y-taller/cuando-llevar-tu-maquina-de-coser-al-servicio-tecnico-y-cuando-puedes-resolverlo-en-casa/)."
     },
     {
       "type": "table",
-      "caption": "Índice destacado de guías en Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura",
       "headers": [
-        "Guía Especializada de Costura",
-        "Acceso Directo"
+        "Frecuencia o Disparador",
+        "Zona de Intervención",
+        "Acción Técnica Exacta",
+        "Herramienta Necesaria"
       ],
       "rows": [
         [
-          "Cómo Limpiar la Pelusa de la Caja de Bobina y los Dientes de Arrastre en 5 Minutos (Paso a Paso)",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/como-limpiar-la-pelusa-de-la-caja-de-bobina-y-dientes-de-arrastre-paso-a-paso/)"
+          "Cada 8 a 10 horas de costura (o cambio de proyecto grande)",
+          "Dientes de arrastre, placa de aguja y caja de bobina",
+          "Retirar los 2 tornillos de la placa, extraer el portabobinas, cepillar canales y colocar aguja 130/705 H nueva",
+          "Destornillador corto plano (moneda) y brocha rígida de limpieza"
         ],
         [
-          "Peligro en el Taller: Por Qué NUNCA Debes Soplar Aire Comprimido en Lata Dentro de tu Máquina de Coser",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/por-que-nunca-debes-usar-aire-comprimido-en-spray-para-limpiar-tu-maquina-de-coser/)"
+          "Inmediatamente después de coser polar, franela, pana o lino",
+          "Alojamiento del garfio y cuchilla cortahilos lateral",
+          "Extraer los mechones de pelusa esponjosa antes de que se compacten con la grasa de los engranajes",
+          "Pinzas de punta curva y mini boquilla de aspiración suave"
         ],
         [
-          "¿Se Aceitan las Máquinas de Coser Modernas Brother, Singer y Janome? Qué Dice Realmente el Fabricante",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/cada-cuanto-tiempo-hay-que-aceitar-una-maquina-de-coser-moderna-brother-vs-singer-vs-janome/)"
+          "Cada 30 a 40 horas de uso activo (según manual del fabricante)",
+          "Pista metálica del garfio y eje vertical de la barra de aguja",
+          "Aplicar 1 gota exacta de aceite mineral blanco incoloro y coser en un retazo para absorber excedentes",
+          "Aceitera de punta de aguja con aceite mineral blanco para costura"
         ],
         [
-          "Por Qué Solo Debes Usar Aceite Mineral Transparente de Máquina de Coser (Lily White) y Jamás WD-40 ni 3-en-1",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/que-aceite-usar-para-maquina-de-coser-y-por-que-el-wd-40-o-3-en-1-la-arruina/)"
-        ],
-        [
-          "La Regla de 'Una Sola Gota': Dónde Aplicar Aceite de Máquina de Coser y Cómo Coser un Retal Absorbente Después",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/donde-poner-la-unica-gota-de-aceite-en-el-canillero-sin-manchar-tus-telas/)"
-        ],
-        [
-          "La Regla Sagrada de las Tijeras de Sastre: Por Qué Cortar Papel Desafila el Acero para Tela",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/por-que-nunca-debes-cortar-papel-o-carton-con-tus-tijeras-de-costura/)"
-        ],
-        [
-          "Las 3 Tijeras que Necesitas en tu Costurero: Tijera de Sastre Acodada 8\", Cortahilos (Snips) y Tijera Dentada",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/diferencia-entre-tijeras-de-sastre-acodadas-8-pulgadas-cortahilos-y-tijeras-zigzag/)"
-        ],
-        [
-          "Por Qué un Cortador Rotatorio de 45 mm con Regla Transparente y Tapete (Cutting Mat) Corta 5 Veces Más Rápido y Recto",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/como-usar-un-cortador-rotatorio-de-45-mm-y-base-de-corte-autocicatrizante-para-cortinas-y-cojines/)"
-        ],
-        [
-          "LaDiferencia Entre Costura Casera y Costura Profesional: Por Qué Debes Planchar Cada Costura Antes de Cruzarla con Otra",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/por-que-es-obligatorio-planchar-cada-costura-a-medida-que-coses-press-as-you-sew/)"
-        ],
-        [
-          "Planchar en Costura ('Pressing' Arriba y Abajo) vs Planchar Ropa ('Ironing' Arrastrando): Cómo No Deformar la Tela",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/diferencia-entre-planchar-en-costura-pressing-vertical-y-planchar-ropa-ironing/)"
-        ],
-        [
-          "Para Qué Sirve el 'Jamón de Sastre' (Tailor's Ham) al Planchar Caderas de Pantalón, Pinzas y Hombros",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/como-hacer-un-cojin-o-jamon-de-sastre-tailors-ham-para-planchar-curvas-y-tiros-de-pantalon/)"
-        ],
-        [
-          "Alfileres con Cabeza de Vidrio vs Cabeza de Plástico: Por Qué los de Vidrio Resisten el Calor de la Plancha",
-          "[Ver guía completa](/mantenimiento-cuidado-y-taller/que-tipo-de-alfileres-comprar-cabeza-de-vidrio-que-no-se-derrite-con-la-plancha/)"
+          "Cada 6 a 12 meses en el rincón de costura",
+          "Discos de tensión superior y carcasa exterior de ABS",
+          "Pasar una tira de tela de algodón limpia (sin pelusa) entre los discos abiertos y limpiar exterior con microfibra húmeda",
+          "Paño de microfibra con agua jabonosa neutra (jamás alcohol ni acetona)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Compatibilidad universal verificada (Aguja 130/705 H · Bobina Clase 15 · Caña Baja)",
-      "text": "Antes de comprar agujas, bobinas o prensatelas en Amazon, recuerda la regla de compatibilidad doméstica: Brother (CS7000X, XM2701, GX37, ST371HD), Singer Heavy Duty (4411, 4423, 4432, 4452, M1500) y Janome (2212, HD3000) utilizan agujas de cabo plano sistema 130/705 H, bobinas transparentes Clase 15 de 11.5 mm (SA156) y prensatelas de Caña Baja (Low Shank Snap-On)."
+      ],
+      "caption": "Calendario técnico de mantenimiento preventivo para máquinas de coser domésticas"
     },
     {
       "type": "h2",
-      "text": "Cómo aprovechar nuestras comparativas y enlaces a Amazon Estados Unidos"
+      "text": "Por Qué Jamás Debes Usar Aire Comprimido en Lata ni Lubricantes Multiusos"
     },
     {
-      "type": "ol",
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Soplar la caja de bobina con una lata de aire comprimido para computadoras comete dos daños graves: el chorro a alta presión empuja las bolas de pelusa hacia adentro del chasis (donde se pegan a los sensores ópticos y engranajes de nailon) y el gas propelente frío condensa humedad sobre las piezas de acero, oxidándolas. De igual forma, jamás apliques lubricantes desbloqueantes tipo **WD-40**, aceites multiusos domésticos ni aceites vegetales: al secarse forman un barniz gomoso amarillento que pega la barra de la aguja y disuelve la grasa blanca de litio de los engranajes internos.",
+      "title": "El gas comprimido y el aceite tipo 3-en-1 o WD-40 arruinan la mecánica interna"
+    },
+    {
+      "type": "h2",
+      "text": "Las 4 Herramientas Esenciales para Equipar tu Rincón de Costura en Casa"
+    },
+    {
+      "type": "steps",
       "items": [
-        "**Filtra por tu proyecto principal y presupuesto:** si vas a coser cortinas largas y ropa variada, prioriza una máquina con mesa extensible y prensatelas de doble arrastre (*Walking Foot*) como la [Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/); si tu prioridad son los dobladillos de jeans, mira la [Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/) o la [Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/).",
-        "**Añade el pack de agujas y bobinas compatibles desde el día 1:** acompañar tu máquina con el [combo de agujas Schmetz 130/705 H (Universal, Jeans 100/16 y Ballpoint)](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/) y un [pack de bobinas Clase 15 SA156](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/) evita el 85 % de los atascos iniciales.",
-        "**Revisa las ofertas actualizadas en Amazon:** todas nuestras tarjetas apuntan por defecto a **Amazon Estados Unidos (`guiadecostura-20`)** y permiten cambiar con un clic a **Amazon España (`guiadecostura-21`)**."
+        {
+          "name": "Superficie estable con tapete amortiguador antideslizante",
+          "text": "Coloca debajo de la máquina una alfombrilla de fieltro denso, neopreno o silicona de **5 mm a 8 mm** de espesor. Absorbe las vibraciones del motor (especialmente a **1.100 PPM** en modelos **Heavy Duty**), evita que la máquina 'camine' sobre mesas lisas y reduce el ruido en departamentos."
+        },
+        {
+          "name": "Calibre metálico de costura de 6 pulgadas (Sewing Gauge)",
+          "text": "Esta pequeña regla de aluminio de **15 cm (6 pulgadas)** con cursor deslizante azul o plástico es mil veces más rápida que una cinta métrica blanda para marcar y planchar dobladillos uniformes de **2.5 cm** en pantalones o **5 cm** en bajos de cortinas."
+        },
+        {
+          "name": "Tijeras de sastre de 8 pulgadas exclusivas para tela y cortahilos (snips)",
+          "text": "Reserva unas tijeras de acero forjado de **8 pulgadas (20 cm)** con mango acodado únicamente para cortar tela (cortar papel o cartón desafila el microbisel de inmediato) y ten al lado de la máquina un cortahilos de resorte (*thread snips*) y un descosedor afilado."
+        },
+        {
+          "name": "Organizador de bobinas Clase 15 y surtido de agujas por calibre",
+          "text": "Guarda tus bobinas transparentes **Clase 15 (11.5 mm)** en una caja con ranuras de espuma para que los hilos no se desenrollen entre sí y mantén a mano paquetes de agujas **130/705 H** (**80/12, 90/14, 100/16 y Ballpoint 2045**) etiquetados por tipo de tela."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿No sabes qué máquina de coser, aguja, bobina o prensatelas de este silo necesitas? Pregúntale en vivo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Las 5 reglas de oro para coser sin atascos en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebra siempre con la palanca del prensatelas LEVANTADA:** así se abren los discos de tensión superiores y evitas que se formen bolas de hilo debajo de la tela.",
-        "**Coloca la bobina Clase 15 dibujando la letra 'P' (giro antihorario):** en todos los canilleros horizontales superiores *Drop-In*, el hilo debe salir por el lado izquierdo.",
-        "**Cambia el calibre de la aguja según la tela:** `70/10` para visillos y gasa, `80/12` para algodón y camisas, `90/14` para cortinas y pantalones de vestir, `100/16 Jeans` para mezclilla y `Ballpoint/Stretch` para camisetas.",
-        "**Deja que los dientes de arrastre muevan la tela solos:** nunca tires de la tela por detrás del prensatelas para no doblar la aguja contra la placa metálica."
-      ]
+      "text": "¿Quieres armar tu kit de limpieza y herramientas sin comprar accesorios innecesarios? Consulta a nuestro Asesor IA o revisa la disponibilidad actual de calibres metálicos, tapetes amortiguadores y repuestos en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué guías incluye la sección de Mantenimiento, Limpieza de Pelusa y Herramientas para tu Rincón de Costura?",
-      "a": "Incluye 50 artículos prácticos y comparativas sobre limpieza de pelusa bajo la placa de aguja y dientes de arrastre, lubricación segura con aceite de máquina de coser, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización, con tablas de compatibilidad de agujas 130/705 H, bobinas Clase 15 y prensatelas, más enlaces directos a Amazon Estados Unidos."
+      "q": "¿Tengo que ponerle aceite a mi máquina de coser Brother o Singer moderna?",
+      "a": "Muchas máquinas modernas como la **Brother CS7000X** o **XM2701** traen cojinetes impregnados de fábrica y sus manuales indican que el usuario solo debe cepillar la pelusa bajo la placa. Si tienes una máquina mecánica que sí pide lubricación en el garfio, usa apenas **1 gota** de aceite mineral blanco de costura cada **30 a 40 horas** de uso."
     },
     {
-      "q": "¿Las recomendaciones sirven para quien compra su primera máquina de coser?",
-      "a": "Sí, todo el portal está pensado en español claro para principiantes, explicando cada paso desde cero sin dar nada por sentado."
+      "q": "¿Cómo aflojo los tornillos de la placa metálica si mi destornillador normal choca arriba?",
+      "a": "El destornillador largo convencional choca contra el cabezal superior de la máquina y no cabe verticalmente sobre los tornillos de la placa de aguja. Por eso debes usar el destornillador plano corto en forma de disco o llave en 'L' incluido con la máquina."
     },
     {
-      "q": "¿Puedo consultar qué repuesto exacto lleva mi modelo de máquina?",
-      "a": "Por supuesto: abre el chat de la Asesora de Costura IA en la esquina inferior derecha, escribe la marca y modelo de tu máquina y te dirá al instante qué aguja, bobina y prensatelas comprar en Amazon."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Brother USA Support – Home Sewing Machine Manuals & Accessories",
-      "url": "https://www.brother-usa.com/"
-    },
-    {
-      "label": "Schmetz Needles North America – Domestic Needle Guide 130/705 H",
-      "url": "https://www.schmetzneedles.com/"
+      "q": "¿Cómo sé si una falla requiere llevar la máquina al servicio técnico?",
+      "a": "Cuando el gancho inferior (garfio) pierde su sincronía milimétrica tras un golpe muy fuerte contra una aguja gruesa y ya no atrapa el hilo de ninguna manera, o cuando el volante está duro y huele a correa o componente eléctrico recalentado, debe revisarla un técnico."
     }
   ],
   "related": [
-    "/mantenimiento-cuidado-y-taller/como-limpiar-la-pelusa-de-la-caja-de-bobina-y-dientes-de-arrastre-paso-a-paso/",
-    "/mantenimiento-cuidado-y-taller/por-que-nunca-debes-usar-aire-comprimido-en-spray-para-limpiar-tu-maquina-de-coser/",
-    "/mantenimiento-cuidado-y-taller/cada-cuanto-tiempo-hay-que-aceitar-una-maquina-de-coser-moderna-brother-vs-singer-vs-janome/",
-    "/mantenimiento-cuidado-y-taller/que-aceite-usar-para-maquina-de-coser-y-por-que-el-wd-40-o-3-en-1-la-arruina/"
+    "/mantenimiento-cuidado-y-taller/como-usar-el-calibre-de-costura-metalico-sewing-gauge-con-cursor-deslizante-para-dobladillos/",
+    "/mantenimiento-cuidado-y-taller/como-evitar-que-la-maquina-de-coser-vibre-o-camine-sobre-la-mesa-alfombrilla-antideslizante/",
+    "/mantenimiento-cuidado-y-taller/como-limpiar-la-carcasa-exterior-de-la-maquina-sin-borrar-los-numeros-ni-danar-la-pantalla/",
+    "/mantenimiento-cuidado-y-taller/cuando-llevar-tu-maquina-de-coser-al-servicio-tecnico-y-cuando-puedes-resolverlo-en-casa/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/mantenimiento-cuidado-y-taller.webp"
 }

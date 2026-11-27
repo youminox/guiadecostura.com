@@ -3,162 +3,129 @@
   "pillar": "cortinas-y-costura-del-hogar",
   "path": "/cortinas-y-costura-del-hogar/como-acortar-o-subir-el-bajo-de-unas-cortinas-compradas-en-ikea-o-amazon/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como acortar cortinas compradas a maquina",
   "title": "Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo",
-  "seoTitle": "Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo | Guía de Costura",
-  "metaDescription": "Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo: Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm.",
-  "quickAnswer": "Sobre como acortar cortinas compradas a maquina: Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo | guiadecostura.com",
+  "metaDescription": "Aprende cómo acortar cortinas compradas a máquina sin que el bajo quede torcido: cálculo de doble pliegue de 10 cm, agujas y máquinas ideales en casa.",
+  "excerpt": "Método paso a paso para subir el dobladillo de cortinas estándar de 250 o 300 cm en máquina doméstica, manteniendo el aplomo vertical y evitando que las esquinas laterales tiren hacia arriba.",
+  "quickAnswer": "Para acortar cortinas prefabricadas de **250 o 300 cm** con acabado profesional, cuélgalas **48 horas** antes de marcar a **1,5 cm** del suelo y añade **20 cm** adicionales para formar un dobladillo doble de **10 + 10 cm**. Cose con puntada recta de **3,5 mm**, aguja universal **90/14** (o **100/16** en blackout grueso) y apóyate en una mesa extensible como la de la **Brother CS7000X** para evitar tirones por peso.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Detailed close-up focusing on hands and textile craftsmanship: Home sewing tutorial illustrating Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo: Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, crisp bright editorial studio lighting with neutral warm tones. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo' (como acortar cortinas compradas a maquina) for guiadecostura.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Subir el Bajo de unas Cortinas Compradas Hechas (IKEA / Amazon) que Arrastran Demasiado en el Suelo"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como acortar cortinas compradas a maquina** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Cortinas Y Costura Del Hogar](/cortinas-y-costura-del-hogar/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Las cortinas listas para colgar que se venden en paquetes estándar suelen fabricarse en medidas fijas de **250 cm o 300 cm de largo**, mientras que la altura libre entre la barra y el suelo en la mayoría de viviendas oscila entre **228 y 242 cm**. Aunque muchos paquetes incluyen una tira de cinta termoadhesiva de plancha como solución rápida, el peso propio del tejido y el calor del sol que entra por el cristal despegan ese adhesivo en pocos meses. Pasar un dobladillo recto a máquina siguiendo las técnicas de nuestro [portal de cortinas y costura del hogar](/cortinas-y-costura-del-hogar/) te lleva apenas **20 minutos por paño**, garantiza una caída aplomada gracias al peso del doble pliegue y soporta décadas de lavados sin deshilacharse."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como acortar cortinas compradas a maquina"
+      "text": "Por qué nunca debes medir la cortina sobre la mesa sin haberla colgado 48 horas antes"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como acortar cortinas compradas a maquina**:"
+      "text": "El error número uno al acortar cortinas prefabricadas es sacarlas de su envoltorio plástico, extenderlas en el suelo y cortar directamente a la medida del metro. Los tejidos doblados a presión durante meses sufren una compresión elástica que cede entre **1,5 y 3 cm** por acción de la gravedad durante los dos primeros días colgados en la barra o riel, especialmente si se trata de paños densos como los que analizamos en la guía para [confeccionar cortinas con forro térmico aislante en casa](/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-forro-termico-para-ahorrar-calefaccion-y-aire-acondicionado/). Además, ningún techo ni suelo doméstico está perfectamente a nivel: si mides solo una esquina y trasladas esa cifra al resto del paño, un desnivel de apenas **12 mm** en el parqué hará que un extremo roce el suelo y el otro deje pasar una franja de luz. Para marcar con precisión sin agacharte de forma incómoda, ten a mano tus alfileres en un [alfiletero de muñeca o con base pesada hecho en casa](/cortinas-y-costura-del-hogar/como-hacer-un-alfiletero-de-muneca-o-cojin-con-peso-para-tu-mesa/) mientras recorres el ancho de la ventana."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como acortar cortinas compradas a maquina",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Tipo de cortina comercial",
+        "Dobladillo doble recomendado",
+        "Aguja 130/705 H e hilo",
+        "Largo de puntada y máquina ideal"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Visillo ligero de poliéster o gasa (tipo Lill / Teresia)",
+          "5 cm + 5 cm (total +10 cm)",
+          "Universal o Microtex 70/10, hilo poliéster 120",
+          "2,2 – 2,5 mm (Brother XM2701 o CS7000X)"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Cortina de algodón o lino medio (tipo Lenda / Merete)",
+          "10 cm + 10 cm (total +20 cm)",
+          "Universal 90/14, hilo poliéster 100",
+          "3,0 – 3,5 mm (Janome 2212 o Brother CS7000X)"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Cortina blackout opaca o multicapa térmica (tipo Majgull)",
+          "8 cm + 8 cm (total +16 cm)",
+          "Jeans/Universal 90/14 o 100/16, hilo poliéster 100",
+          "3,5 – 4,0 mm (Singer Heavy Duty 4423 / 4452)"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Terciopelo pesado de poliéster o algodón (tipo Sanela)",
+          "10 cm + 10 cm con prensatelas doble arrastre",
+          "Universal 90/14, hilo poliéster de alta tenacidad",
+          "3,5 – 4,0 mm (Singer Heavy Duty 4452 o Janome HD3000)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como acortar cortinas compradas a maquina",
-      "text": "Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Configuración técnica de máquina, aguja y margen de dobladillo según el modelo de cortina comercial"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como acortar cortinas compradas a maquina en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Paso a paso para marcar en vertical, cortar a escuadra y coser el bajo sin ondas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Colgar, vaporizar y marcar 3 puntos con la cortina cerrada",
+          "text": "Cuelga los paños en su barra definitiva, elimina los pliegues del empaque con vapor vertical y déjalos reposar 48 horas. Con la cortina extendida, coloca tres alfileres horizontales (extremo izquierdo, centro y extremo derecho) a exactamente 1,5 cm por encima del suelo para un acabado clásico que no acumule polvo."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Trazar la línea de corte sumando 20 cm para el doble pliegue",
+          "text": "Descuelga el paño, extiéndelo sobre una mesa firme o suelo limpio y une con regla larga y jaboncillo de sastre los tres alfileres (esa es tu línea de pliegue final). Mide 20 cm hacia abajo desde esa línea, traza la línea de corte paralela y recorta el sobrante verificando con escuadra que los laterales formen 90 grados exactos."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Planchar el dobladillo de 10 + 10 cm y desbastar las esquinas laterales",
+          "text": "Dobla los primeros 10 cm hacia el revés y plancha; vuelve a doblar otros 10 cm hasta coincidir con la marca de los alfileres y asienta con vapor. Si el dobladillo lateral original es muy grueso, abre sus últimos 12 cm o rebaja el bulto interior para que tu máquina no tenga que perforar 9 capas superpuestas en la esquina."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Coser a 3 mm del pliegue superior apoyando el peso en la mesa extensible",
+          "text": "Selecciona puntada recta de 3,0 a 3,5 mm. Sujeta el volumen de la cortina sobre la mesa ancha (como la incluida en la Brother CS7000X) o a tu izquierda sobre una silla para que el peso del paño no tire de la aguja hacia atrás, y cose por el revés a 2-3 mm del borde superior del dobladillo."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "El truco del escalón lateral: cómo evitar que tu máquina se atasque en las esquinas gruesas"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Cuando doblas dos veces el bajo de una cortina ya confeccionada, en los dos extremos laterales se cruzan el dobladillo vertical de fábrica (que ya tiene **3 capas**) con tu nuevo dobladillo inferior (otras **3 capas**), sumando **9 capas de loneta o blackout** en los primeros **2,5 cm** de costura. Si intentas arrancar ahí sin ayuda, los dientes de arrastre patinarán en el sitio formando un nudo de hilo debajo de la placa con tu **bobina Clase 15 de 11,5 mm**. En máquinas potentes como la **Singer Heavy Duty 4423**, la **Brother ST371HD Strong & Tough** o la **Janome HD3000**, coloca un trozo de cartón doblado o la plaquita niveladora del prensatelas (botón negro lateral en los pies para jeans) justo detrás del talón del prensatelas al subir el escalón: al mantener el pie totalmente horizontal desde la primera puntada, la aguja **90/14 o 100/16** perfora las nueve capas sin acortar la puntada ni desviar la línea recta.",
+      "title": "Cómo superar las 9 capas de tela en el arranque de las esquinas laterales"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como acortar cortinas compradas a maquina en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas saber qué máquina doméstica o juego de agujas se adapta mejor al grosor de tus cortinas compradas? Pregunta a nuestro Asesor IA o comprueba la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como acortar cortinas compradas a maquina?",
-      "a": "Truco de colgar primero las cortinas 48 horas para que cedan con la gravedad, marcar con alfileres a 1 cm del suelo y coser con puntada larga de 3.5 mm. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Puedo subir el bajo de la cortina sin cortar la tela sobrante por si en el futuro necesito alargarla?",
+      "a": "Sí, siempre que tengas que acortar más de 25 centímetros. Es un recurso excelente en dormitorios infantiles o techos altos con falso techo por si te mudas en el futuro, aunque un bajo triple de 15 + 15 cm en telas blackout muy rígidas puede restar fluidez a la onda inferior; en algodones y linos funciona de maravilla."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué las dos esquinas inferiores de mi cortina se levantan hacia arriba después de coser el bajo?",
+      "a": "Ocurre porque al coser la línea horizontal del bajo no deshiciste ni aflojaste los últimos 15 cm del dobladillo vertical de fábrica, o bien cosiste el bajo tirando de la capa superior hacia ti. Plancha primero el pliegue con vapor, sujeta con alfileres perpendiculares cada 10 cm y deja que el arrastre de la máquina mueva la tela sin empujarla."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué puedo hacer con las tiras de 40 cm de tela que sobran al cortar unas cortinas de 300 cm?",
+      "a": "El sobrante de 35 a 50 cm por paño tiene el ancho completo de la cortina (140 cm), por lo que es perfecto para confeccionar un par de alzapaños a juego con entretela rígida, fundas de cojín de 45 x 45 cm para el sofá o incluso una funda antipolvo acolchada para tu propia máquina de coser."
     }
   ],
   "related": [
-    "/cortinas-y-costura-del-hogar/",
-    "/cortinas-y-costura-del-hogar/como-coser-visillos-transparentes-de-voile-o-organza-sin-que-se-enganchen/",
-    "/cortinas-y-costura-del-hogar/hay-que-lavar-la-tela-de-algodon-o-lino-antes-de-coser-las-cortinas/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/cortinas-y-costura-del-hogar/como-hacer-cortinas-con-forro-termico-para-ahorrar-calefaccion-y-aire-acondicionado/",
+    "/cortinas-y-costura-del-hogar/como-hacer-agarraderas-y-guantes-termicos-de-horno-con-guata-insul-bright/",
+    "/cortinas-y-costura-del-hogar/como-reparar-una-sabana-o-toalla-deshilachada-en-los-bordes/",
+    "/cortinas-y-costura-del-hogar/como-hacer-un-alfiletero-de-muneca-o-cojin-con-peso-para-tu-mesa/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-acortar-o-subir-el-bajo-de-unas-cortinas-compradas-en-ikea-o-amazon.webp"
 }

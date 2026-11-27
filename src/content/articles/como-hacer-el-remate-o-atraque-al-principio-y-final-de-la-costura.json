@@ -4,161 +4,116 @@
   "path": "/primera-maquina-y-principiantes/como-hacer-el-remate-o-atraque-al-principio-y-final-de-la-costura/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como rematar costura en maquina de coser",
   "title": "Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga",
-  "seoTitle": "Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga | Guía de Costura",
-  "metaDescription": "Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga: Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal.",
-  "quickAnswer": "Sobre como rematar costura en maquina de coser: Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga | guiadecostura.com",
+  "metaDescription": "Aprende cómo rematar costura en máquina de coser al inicio y al final con la palanca de retroceso sin que la tela se atasque ni se formen nudos abajo.",
+  "excerpt": "Descubre la técnica exacta de las 3 puntadas de atraque o backstitch para bloquear el hilo en prendas y cortinas, evitando que los dientes de arrastre se traguen el borde de la tela al empezar.",
+  "quickAnswer": "Para hacer un remate o **backstitch** limpio que bloquee la costura sin formar nudos, debes clavar la aguja a **1 cm** (o **3/8\"**) por dentro del borde de la tela, avanzar **3 puntadas** hacia adelante, mantener presionada la palanca de retroceso para retroceder exactamente **3 puntadas** sobre la misma línea y soltarla para continuar cosiendo. Al llegar al final, repite **3 puntadas hacia atrás** antes de levantar la aguja.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga: Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga' (como rematar costura en maquina de coser) for guiadecostura.com, featuring equipment in arctic white with warm stone-gray details, on a clean stone countertop with neatly arranged accessories, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Hacer el Remate (Backstitch) al Empezar y Terminar para que la Costura No Se Deshaga"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como rematar costura en maquina de coser** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Primera Maquina Y Principiantes](/primera-maquina-y-principiantes/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Terminas de coser el bajo de un pantalón o la funda de un cojín, cortas los hilos al ras y, al primer tirón o lavado en lavadora, la costura empieza a abrirse puntada por puntada como una cremallera rota. A diferencia del punto de cadeneta industrial, la puntada recta doméstica (*lockstitch*) entrelaza el hilo superior con el de la **bobina Clase 15** sin anudarlos en los extremos. Si no ejecutas un **remate o atraque (backstitch)** al principio y al final de cada tramo, los cabos quedan sueltos; dominar este bloqueo mecánico es una de [las funciones imprescindibles en tu primera máquina de coser](/primera-maquina-y-principiantes/que-funciones-son-imprescindibles-en-una-primera-maquina-de-coser/) para que tus arreglos duren años."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como rematar costura en maquina de coser"
+      "text": "Por qué la máquina se traga el borde de la tela al rematar y cómo evitarlo"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como rematar costura en maquina de coser**:"
+      "text": "El error número uno al aprender cómo rematar costura en máquina de coser es colocar el filo mismo de la tela justo debajo de la aguja y pulsar la palanca de retroceso en la primera puntada. Al hacerlo, los dientes de arrastre empujan el borde cortado hacia el agujero de la placa metálica, atascando el tejido dentro del portabobinas. La regla técnica en máquinas mecánicas como la **Singer Heavy Duty 4423** o la **Janome 2212** consiste en iniciar siempre a **1 cm (3/8 de pulgada)** por dentro del borde, sujetando ambos extremos de hilo hacia atrás con los dedos de la mano izquierda durante las primeras dos puntadas, mientras que en modelos computarizados puedes apoyarte en el [limitador deslizante de velocidad de las máquinas Brother](/primera-maquina-y-principiantes/para-que-sirve-el-control-deslizante-de-velocidad-en-maquinas-brother/) y recordar siempre [hacia qué lado se gira el volante manual](/primera-maquina-y-principiantes/hacia-que-lado-se-gira-el-volante-manual-de-la-maquina-de-coser/) al posicionar la aguja."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como rematar costura en maquina de coser",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Mecanismo de remate",
+        "Modelos representativos",
+        "Cómo actúa sobre los dientes de arrastre",
+        "Longitud ideal del atraque"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Palanca mecánica de muelle (Reverse Lever)",
+          "Singer Heavy Duty 4423 / 4452, Janome 2212, Brother XM2701",
+          "Invierte mecánicamente el sentido del arrastre mientras mantienes presionada la palanca y pisas el pedal",
+          "3 a 4 puntadas exactas (aprox. 8 a 10 mm) sobre la línea original"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
-        ],
-        [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Botón electrónico de retroceso (Reverse Button)",
+          "Brother CS7000X y máquinas computarizadas",
+          "Cose hacia atrás a baja velocidad constante mientras mantienes pulsado el botón, o fija puntada de nudo en el sitio según el programa seleccionado",
+          "3 puntadas en retroceso o ciclo automático de 4 micro-puntadas en el mismo punto"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre como rematar costura en maquina de coser",
-      "text": "Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Comparativa de mecanismos de remate según el tipo de máquina doméstica"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como rematar costura en maquina de coser en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "Secuencia paso a paso para un atraque limpio de 3 puntadas sin bultos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "1. Clava la aguja a 1 cm del borde inicial y sujeta las colas de hilo",
+          "text": "Coloca la tela bajo el prensatelas de modo que la aguja caiga a 10 mm del borde trasero. Sostén las hebras superior e inferior (unos 10 cm de largo) suavemente hacia atrás e izquierda para que no sean succionadas hacia la bobina."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "2. Avanza 3 puntadas normales hacia adelante",
+          "text": "Pisa el pedal con suavidad para dar exactamente 3 puntadas hacia adelante (unos 7.5 mm si coses con largo estándar de 2.5 mm) y detén la máquina con la aguja clavada dentro del tejido."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "3. Presiona el retroceso durante 3 puntadas hasta rozar el borde",
+          "text": "Mantén pulsada la palanca o botón de retroceso (símbolo de flecha en U) y da 3 puntadas hacia atrás exactamente encima de la línea que acabas de crear, deteniéndote a 2 mm del filo antes de que la aguja salga al vacío."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "4. Suelta la palanca y cierra con 3 puntadas inversas al final",
+          "text": "Suelta el mando de retroceso, cose todo el tramo recto pasando por encima del atraque inicial y, al llegar al extremo final de la prenda, vuelve a pulsar retroceso durante 3 puntadas antes de levantar el tira-hilos y cortar."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "Cuándo sustituir el remate en retroceso por el anudado manual o micro-puntada"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En telas ultraligeras como gasa o tul, o en el vértice visible del bolsillo de una camisa de vestir, pasar tres veces por el mismo sitio con hilo grueso deja un cordón abultado o frunce el tejido. En esos casos, prescinde de la palanca de retroceso: reduce el selector de longitud de puntada a **0.5 mm o 1.0 mm** durante las primeras **4 puntadas** y luego súbelo a **2.5 mm** para el resto de la costura, o bien deja cabos largos de **12 cm** al inicio y final para pasarlos al revés de la tela con aguja de mano y cerrarlos con un doble nudo plano.",
+      "title": "Alternativa de taller para telas finas o pespuntes decorativos visibles"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como rematar costura en maquina de coser en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Quieres comparar qué máquinas incluyen palanca de retroceso suave o botón electrónico de remate automático? Pregunta a nuestro Asesor IA o consulta las fichas actualizadas en las tarjetas de Amazon de esta guía."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como rematar costura en maquina de coser?",
-      "a": "Avanza 3 puntadas hacia adelante, mantén pulsada la palanca de retroceso 3 puntadas hacia atrás y continúa tu línea normal. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cuántas puntadas hacia atrás son suficientes para que la costura no se abra?",
+      "a": "Basta con 3 o 4 puntadas (entre 8 mm y 10 mm de recorrido con un largo de puntada estándar de 2.5 mm). Hacer remates largos de 2 o 3 cm o pasar cinco veces hacia adelante y atrás no añade resistencia real: solo endurece la tela, gasta hilo y puede perforar el tejido en exceso."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué mi máquina hace las puntadas un poco más cortas cuando coso hacia atrás?",
+      "a": "Es completamente normal. El mecanismo de inversión de los dientes de arrastre está calibrado para anclar el hilo con puntadas ligeramente más densas (alrededor de un 15 % a 20 % más cortas) que el avance frontal, asegurando el bloqueo por fricción entre las fibras."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿En qué tipo de costura circular puedo ahorrarme el remate del principio?",
+      "a": "Nunca en un dobladillo completo, porque en una costura cerrada en anillo (como la basta de un pantalón vaquero o una manga) basta con superponer el final de la costura unos 1.5 cm exactamente encima del punto donde empezaste y rematar solo al terminar."
     }
   ],
   "related": [
-    "/primera-maquina-y-principiantes/",
+    "/primera-maquina-y-principiantes/que-funciones-son-imprescindibles-en-una-primera-maquina-de-coser/",
+    "/primera-maquina-y-principiantes/para-que-sirve-el-control-deslizante-de-velocidad-en-maquinas-brother/",
     "/primera-maquina-y-principiantes/hacia-que-lado-se-gira-el-volante-manual-de-la-maquina-de-coser/",
-    "/primera-maquina-y-principiantes/ejercicios-en-papel-sin-hilo-para-aprender-a-coser-recto/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/primera-maquina-y-principiantes/como-girar-en-una-esquina-de-90-grados-con-la-aguja-abajo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-hacer-el-remate-o-atraque-al-principio-y-final-de-la-costura.webp"
 }

@@ -4,161 +4,117 @@
   "path": "/bobinas-canillas-y-enhebrado/resumen-los-5-errores-de-bobina-y-enhebrado-que-causan-el-90-de-los-fallos/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "errores comunes al poner la bobina y enhebrar",
   "title": "Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas",
-  "seoTitle": "Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas | Guía de Costura",
-  "metaDescription": "Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas: 1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias.",
-  "quickAnswer": "Sobre errores comunes al poner la bobina y enhebrar: 1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas | guiadecostura.com",
+  "metaDescription": "Descubre los 5 errores comunes al poner la bobina y enhebrar tu máquina de coser que provocan el 90 % de los nudos de hilo y atascos debajo de la tela.",
+  "excerpt": "El 90 % de los nidos de hilo y bloqueos en máquinas Brother, Singer y Janome no son averías mecánicas, sino cinco descuidos puntuales al colocar la canilla o enhebrar con el prensatelas abajo.",
+  "quickAnswer": "Los **5 errores comunes al poner la bobina y enhebrar** que causan el **90 %** de los atascos son: enhebrar la parte superior con el prensatelas bajado (dejando los discos tensores cerrados), colocar la canilla en sentido horario (**'q'** en lugar de **'p'**), omitir el paso por la palanca tira-hilos, usar bobinas de altura distinta a los **11.5 mm** de la **Clase 15** y devanar el hilo flojo o rebasando el **85 %** del carrete.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Three-quarter editorial angle from slightly above on a bright worktable (50mm lens): Home sewing tutorial illustrating Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas: 1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas' (errores comunes al poner la bobina y enhebrar) for guiadecostura.com, featuring equipment in graphite gray with subtle amber indicator details, on a light terrazzo surface in a contemporary living space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Los 5 Errores de Bobina y Enhebrado que Causan el 90 % de los Atascos en Máquinas Domésticas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **errores comunes al poner la bobina y enhebrar** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. 1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Bobinas Canillas Y Enhebrado](/bobinas-canillas-y-enhebrado/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cuando una máquina doméstica se clava de golpe con un ruido seco y al levantar la tela descubres una maraña espesa de hilo debajo de la placa de aguja, la reacción habitual es culpar al canillero inferior. Sin embargo, la física mecánica demuestra lo contrario: cuando el nudo gigante aparece en el revés de la tela, el culpable casi siempre es la falta de tensión en el hilo superior. Identificar de inmediato estos cinco fallos críticos detallados en nuestra sección de [bobinas, canillas y enhebrado](/bobinas-canillas-y-enhebrado/) te permitirá destrabar cualquier **Brother CS7000X**, **Singer Heavy Duty 4423** o **Janome 2212** en menos de un minuto sin tocar un solo destornillador."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: errores comunes al poner la bobina y enhebrar"
+      "text": "Por qué un fallo en el recorrido superior provoca nudos gigantes debajo de la tela"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **errores comunes al poner la bobina y enhebrar**:"
-    },
-    {
-      "type": "table",
-      "caption": "Parámetros de taller verificados para: errores comunes al poner la bobina y enhebrar",
-      "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
-      ],
-      "rows": [
-        [
-          "Clave técnica principal",
-          "1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
-        ],
-        [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
-        ],
-        [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
-        ],
-        [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
-        ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre errores comunes al poner la bobina y enhebrar",
-      "text": "1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
-    },
-    {
-      "type": "h2",
-      "text": "Tutorial paso a paso para aplicar errores comunes al poner la bobina y enhebrar en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "text": "¿Tienes alguna duda aplicando errores comunes al poner la bobina y enhebrar en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
+      "text": "Durante cada ciclo a **800 o 1.100 puntadas por minuto**, la aguja **130/705 H** desciende y entrega un lazo de hilo superior al garfio rotativo inferior. Si enhebraste la máquina con la palanca del prensatelas bajada, los dos platillos metálicos del tensor superior permanecieron cerrados a cal y canto; el hilo quedó por fuera de los discos y baja hacia el canillero sin ningún freno. La palanca tira-hilos no logra recuperar el sobrante y el garfio acumula centímetros de hilo libre debajo de la tela en cada revolución. Del mismo modo, si una aguja despuntada golpeó el plástico interior en un atasco previo, conviene revisar [cómo lijar una pequeña rebaba en la cesta plástica del canillero](/bobinas-canillas-y-enhebrado/que-hacer-si-la-aguja-perforo-o-dejo-una-rebaba-en-la-cesta-negra-del-canillero/) para evitar que esa astilla retenga el lazo en cada giro."
     },
     {
       "type": "ul",
       "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
+        "**Error 1 — Enhebrar con el prensatelas abajo:** Los discos de tensión superiores solo se separan cuando subes la palanca del prensatelas; si está abajo, el hilo jamás entra entre las placas y cose con tensión cero.",
+        "**Error 2 — Invertir el giro de la bobina ('q' en vez de 'p'):** Si colocas la canilla girando en sentido horario en un sistema Drop-In, el hilo se desenrolla en dirección opuesta al muelle tensor y se sale de la lámina metálica al tercer pinchazo.",
+        "**Error 3 — Saltarse la palanca tira-hilos (Take-Up Lever):** Si el hilo no pasa por el ojal del brazo metálico que sube y baja en el cabezal, nadie tira del lazo hacia arriba para cerrar la puntada y la máquina se bloquea al instante.",
+        "**Error 4 — Usar una bobina de altura incompatible:** Introducir una bobina **Clase 66 (10.8 mm y caras curvas)** o una **15J** donde va una **Clase 15 plana de 11.5 mm** provoca que la canilla baile, salte al girar y trabe el garfio.",
+        "**Error 5 — Devanar la canilla floja o por encima del 85 %:** Si al bobinar el hilo no pasó por el disco pretensor superior o rebasa el borde de **20.3 mm** de diámetro, las espiras se hunden unas entre otras y frenan el giro de golpe."
       ]
     },
     {
       "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
+      "text": "Tabla de diagnóstico rápido: del síntoma visual a la causa mecánica exacta"
     },
     {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "type": "table",
+      "headers": [
+        "Síntoma que observas al coser",
+        "Pieza donde ocurre el fallo real",
+        "Verificación en la máquina",
+        "Solución definitiva"
+      ],
+      "rows": [
+        [
+          "Bola o nido de hilo debajo de la tela (revés)",
+          "Discos tensores superiores o palanca tira-hilos",
+          "El hilo superior corre sin freno al tirar de la aguja con el pie abajo",
+          "Subir prensatelas, sacar hilo superior y re-enhebrar desde el carrete"
+        ],
+        [
+          "Nudo o hilo recto tenso encima de la tela (derecho)",
+          "Muelle laminar de la cesta portabobinas inferior",
+          "La bobina está en sentido 'q' o el hilo no entró bajo el fleje metálico",
+          "Colocar bobina en forma de 'p', frenarla con el dedo y pasar por el muelle"
+        ],
+        [
+          "El hilo superior se deshilacha y se corta cada 10 cm",
+          "Rebaba en la cesta negra o aguja mal orientada",
+          "Pasar la uña por el borde del agujero de la placa y la cesta plástica",
+          "Pulir la marca de aguja con lija de uñas fina y poner aguja 130/705 H nueva"
+        ],
+        [
+          "La máquina da 2 puntadas y se clava con ruido seco",
+          "Bobina de clase incorrecta o devanado esponjoso",
+          "Medir que la canilla tenga caras planas y 11.5 mm exactos de altura",
+          "Sustituir por bobina Clase 15 certificada devanada al 80 % de su capacidad"
+        ]
+      ],
+      "caption": "Correlación técnica entre el tipo de atasco, la pieza responsable y la corrección inmediata"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo de reinicio en 30 segundos cuando tu máquina empieza a enredar el hilo"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Cuando sufras un bloqueo, jamás tires de la tela a la fuerza ni gires el volante hacia atrás (en sentido horario), ya que eso dobla la barra de aguja y clava más el nudo en el garfio. Corta los hilos atrapados debajo del prensatelas con un descosedor o tijera fina, retira la placa transparente, saca la bobina y gira el volante un cuarto de vuelta hacia ti para liberar el lazo restante. Antes de empezar una costura larga, aplica las referencias sobre [cómo calcular de un vistazo si el hilo de la bobina alcanza para terminar una cortina](/bobinas-canillas-y-enhebrado/como-calcular-si-te-alcanza-el-hilo-de-la-bobina-para-terminar-el-bajo-de-la-cortina/) y así evitar tirones de fin de carrete a mitad del dobladillo.",
+      "title": "Regla de oro antes de volver a pisar el pedal tras un atasco"
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres renovar tus bobinas deformadas por un juego original Clase 15 o elegir una máquina con enhebrado guiado a prueba de fallos? Pregunta a nuestro Asesor IA o revisa las tarjetas de Amazon en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre errores comunes al poner la bobina y enhebrar?",
-      "a": "1. Enhebrar con prensatelas abajo → 2. Bobina Clase 66 en canillero Clase 15 → 3. Bobina puesta en 'q' en vez de 'P' → 4. No pasar por el tirahilos → 5. Sacar la tela con el tirahilos a medias. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué se forma una bola de hilo debajo de la tela si el error está arriba?",
+      "a": "Porque cuando el hilo superior no tiene tensión (por haber enhebrado con el prensatelas abajo), el garfio inferior tira de él hacia la caja de la bobina sin que la palanca tira-hilos pueda recoger el sobrante, acumulando todos los bucles debajo de la tela."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Cómo compruebo en 3 segundos si el hilo superior entró bien en los discos de tensión?",
+      "a": "Con el prensatelas arriba, tira del hilo que ya pasaste por el ojo de la aguja: debe correr suave. Luego baja la palanca del prensatelas y vuelve a tirar hacia atrás: debes notar un freno firme que llega a doblar ligeramente la aguja."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Las máquinas Brother, Singer Heavy Duty y Janome usan exactamente la misma bobina?",
+      "a": "Sí, tanto la serie Brother (CS7000X, XM2701, ST371HD) como las Singer Heavy Duty (4411, 4423, 4452) y las Janome modernas (2212, HD3000) utilizan bobinas transparentes Clase 15 planas de 11.5 mm de altura y 20.3 mm de diámetro."
     }
   ],
   "related": [
-    "/bobinas-canillas-y-enhebrado/",
-    "/bobinas-canillas-y-enhebrado/que-bobina-usa-mi-maquina-de-coser-brother-guia-sa156-clase-15/",
-    "/bobinas-canillas-y-enhebrado/como-saber-si-la-bobina-esta-girando-suave-al-tirar-del-hilo/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/bobinas-canillas-y-enhebrado/como-enhebrar-hilo-elastico-en-la-bobina-para-hacer-punto-smock-o-nido-de-abeja/",
+    "/bobinas-canillas-y-enhebrado/como-calcular-si-te-alcanza-el-hilo-de-la-bobina-para-terminar-el-bajo-de-la-cortina/",
+    "/bobinas-canillas-y-enhebrado/que-hacer-si-la-aguja-perforo-o-dejo-una-rebaba-en-la-cesta-negra-del-canillero/",
+    "/bobinas-canillas-y-enhebrado/como-evitar-que-las-bobinas-guardadas-se-desenrollen-y-enreden-en-el-cajon/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/resumen-los-5-errores-de-bobina-y-enhebrado-que-causan-el-90-de-los-fallos.webp"
 }

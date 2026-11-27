@@ -4,161 +4,130 @@
   "path": "/telas-hilos-y-puntadas/tabla-de-configuracion-de-largo-de-puntada-en-milimetros-segun-el-grosor-de-la-tela/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que largo de puntada usar segun la tela",
   "title": "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto",
-  "seoTitle": "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm) | Guía de Costura",
-  "metaDescription": "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto: Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm.",
-  "quickAnswer": "Sobre que largo de puntada usar segun la tela: Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto | guiadecostura.com",
+  "metaDescription": "Aprende qué largo de puntada usar según la tela: tabla técnica de 1.5 mm a 4.5 mm para gasa, algodón, jeans, loneta de cortinas y fruncidos perfectos.",
+  "excerpt": "Configura el dial o pantalla de tu máquina entre 1.5 mm y 4.5 mm según el gramaje del tejido. Evita fruncidos accidentales en telas finas y costuras reventadas en vaqueros o cortinas gruesas.",
+  "quickAnswer": "El largo de puntada determina cuántos milímetros avanza el diente de arrastre entre cada perforación de la aguja. Para costuras estándar en algodón o popelina se utiliza **2.5 mm**; en telas ultrafinas como gasa o seda se baja a **1.8–2.0 mm** para evitar que los dientes arruguen la hebra; y en tejidos gruesos como denim, lona o tapicería se sube a **3.0–3.5 mm** para que el hilo abrace todas las capas sin estrangularlas.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto: Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, golden hour afternoon sunlight streaming through a linen curtain. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto' (que largo de puntada usar segun la tela) for guiadecostura.com, featuring equipment in arctic white with warm stone-gray details, in a clean modern garage or studio corner with slate flooring, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tabla Exacta de Largo de Puntada (1.5 mm a 4.5 mm): Qué Número Poner Según la Tela y el Proyecto"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **que largo de puntada usar segun la tela** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Telas Hilos Y Puntadas](/telas-hilos-y-puntadas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Dejar el selector de largo de puntada clavado en **2.5 mm** para todo es la razón principal por la que una cortina de loneta se abre al colgarla o un bajo de vestido fino sale de la máquina completamente arrugado. Cuando pasas de remendar una camisa de popelina a trabajar con tejidos extremos —como al aplicar la configuración para [coser gasa, chiffon y visillos transparentes](/telas-hilos-y-puntadas/como-coser-gasa-chiffon-seda-y-visillos-transparentes-configuracion-completa/)—, la distancia en milímetros que avanzan los dientes de arrastre en cada ciclo define si el hilo abraza la fibra con suavidad o la estrangula hasta fruncirla."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: que largo de puntada usar segun la tela"
+      "text": "Cómo afecta cada milímetro de avance a la resistencia y caída de la costura"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **que largo de puntada usar segun la tela**:"
+      "text": "En máquinas computarizadas como la **Brother CS7000X**, el largo se ajusta digitalmente en incrementos de **0.2 mm** hasta llegar a **5.0 mm**, mientras que en modelos mecánicos como la **Singer Heavy Duty 4423** o la **Janome 2212** se regula con una rueda numerada del **0 al 4**. Un paso corto (**1.5 mm a 2.0 mm**) deposita más nudos por centímetro e impide que las telas ultraligeras se hundan en la placa de aguja. Por el contrario, cuando necesitas [coser lino y loneta de cortinas](/telas-hilos-y-puntadas/como-coser-lino-y-loneta-de-cortinas-configuracion-completa/) o subir el bajo de un vaquero con la **Singer Heavy Duty 4452**, el grosor del tejido consume parte del recorrido vertical del hilo; si no subes el dial a **3.0 mm o 3.5 mm**, la puntada quedará tan apretada que debilitará la trama y partirá la hebra al primer tirón. En cambio, al [coser terciopelo, pana y chenilla](/telas-hilos-y-puntadas/como-coser-terciopelo-pana-y-chenilla-configuracion-completa/), alargar la puntada a **3.0 mm** evita que el prensatelas aplaste y desplace el pelo entre capas."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: que largo de puntada usar segun la tela",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Largo (mm)",
+        "Tejidos y aplicaciones principales",
+        "Aguja 130/705 H recomendada",
+        "Comportamiento mecánico en la tela"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "0.4 – 1.0 mm",
+          "Ojales automáticos, festón y aplicaciones en zigzag tupido (Satin)",
+          "80/12 Universal o Punta Bola",
+          "Hilera compacta sin separación visible entre pasadas"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "1.5 – 2.0 mm",
+          "Gasa, chiffon, seda natural, organza, tul y forros finos",
+          "65/9 o 70/10 Microtex / Universal",
+          "Evita que los dientes de arrastre arruguen las fibras finas"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "2.2 – 2.5 mm",
+          "Algodón, popelina, sábanas, camisería y costuras generales",
+          "80/12 Universal",
+          "Balance ideal de resistencia a la tracción y flexibilidad"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
+          "3.0 – 3.5 mm",
+          "Denim vaquero, loneta de cortinas, pana, terciopelo y polar",
+          "90/14 o 100/16 Jeans",
+          "Acomoda el volumen de las capas sin perforar en exceso"
         ],
         [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "4.0 – 4.5 mm",
+          "Pespunte decorativo (topstitch), polipiel, hilván y fruncidos",
+          "100/16 Jeans o 90/14 Cuero",
+          "Paso amplio que no rasga el vinilo y desliza al tirar del hilo"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico de costura sobre que largo de puntada usar segun la tela",
-      "text": "Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Configuración exacta del largo de puntada en milímetros según tejido, aguja y proyecto"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar que largo de puntada usar segun la tela en tu máquina de coser"
+      "text": "Por qué nunca debes usar puntadas cortas en polipiel, cuero sintético o hule"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En tejidos no tejidos como el vinilo, la polipiel o el cuero ecológico, cada bajada de la aguja **130/705 H** deja un orificio permanente que no vuelve a cerrarse. Si coses un bolso de polipiel con un largo de **2.0 mm** o **2.2 mm**, estarás creando una línea continua de microperforaciones idéntica al borde troquelado de una estampilla de correo: en cuanto el bolso cargue peso, la pieza se rasgará limpia por la línea de costura. En estos materiales sintéticos es obligatorio configurar un mínimo de **3.5 mm a 4.0 mm** e instalar un prensatelas de teflón o de doble arrastre (**Walking Foot**).",
+      "title": "Efecto sello postal en materiales sintéticos y plásticos"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo de calibración en 3 pasos antes de coser la prenda final"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Dobla un retal idéntico al proyecto real",
+          "text": "Nunca pruebes el largo de puntada sobre una sola capa de tela. Dobla un recorte sobrante con el mismo número de capas (incluyendo entretela o dobladillo triple) que tendrá la costura real."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Cose una línea de 8 cm y evalúa el asentamiento del nudo",
+          "text": "Observa la costura a contraluz: si la tela presenta ondas o encogimiento longitudinal, sube el largo **0.5 mm**; si al abrir las dos piezas con los dedos se ven huecos abiertos de hilo, bájalo **0.3 mm**."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Bloquea el remate solo en puntadas definitivas de 1.8 a 3.5 mm",
+          "text": "Usa la palanca de retroceso durante **3 o 4 puntadas** para asegurar costuras de unión, pero omite el remate si seleccionaste **4.0–4.5 mm** para fruncir o hilvanar a máquina."
         }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando que largo de puntada usar segun la tela en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿No sabes si tu modelo ajusta el largo por dial mecánico o pantalla LCD? Consulta a nuestro Asesor IA o revisa las especificaciones y disponibilidad actual de las máquinas Brother, Singer y Janome en las tarjetas de Amazon integradas en esta guía."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre que largo de puntada usar segun la tela?",
-      "a": "Telas muy finas: 1.8–2.0 mm · Algodón, camisas y uso general: 2.5 mm · Cortinas y pantalones: 3.0 mm · Dobladillos de jeans, cuero y blackout: 3.5–4.0 mm · Hilvanar/Fruncir: 4.5 mm. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Qué largo de puntada debo poner para coser telas elásticas o camisetas?",
+      "a": "En telas con elastano o punto jersey, si usas puntada recta debes acortarla ligeramente a **2.2 mm** y estirar suavemente el tejido al coser, o mejor aún, seleccionar el zigzag estrecho (**ancho 1.0 mm y largo 2.5 mm**) o la puntada elástica de rayo para que la costura ceda sin reventar."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué hay que subir el largo a 3.5 mm o 4.0 mm al cruzar el dobladillo de un jean?",
+      "a": "Cuando la aguja atraviesa los **6 a 8 pliegues** del cruce lateral de un bajo vaquero, el escalón frena los dientes de arrastre y acorta la puntada a menos de **1.0 mm**, provocando atascos. Subir el selector a **3.5 mm o 4.0 mm** garantiza que el diente empuje el bulto con solvencia."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Sirve el largo de 4.0 a 4.5 mm para hilvanar a máquina sin hacerlo a mano?",
+      "a": "Sí. Si ajustas la rueda al máximo (**4.0 mm** en mecánicas o **4.5–5.0 mm** en la **Brother CS7000X**) y bajas la tensión superior a **2**, obtendrás una costura de hilván firme que podrás retirar en segundos tirando únicamente del hilo de la bobina inferior."
     }
   ],
   "related": [
-    "/telas-hilos-y-puntadas/",
-    "/telas-hilos-y-puntadas/como-elegir-el-hilo-correcto-100-poliester-vs-algodon-vs-nylon/",
-    "/telas-hilos-y-puntadas/tabla-resumen-universal-de-combinacion-tela-aguja-hilo-puntada-y-prensatelas/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/telas-hilos-y-puntadas/como-coser-lino-y-loneta-de-cortinas-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-coser-gasa-chiffon-seda-y-visillos-transparentes-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-coser-terciopelo-pana-y-chenilla-configuracion-completa/",
+    "/telas-hilos-y-puntadas/como-planchar-la-entretela-termoadhesiva-sin-manchar-la-plancha-de-pegamento/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/tabla-de-configuracion-de-largo-de-puntada-en-milimetros-segun-el-grosor-de-la-tela.webp"
 }

@@ -4,161 +4,111 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-puntada-queda-floja-y-se-abre-al-separar-las-dos-telas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "costura queda floja y se ven los hilos",
   "title": "Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja",
-  "seoTitle": "Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja | Guía de Costura",
-  "metaDescription": "Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja: El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5.",
-  "quickAnswer": "Sobre costura queda floja y se ven los hilos: El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja | guiadecostura.com",
+  "metaDescription": "Descubre por qué la costura queda floja y se ven los hilos como escalera al abrir la tela. Corrige el enhebrado en discos, bobina Drop-In y largo de puntada.",
+  "excerpt": "Diagnóstico técnico para eliminar el efecto escalera en tus costuras rectas: cómo asegurar que el hilo entre en los discos tensores, enganchar el muelle del canillero y fijar la densidad de puntada.",
+  "quickAnswer": "Cuando la costura queda floja y se ven los hilos como una escalera al abrir la tela por el derecho, falta tensión de cierre en uno de los hilos o la puntada es demasiado larga. Para solucionarlo, reenhebra con el **prensatelas levantado** para que el hilo entre en los discos tensores, sitúa la tensión superior en **4.5**, engancha el hilo de la bobina en su **fleje tensor** y reduce el largo de puntada a **2.2–2.5 mm**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Three-quarter editorial angle from slightly above on a bright worktable (50mm lens): Home sewing tutorial illustrating Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja: El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, clean daylight-balanced photography with authentic fabric textures. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja' (costura queda floja y se ven los hilos) for guiadecostura.com, featuring equipment in warm sand beige with matte black hardware, in a bright family home interior with clean architectural lines, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Al Abrir la Costura por el Derecho Se Ven los Hilos como una Escalera Floja"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **costura queda floja y se ven los hilos** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Terminas de unir los costados de una camisa o un pantalón, planchas los márgenes abiertos y, al tirar ligeramente de ambos paneles por el derecho de la prenda, descubres que la costura queda floja y se ven los hilos atravesados como los peldaños de una escalera. Aunque al mirar el revés el pespunte parecía continuo y sin nudos colgantes, esa separación de **1.5 mm a 3.0 mm** entre las dos telas indica que los hilos superior e inferior no tienen suficiente precarga mecánica para mantener las capas comprimidas bajo tracción. Antes de tocar tornillos internos, puedes diagnosticar el origen exacto siguiendo nuestra guía principal de [ajuste de tensión y solución de problemas](/ajuste-de-tension-y-solucion-de-problemas/)."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: costura queda floja y se ven los hilos"
+      "text": "Por qué los discos tensores o el muelle de la bobina pierden agarre sin que lo notes"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **costura queda floja y se ven los hilos**:"
+      "text": "La causa número uno del efecto escalera en máquinas mecánicas y computarizadas como la **Singer Heavy Duty 4423**, la **Brother CS7000X** o la **Janome 2212** es enhebrar la parte superior con la **palanca del prensatelas bajada**. Cuando el prensatelas está abajo, los dos platillos metálicos del tensor superior permanecen cerrados; al pasar el hilo por la ranura frontal, este resbala por fuera de los discos y cose con apenas un **10 % de su freno real**, sin importar que gires la rueda al número 5 o 6. La segunda causa ocurre en los canilleros horizontales **Drop-In** con bobinas **Clase 15 de 11.5 mm**: si depositas la bobina en sentido horario o no tiras del hilo hacia la izquierda hasta sentir el clic bajo la lámina metálica lateral, el hilo inferior sale libremente. Para fijar el valor correcto en cada proyecto, consulta nuestra [tabla de ajustes de la rueda de tensión según la tela y el tipo de puntada](/ajuste-de-tension-y-solucion-de-problemas/tabla-de-tension-recomendada-por-tipo-de-tela-y-puntada/) y evita vicios que dañan la barra como [pasar la máquina por encima de los alfileres](/ajuste-de-tension-y-solucion-de-problemas/como-coser-sobre-alfileres-mito-vs-realidad-por-que-descalibra-la-barra-de-aguja/)."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: costura queda floja y se ven los hilos",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Síntoma visual al abrir la costura",
+        "Causa mecánica principal",
+        "Ajuste correctivo exacto"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Se ven peldaños del color del hilo superior y salen lazos atrás",
+          "Enhebrado superior con el prensatelas abajo (hilo fuera de discos)",
+          "Levantar prensatelas, reenhebrar sujetando el hilo con dos manos y poner dial en 4.0 - 4.5"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Se ven peldaños del color del hilo de la bobina y el pespunte cede fácil",
+          "Hilo inferior fuera del fleje tensor del canillero o bobina al revés",
+          "Colocar bobina Clase 15 en forma de 'P' (sentido antihorario) y pasar el hilo por la ranura tensora"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Ambos hilos están bien tensados pero la tela se abre entre puntada y puntada",
+          "Largo de puntada excesivo (3.5 o 4.0 mm) para una costura de unión",
+          "Bajar el largo de puntada a 2.0 - 2.5 mm (4 a 5 puntadas por centímetro)"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "La costura cede en telas gruesas o rígidas tras plancharla abierta",
+          "Tensión estándar insuficiente para vencer la memoria del tejido",
+          "Subir tensión superior a 4.5 - 5.0 y usar hilo 100 % poliéster de núcleo continuo"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre costura queda floja y se ven los hilos",
-      "text": "El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Diagnóstico rápido del efecto escalera (costura abierta al separar las telas)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar costura queda floja y se ven los hilos en tu máquina de coser"
+      "text": "La relación crítica entre el largo de puntada en milímetros y la firmeza del cierre"
     },
     {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Antes de enhebrar el ojo de la aguja en tu **Brother XM2701** o **Singer Heavy Duty 4452**, haz esta comprobación de **5 segundos**: con el prensatelas levantado, tira del hilo hacia atrás; debe deslizarse suave y casi sin oposición. Ahora baja la palanca del prensatelas y vuelve a tirar del hilo: debes notar una resistencia firme y constante capaz de arquear ligeramente el hilo. Si con el prensatelas abajo el hilo sigue corriendo suelto, no ha entrado entre los discos tensores; levanta el pie, sujeta el hilo con la mano derecha en el carrete y tira con la izquierda hacia abajo dentro de la ranura en U para encajarlo al fondo de las placas.",
+      "title": "Prueba de resistencia al enhebrar: la regla del tirón con el prensatelas arriba y abajo"
     },
     {
-      "type": "steps",
+      "type": "h2",
+      "text": "Pasos para lograr una costura cerrada que no muestre el hilo por el derecho"
+    },
+    {
+      "type": "ol",
       "items": [
-        {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
-        },
-        {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
-        },
-        {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
-        }
+        "**Reenhebra el circuito superior con el prensatelas elevado:** Sube la aguja a su punto muerto superior girando el volante hacia ti, levanta la palanca del prensatelas para abrir los discos tensores y guía el hilo asegurándote de enganchar la palanca tirahilos metálica.",
+        "**Verifica la figura en 'P' de la bobina Clase 15:** Al sostener la bobina frente a ti, el hilo debe caer por el lado izquierdo formando la letra **P** (giro antihorario). Al insertarla en la canilla Drop-In, sujeta la bobina con un dedo mientras pasas el hilo por la muesca delantera hasta escuchar que entra en el resorte tensor.",
+        "**Ajusta la densidad a 2.2 o 2.5 mm de largo:** Para unir prendas que soportan tensión corporal (costados, sisas o tiros), nunca uses largos de **3.0 a 4.0 mm**. Fija el selector en **2.2 mm** en telas finas o **2.5 mm** en algodones medios para obtener entre **4 y 4.5 amarres por cada centímetro**.",
+        "**Sube medio punto la tensión superior y plancha antes de abrir:** Sitúa el dial entre **4.5 y 5.0**, cose sobre un retal doble y pasa la plancha caliente sobre la línea de costura cerrada para asentar el nudo dentro de la fibra antes de abrir los márgenes."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando costura queda floja y se ven los hilos en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Necesitas bobinas Clase 15 originales de 11.5 mm o hilo de poliéster de alta tenacidad para tus proyectos? Pregunta a nuestro Asesor IA o consulta la disponibilidad actual en las tarjetas de Amazon integradas en esta guía."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre costura queda floja y se ven los hilos?",
-      "a": "El hilo superior no entró bien entre los platillos de tensión o la tensión está en 1–2; sube la rueda de tensión a 4.5 o 5. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cuál es el largo de puntada exacto para que no se vean los hilos al abrir la costura?",
+      "a": "Para costuras de construcción en camisas, blusas o vestidos de tela plana, el estándar profesional es de 2.0 a 2.5 mm (entre 4 y 5 puntadas por centímetro). Un largo de 3.0 mm o superior deja demasiada distancia libre entre cada perforación de la aguja, provocando que las telas se separen al estirarse."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Por qué mi costura sigue quedando floja aunque ponga la rueda de tensión en el número 6?",
+      "a": "Es posible que una pelusa de hilo o resto de apresto haya quedado atrapada entre los dos platillos cromados del tensor, impidiendo que cierren por completo. Levanta el prensatelas, pasa una tira de tela fina doblada o hilo dental sin cera entre la ranura del tensor para barrer la suciedad y vuelve a probar en el nivel 4.5."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Cuándo conviene usar puntada triple recta en lugar de subir más la tensión?",
+      "a": "En zonas de alta tracción como caderas, sisas o tiros de pantalón, si la costura simple en 2.5 mm aún muestra las hebras debido a la elasticidad del tejido, utiliza la puntada triple recta reforzada (tres pasadas adelante-atrás por cada avance) disponible en modelos como la Singer Heavy Duty 4423 o Brother CS7000X."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-ve-el-hilo-de-la-bobina-como-una-linea-recta-por-encima-de-la-tela/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-costura-en-zigzag-forma-un-tuno-o-canal-abultado-en-el-centro/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/tabla-de-tension-recomendada-por-tipo-de-tela-y-puntada/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-elastica-queda-estirada-y-deformada-despues-de-coserla/",
+    "/ajuste-de-tension-y-solucion-de-problemas/para-que-sirve-el-destornillador-redondo-plano-con-forma-de-llave-o-moneda/",
+    "/ajuste-de-tension-y-solucion-de-problemas/como-coser-sobre-alfileres-mito-vs-realidad-por-que-descalibra-la-barra-de-aguja/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/por-que-la-puntada-queda-floja-y-se-abre-al-separar-las-dos-telas.webp"
 }

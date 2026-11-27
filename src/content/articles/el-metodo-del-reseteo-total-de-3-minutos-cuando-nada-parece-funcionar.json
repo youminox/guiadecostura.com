@@ -4,161 +4,132 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/el-metodo-del-reseteo-total-de-3-minutos-cuando-nada-parece-funcionar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que hacer cuando la maquina de coser no cose bien",
   "title": "El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4",
-  "seoTitle": "El Reseteo de 3 Minutos del Taller | Guía de Costura",
-  "metaDescription": "El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4: En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos.",
-  "quickAnswer": "Sobre que hacer cuando la maquina de coser no cose bien: En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
-  "readingMinutes": 7,
+  "seoTitle": "El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4 | guiadecostura.com",
+  "metaDescription": "Aprende qué hacer cuando la máquina de coser no cose bien aplicando el reseteo de 3 minutos: limpieza de canillero, aguja 130/705 H nueva y tensión en 4.",
+  "excerpt": "El protocolo de taller de cinco pasos que resuelve el 90 % de los atascos, nidos de hilo y puntadas irregulares en máquinas Brother, Singer y Janome sin necesidad de tocar tornillos internos ni ir al técnico.",
+  "quickAnswer": "Saber **qué hacer cuando la máquina de coser no cose bien** empieza por detener los ajustes al azar y aplicar el reseteo mecánico de **3 minutos**: corta y retira el hilo superior por el lado de la aguja, saca la bobina **Clase 15 (11.5 mm)**, cepilla la pelusa bajo los dientes de arrastre, instala una aguja **130/705 H** nueva con el lado plano hacia atrás, enhebra con el prensatelas arriba y pon la tensión en **4**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial photography, Side-profile studio shot highlighting mechanical precision and fabric texture: Home sewing tutorial illustrating El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4: En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, warm cozy atelier lamp light mixed with natural diffused daylight. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4' (que hacer cuando la maquina de coser no cose bien) for guiadecostura.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "El Reseteo de 3 Minutos del Taller: Sacar Hilo, Sacar Bobina, Limpiar Pelusa, Aguja Nueva y Tensión en 4"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **que hacer cuando la maquina de coser no cose bien** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Llevas veinte minutos peleando con una costura que hace ruido raro, enreda el hilo cada cinco centímetros o deja lazos sueltos, y cuanto más mueves las ruedas de ajuste, peor cose el equipo. En los talleres profesionales y escuelas de costura existe un protocolo estandarizado para saber **qué hacer cuando la máquina de coser no cose bien** y estás a punto de perder la paciencia: **el reseteo mecánico total de 3 minutos**. En lugar de intentar adivinar cuál de las seis variables falló, devuelves toda la máquina a su punto cero de fábrica en cinco movimientos ordenados. Tal como explicamos en nuestro [centro de ajuste de tensión y solución de problemas](/ajuste-de-tension-y-solucion-de-problemas/), este método resuelve más del **90 %** de los fallos domésticos en equipos **Brother**, **Singer** y **Janome** sin abrir la carcasa."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: que hacer cuando la maquina de coser no cose bien"
+      "text": "Por qué ajustar una sola pieza a medias fracasa cuando se acumulan dos microfallos"
     },
     {
       "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **que hacer cuando la maquina de coser no cose bien**:"
+      "text": "Cuando una máquina sufre un atasco o un tirón brusco, rara vez falla una sola cosa: el tirón suele despuntar ligeramente la aguja **130/705 H**, sacar el hilo superior de la palanca tirahilos y dejar un trocito de hebra o pelusa compactada debajo de la cápsula de la bobina **Clase 15**. Si solo reenhebras arriba pero dejas la aguja tocada o la pelusa bajo los dientes, el problema persiste y aparecen síntomas cruzados, como cuando [se ve el hilo de la aguja como una línea recta por debajo de la tela](/ajuste-de-tension-y-solucion-de-problemas/por-que-se-ve-el-hilo-de-la-aguja-como-una-linea-recta-por-debajo-de-la-tela/) o cuando notas que [la tela se va sola hacia la izquierda o derecha al coser](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-se-va-sola-hacia-la-izquierda-o-derecha-al-coser/). En máquinas potentes como la **Singer Heavy Duty 4423**, la **Brother ST371HD** o la **Janome HD3000**, parar **180 segundos** para ejecutar el reseteo completo ahorra horas de frustración."
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: que hacer cuando la maquina de coser no cose bien",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Parámetro o componente",
+        "Ajuste exacto de Punto Cero",
+        "Qué corrige este paso del reseteo"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "Hilo superior y prensatelas",
+          "Prensatelas ARRIBA al enhebrar; cortar cerca del carrete y tirar desde la aguja",
+          "Abre los discos de tensión y evita arrastrar pelusa hacia atrás por las guías"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "Bobina inferior y canillero",
+          "Bobina transparente Clase 15 (11.5 mm) en forma de «P» tras cepillar pelusa",
+          "Elimina tirones irregulares del hilo inferior y ruidos en el gancho rotativo"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "Aguja doméstica",
+          "Aguja 130/705 H nueva (80/12 universal) con cara plana hacia atrás y hasta el tope",
+          "Resuelve el 80 % de las puntadas saltadas, chasquidos y roturas de hilo"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
+          "Dial de tensión superior",
+          "Número 4 exacto (punto medio universal en Brother, Singer y Janome)",
+          "Centra el nudo lockstitch entre dos capas de tejido medio"
         ],
         [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "Puntada de prueba inicial",
+          "Puntada recta central, largo 2.5 mm, sobre retal doble de algodón plano",
+          "Confirma que la sincronización mecánica y el arrastre funcionan al 100 %"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre que hacer cuando la maquina de coser no cose bien",
-      "text": "En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Valores de fábrica (Punto Cero) para el reseteo en máquinas domésticas modernas"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar que hacer cuando la maquina de coser no cose bien en tu máquina de coser"
-    },
-    {
-      "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "El protocolo cronometrado de 3 minutos: los 5 pasos en orden estricto de taller"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Minuto 0:00 — Apaga, corta el hilo arriba y sácalo tirando desde la aguja",
+          "text": "Apaga el interruptor por seguridad. Nunca retires el hilo superior tirando desde el carrete hacia atrás: córtalo con tijeras cerca del portacarrete y extrae el tramo tirando desde la aguja hacia abajo para que el hilo viaje siempre en dirección normal y no meta pelusa entre los discos de tensión."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Minuto 0:40 — Saca la bobina Clase 15 y cepilla el canillero y los dientes",
+          "text": "Retira la tapa transparente y saca la bobina Clase 15 (11.5 mm). Con la brocha pequeña (nunca soples con la boca para no meter humedad), limpia la pelusa acumulada entre los dientes de arrastre y en la ranura de tensión del portabobinas."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
+          "name": "Minuto 1:30 — Instala una aguja 130/705 H nueva de paquete hasta el tope superior",
+          "text": "Descarta la aguja actual aunque a simple vista parezca recta. Inserta una aguja universal 130/705 H calibre 80/12 nueva con el lado plano del cabo mirando hacia atrás, empújala hasta que toque el tope superior del alojamiento y aprieta firme el tornillo."
         },
         {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Minuto 2:10 — Pon la tensión en 4, sube el prensatelas y reenhebra desde cero",
+          "text": "Gira el dial de tensión al número 4, pon el largo de puntada en 2.5 mm y LEVANTA la palanca del prensatelas. Enhebra el hilo superior asegurándote de que entre en el ojal de la palanca tirahilos y coloca la bobina inferior en sentido antihorario (dibujando la letra «P»)."
+        },
+        {
+          "name": "Minuto 2:45 — Saca el hilo inferior con el volante y cose 10 cm en un retal doble",
+          "text": "Sujeta el hilo superior con la mano izquierda, gira el volante hacia ti una vuelta completa para pescar el lazo de la bobina, lleva ambos cabos de 10 cm hacia atrás bajo el prensatelas y cose sobre un retal de algodón doblado en 2 capas."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "El detalle invisible del reseteo: por qué jamás debes sacar el hilo tirando desde el carrete"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Puede parecer un detalle menor del paso 1, pero en máquinas computarizadas como la **Brother CS7000X** o mecánicas de precisión como la **Janome 2212** y la **Brother XM2701**, tirar del hilo hacia atrás desde el carrete cuando desenhebras arrastra microfibras y nudos en sentido inverso a través del muelle tira-hilo y los discos de tensión. Con el tiempo, esa pelusa comprimida impide que los platillos cierren por completo aunque pongas el dial en **4 o 5**. Acostúmbrate siempre a cortar junto al carrete superior y sacar la hebra por delante, y aprovecha el reseteo para pasar un trozo de hilo grueso o seda dental sin cera entre los discos con el prensatelas arriba si notas que la tensión perdió firmeza.",
+      "title": "Hábito de mecánico: corta junto al carrete y extrae siempre el hilo hacia la aguja"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando que hacer cuando la maquina de coser no cose bien en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Hiciste el reseteo completo de 3 minutos y quieres consultar un síntoma mecánico particular o equipar tu costurero con agujas 130/705 H y bobinas Clase 15 originales? Habla con nuestro Asesor IA o revisa las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre que hacer cuando la maquina de coser no cose bien?",
-      "a": "En lugar de mover todas las ruedas al azar, quitar todo, poner una aguja Schmetz nueva, bobina Clase 15 en 'P', tensión en 4 y largo en 2.5 resuelve el 99 % de los bloqueos. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Por qué los técnicos prohíben soplar con la boca o usar aire húmedo para limpiar la pelusa del canillero?",
+      "a": "Porque el aire exhalado por la boca contiene microgotas de saliva y humedad cálida. Esa humedad hace que el polvo textil suelto se convierta en una pasta pegajosa que se adhiere a los engranajes y oxida las piezas metálicas del gancho rotativo. Usa siempre un cepillo seco o un aspirador pequeño."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿De verdad es necesario poner una aguja nueva en el reseteo si la que tengo puesta no se ve doblada?",
+      "a": "En una máquina doméstica limpia y bien enhebrada con tensión en 4, el 80 % de los fallos inexplicables (saltos ocasionales, chasquidos al perforar o hebras deshilachadas) provienen de una aguja con una micro-rebaba invisible al ojo humano o introducida 1 mm más abajo de su tope superior."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Qué significa si después de hacer los 5 pasos del reseteo en un retal doble la máquina sigue fallando?",
+      "a": "Si tras el reseteo completo con aguja 80/12 nueva, bobina Clase 15 verificada, limpieza de pelusa y tensión en 4 la máquina sigue sin enganchar el hilo inferior al girar el volante sobre un retal doble de algodón, entonces sí puede haber un desajuste de tiempo (timing) o una rebaba en la placa que requiere revisión técnica."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-hacen-bolas-de-hilo-debajo-de-la-tela-y-como-solucionarlo/",
-    "/ajuste-de-tension-y-solucion-de-problemas/arbol-de-decision-de-30-segundos-para-diagnosticar-cualquier-fallo-al-coser/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-se-ve-el-hilo-de-la-aguja-como-una-linea-recta-por-debajo-de-la-tela/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-se-va-sola-hacia-la-izquierda-o-derecha-al-coser/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-las-dos-capas-de-una-cortina-o-pantalon-terminan-desniveladas-al-final/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-cose-hacia-atras-sola-todo-el-tiempo/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/el-metodo-del-reseteo-total-de-3-minutos-cuando-nada-parece-funcionar.webp"
 }

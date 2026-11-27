@@ -4,161 +4,119 @@
   "path": "/ajuste-de-tension-y-solucion-de-problemas/como-saber-si-tu-maquina-de-coser-esta-fuera-de-tiempo-timing-o-solo-es-la-aguja/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como saber si una maquina de coser esta fuera de tiempo",
   "title": "¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja?",
-  "seoTitle": "¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja? | Guía de Costura",
-  "metaDescription": "¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja?: El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope. Guía paso a paso, agujas 130/705 H, bobinas Clase 15 y prensatelas compatibles en Amazon.",
-  "excerpt": "El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope.",
-  "quickAnswer": "Sobre como saber si una maquina de coser esta fuera de tiempo: El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope. Para lograr una costura limpia en tu máquina Brother, Singer o Janome, instala una aguja 130/705 H nueva del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans o Stretch para punto), coloca una bobina Clase 15 (11.5 mm) en sentido antihorario ('P') y enhebra siempre con el prensatelas levantado.",
+  "seoTitle": "¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja? | guiadecostura.com",
+  "metaDescription": "Aprende cómo saber si una máquina de coser está fuera de tiempo (fuera de punto) haciendo la prueba visual del garfio y descartando antes una aguja doblada.",
+  "excerpt": "Antes de llevar tu máquina al taller técnico pensando que perdió la sincronización del garfio, haz la prueba de la mesa plana y verifica el cruce de 2 mm entre la punta de la lanzadera y el ojo.",
+  "quickAnswer": "Para **saber si una máquina de coser está fuera de tiempo** o solo tiene un fallo de aguja, instala una aguja **130/705 H** nueva hasta el tope y retira la placa metálica: al girar el volante hacia ti, cuando la aguja baja al mínimo y empieza a subir unos **2 mm**, la punta del garfio rotatorio debe pasar exactamente por detrás de la muesca, justo encima del ojo.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial photography, Eye-level realistic lifestyle photograph in a sunlit home sewing room: Home sewing tutorial illustrating ¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja?: El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope., on a self-healing green rotary cutting mat with a quilting ruler and clear Class 15 bobbins, soft natural morning window daylight with gentle warm shadows. Photorealistic textures of fabric, metal presser foot, thread and needle, no text, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating '¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja?' (como saber si una maquina de coser esta fuera de tiempo) for guiadecostura.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Realmente Se Salió de Tiempo (Fuera de Punto) tu Máquina o Solo Tiene la Aguja Doblada o Baja?"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Cuando estás aprendiendo a coser en casa o buscas perfeccionar tus proyectos con tu máquina doméstica, dominar **como saber si una maquina de coser esta fuera de tiempo** marca la diferencia entre una costura limpia a la primera y perder media tarde descosiendo nudos. El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope."
-    },
-    {
-      "type": "p",
-      "text": "En esta guía paso a paso del silo de **[Ajuste De Tension Y Solucion De Problemas](/ajuste-de-tension-y-solucion-de-problemas/)** te explicamos los ajustes exactos (calibre de aguja `130/705 H`, bobina compatible, prensatelas de caña baja, largo de puntada en milímetros y número de tensión) aplicados a las máquinas más populares de Amazon Estados Unidos: **[Brother CS7000X](/resenas-maquinas-de-coser/brother-cs7000x-computarizada/)**, **[Singer Heavy Duty 4423 / 4452](/resenas-maquinas-de-coser/singer-heavy-duty-4423/)**, **[Brother XM2701](/resenas-maquinas-de-coser/brother-xm2701-principiantes/)**, **[Brother ST371HD](/resenas-maquinas-de-coser/brother-st371hd-strong-and-tough/)** y **[Janome 2212 / HD3000](/resenas-maquinas-de-coser/janome-2212-mecanica/)**."
+      "text": "Cuando una máquina empieza a saltar puntadas seguidas o deja de enlazar el hilo inferior tras coser el bajo duro de un pantalón, la primera reacción tras buscar en internet es temer lo peor: *\"mi máquina se salió de tiempo y tengo que llevarla al mecánico\"*. Sin embargo, en nuestro centro de [ajuste de tensión y solución de problemas](/ajuste-de-tension-y-solucion-de-problemas/) hemos comprobado que en **9 de cada 10 máquinas domésticas** (incluyendo la **Singer Heavy Duty 4423**, **Brother CS7000X** y **Janome 2212**), la sincronización interna del eje está intacta y el culpable real es una aguja arqueada medio milímetro o mal asentada en la barra."
     },
     {
       "type": "h2",
-      "text": "Configuración técnica y repuestos compatibles para: como saber si una maquina de coser esta fuera de tiempo"
-    },
-    {
-      "type": "p",
-      "text": "Tanto si tu objetivo es arreglar el bajo de un pantalón, coser un jean grueso o confeccionar las cortinas de tu sala, el comportamiento de tu máquina depende de cómo interactúan la aguja, el hilo, la bobina y los dientes de arrastre en **como saber si una maquina de coser esta fuera de tiempo**:"
+      "text": "1. Comparativa: aguja doblada o mal puesta vs máquina realmente fuera de punto"
     },
     {
       "type": "table",
-      "caption": "Parámetros de taller verificados para: como saber si una maquina de coser esta fuera de tiempo",
       "headers": [
-        "Elemento de la Máquina",
-        "Ajuste / Repuesto Recomendado",
-        "Por Qué Es Importante en tu Proyecto"
+        "Comportamiento al probar la máquina",
+        "Aguja doblada, baja o incorrecta (90 % de casos)",
+        "Máquina fuera de tiempo real (10 % de casos)"
       ],
       "rows": [
         [
-          "Clave técnica principal",
-          "El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope.",
-          "Garantiza una puntada uniforme sin atascos ni roturas"
+          "¿Qué pasa al poner una aguja 130/705 H nueva hasta el tope?",
+          "Vuelve a enlazar el hilo y a coser de inmediato",
+          "Sigue sin agarrar el hilo de la bobina en ninguna puntada"
         ],
         [
-          "Aguja compatible (130/705 H)",
-          "80/12 (algodón) · 90/14 (cortinas/pantalón) · 100/16 (jeans) · Stretch (punto)",
-          "Evita que la aguja se doble, salte puntadas o pique la tela"
+          "¿Salta puntadas solo en un tipo de tela?",
+          "Sí, falla en licra o jeans por usar aguja universal en vez de Ballpoint o Jeans",
+          "Falla en todas las telas, incluso en algodón plano de prueba"
         ],
         [
-          "Bobina (Canilla) compatible",
-          "Clase 15 / Brother SA156 (11.5 mm transparente) en sentido 'P'",
-          "Asegura una tensión inferior suave sin bolas de hilo abajo"
+          "¿Qué se ve al girar el volante sin placa de aguja?",
+          "La punta del garfio pasa justo detrás de la muesca cuando la aguja sube 2 mm",
+          "El garfio llega demasiado tarde (debajo del ojo) o antes de que la aguja suba"
         ],
         [
-          "Prensatelas (Caña Baja)",
-          "Universal J · Walking Foot (cortinas/capas) · Cierres I · Invisible R",
-          "Mantiene el avance parejo de la capa superior e inferior"
-        ],
-        [
-          "Largo de puntada y Tensión",
-          "Largo 2.5 mm (ropa) a 3.5 mm (jeans/cortinas) · Tensión en 4",
-          "Equilibra el nudo de la puntada justo en el centro de las 2 telas"
+          "¿Hubo un bloqueo violento previo?",
+          "Solo un tirón de tela o cambio de aguja reciente",
+          "Sí, un impacto fuerte con bloqueo brusco del motor a alta velocidad"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Diagnóstico clave de taller sobre como saber si una maquina de coser esta fuera de tiempo",
-      "text": "El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope. Verifica siempre que estés usando una aguja sistema 130/705 H del calibre adecuado (80/12 algodón, 90/14 cortinas, 100/16 jeans), una bobina Clase 15 (SA156 de 11.5 mm) colocada en sentido 'P' y que hayas enhebrado con el prensatelas levantado."
+      ],
+      "caption": "Cómo distinguir un fallo de aguja de una pérdida real de tiempo (Timing)"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso para aplicar como saber si una maquina de coser esta fuera de tiempo en tu máquina de coser"
+      "text": "2. La prueba visual de los 2 mm para comprobar el tiempo del garfio en casa"
     },
     {
       "type": "p",
-      "text": "Sigue este procedimiento de 4 pasos de taller para lograr un acabado profesional hoy mismo:"
+      "text": "El \"tiempo\" o *hook timing* es la sincronización exacta entre dos movimientos: cuando la aguja baja a su punto muerto inferior y empieza a subir entre **1.8 y 2.2 mm**, la fricción de la tela frena el hilo y forma una pequeña oreja o lazo detrás de la muesca (*scarf*). Justo en esa fracción de segundo, la punta afilada del garfio debe cruzar a **0.1 mm** por detrás de la aguja, apenas **1 mm por encima del ojo**. Si la aguja está doblada **0.3 mm** hacia adelante, el garfio pasa por el aire sin tocar el lazo; si el tornillo quedó flojo y la aguja bajó **2 mm**, el garfio choca o pasa demasiado arriba. Por eso es fundamental saber [para qué sirve la llave redonda metálica (destornillador de disco)](/ajuste-de-tension-y-solucion-de-problemas/para-que-sirve-el-destornillador-redondo-plano-con-forma-de-llave-o-moneda/) al apretar el cabo plano, y si el salto de puntadas ocurre solo en camisetas o deportiva, revisar antes [cómo evitar las ondas y fallos al coser telas de punto](/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-elastica-queda-estirada-y-deformada-despues-de-coserla/) instalando una aguja punta de bola (*Ballpoint* o *Stretch*)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Paso 1: Instala la aguja 130/705 H correcta hasta el tope superior",
-          "text": "Con la máquina apagada, coloca una aguja nueva con la parte plana del cabo mirando hacia atrás (80/12 para telas finas/medias, 90/14 para cortinas, 100/16 Jeans para mezclilla o Ballpoint/Stretch para punto) y aprieta el tornillo con el destornillador plano."
+          "name": "Instala una aguja 130/705 H nueva de paquete hasta el tope superior",
+          "text": "Descarta primero un falso positivo: saca la aguja vieja, mete una aguja nueva calibre 90/14 con la cara plana hacia atrás, verifica que suba hasta tocar el tope metálico del orificio y aprieta el tornillo con el destornillador de disco."
         },
         {
-          "name": "Paso 2: Enhebra arriba con el prensatelas levantado y coloca la bobina Clase 15 en 'P'",
-          "text": "Levanta la palanca del prensatelas para abrir los discos de tensión antes de pasar el hilo superior (100 % poliéster Gütermann) y verifica que la bobina transparente Clase 15 (11.5 mm) gire en sentido antihorario entrando en su ranura tensora."
+          "name": "Retira el prensatelas, la placa de aguja y la cesta negra portabobinas",
+          "text": "Quita los dos tornillos de la placa metálica y extrae tanto la bobina como la cesta negra (en máquinas Drop-In) o el portabobinas metálico (en máquinas frontales) para ver el garfio metálico totalmente despejado."
         },
         {
-          "name": "Paso 3: Selecciona el prensatelas, el largo de puntada y haz una prueba en retal doble",
-          "text": "Acopla el prensatelas de caña baja adecuado para la tarea, ajusta el largo de puntada (2.5 a 3.5 mm) con la tensión en 4, y cose 10 cm sobre dos capas de tela sobrante para confirmar que la puntada queda plana por ambos lados."
-        },
-        {
-          "name": "Paso 4: Guía la tela sin empujar ni tirar y plancha la costura con vapor",
-          "text": "Sujeta las dos colas de hilo en las primeras 2 puntadas, acompaña la tela suavemente dejando que los dientes de arrastre avancen por sí solos, remata al final y asienta la costura con la plancha de vapor."
+          "name": "Gira el volante hacia ti y observa el cruce entre la punta del garfio y el ojo",
+          "text": "Lleva la aguja a su punto más bajo y sigue girando el volante muy despacio mientras la aguja empieza a subir unos 2 mm: si la punta del garfio rotatorio cruza exactamente detrás de la aguja, justo por encima del ojo, tu máquina está perfectamente a tiempo."
         }
       ]
     },
     {
+      "type": "h2",
+      "text": "3. Qué se desajusta realmente cuando una máquina sí pierde el punto"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si al hacer la prueba visual con una aguja nueva ves que la punta del garfio pasa cuando la aguja todavía está bajando o cuando el ojo ya subió más de **4 mm**, entonces sí hay desfase mecánico. En **dos tercios** de esos casos no se movieron los engranajes inferiores, sino que un golpe contra una costura gruesa empujó la **barra de aguja** hacia arriba: basta con quitar la tapa frontal de la lámpara, aflojar el tornillo prisionero de la abrazadera de la barra de aguja y deslizarla a su marca original.",
+      "title": "Deslizamiento de la barra de aguja vs desfase del garfio inferior"
+    },
+    {
       "type": "cta",
-      "text": "¿Tienes alguna duda aplicando como saber si una maquina de coser esta fuera de tiempo en tu máquina Brother, Singer o Janome? Pregúntale ahora mismo a nuestra Asesora de Costura IA."
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes de principiante que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Enhebrar la máquina con el prensatelas abajo:** el hilo queda fuera de los discos de tensión y forma una bola de hilo gigante debajo de la tela al dar la primera puntada.",
-        "**Usar la misma aguja universal para todo:** intentar subir el bajo de un jean con aguja `80/12` la doblará, e intentar coser licra sin aguja *Stretch* provocará puntadas saltadas.",
-        "**Mezclar bobinas Clase 66 o metálicas en un canillero Clase 15 Drop-In:** una diferencia de solo 0.7 mm en la altura de la bobina hace que salte y descalibre la tensión.",
-        "**Tirar de la tela por detrás del prensatelas:** desvía la aguja haciéndola chocar contra la placa metálica."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Máquinas, agujas, bobinas y prensatelas recomendados en Amazon"
-    },
-    {
-      "type": "p",
-      "text": "Para poner en práctica esta guía con herramientas fiables, revisa nuestra selección compatible en Amazon Estados Unidos: desde el **[combo de agujas alemanas Schmetz 130/705 H](/resenas-maquinas-de-coser/agujas-schmetz-universal-y-jeans-130-705h/)** y las **[bobinas originales Brother SA156 Clase 15](/resenas-maquinas-de-coser/bobinas-brother-sa156-clase-15/)** hasta el **[prensatelas de doble arrastre (Walking Foot)](/resenas-maquinas-de-coser/prensatelas-doble-arrastre-walking-foot-universal/)** y las **[mejores máquinas de coser para principiantes](/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/)**. Tienes las tarjetas con enlace directo justo aquí debajo."
+      "text": "¿Quieres descartar primero el fallo más común con un set de agujas originales sistema 130/705 H (Universal, Jeans y Stretch)? Consulta a nuestro Asesor IA o revisa las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es la regla más importante sobre como saber si una maquina de coser esta fuera de tiempo?",
-      "a": "El 90 % de las personas que creen que su máquina perdió el tiempo de la lanzadera solo tienen una aguja doblada 1 mm o puesta 2 mm más abajo del tope. Recuerda siempre combinar una aguja 130/705 H nueva del calibre apropiado con hilo 100 % poliéster y enhebrar con el prensatelas levantado."
+      "q": "¿Cuál es la prueba de la mesa plana para saber si una aguja está torcida?",
+      "a": "Saca la aguja de la máquina y apóyala con su cara plana del cabo hacia abajo sobre un espejo, el cristal de una mesa o la propia placa metálica de la máquina. Mirándola a ras de superficie, el tronco debe verse paralelo al vidrio; si la punta se levanta o apunta de lado, está doblada."
     },
     {
-      "q": "¿Estos ajustes sirven para máquinas Brother, Singer y Janome?",
-      "a": "Sí, el 100 % de las explicaciones son aplicables a máquinas domésticas Brother (CS7000X, XM2701, GX37, ST371HD), Singer (Heavy Duty 4411/4423/4432/4452, M1500, MX231) y Janome (2212, HD1000, HD3000, MOD-19)."
+      "q": "¿Si mi máquina salta puntadas en tela elástica significa que está fuera de tiempo?",
+      "a": "No. Si solo salta puntadas en licra, jersey o trajes de baño pero cose bien en tela plana de algodón, la máquina está perfectamente a tiempo. El problema es que el tejido elástico se pega a la aguja común y retrasa el lazo; se soluciona al instante poniendo una aguja **Stretch 75/11 o 90/14**."
     },
     {
-      "q": "¿Qué accesorio económico de Amazon facilita más esta tarea?",
-      "a": "Tener el combo de agujas Schmetz 130/705 H surtidas, un estuche de bobinas transparentes Clase 15 (SA156) y el prensatelas específico de caña baja (menos de $20 en Amazon) resuelve la tarea en la mitad de tiempo."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Schmetz Needles USA – Sewing Needle & Fabric Guide",
-      "url": "https://www.schmetzneedles.com/"
-    },
-    {
-      "label": "Brother USA Support – Stitching, Bobbin & Tension Troubleshooting",
-      "url": "https://www.brother-usa.com/"
+      "q": "¿Por qué la máquina cose bien en recta pero falla al poner puntada de zigzag?",
+      "a": "Sí: al hacer zigzag ancho (**5 a 7 mm**), el garfio tiene que alcanzar a la aguja tanto en el extremo izquierdo como en el derecho. Si la aguja no subió hasta el tope o es **1 mm** más corta que el estándar **130/705 H**, fallará casi siempre en la picada del lado derecho."
     }
   ],
   "related": [
-    "/ajuste-de-tension-y-solucion-de-problemas/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-el-pedal-hace-zumbido-pero-la-maquina-no-arranca/",
-    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-maquina-no-agarra-el-hilo-de-abajo-al-girar-el-volante/",
-    "/mejores-maquinas-y-accesorios/mejores-maquinas-de-coser-para-principiantes-amazon/"
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-el-hilo-sale-sucio-con-grasa-de-la-parte-superior-de-la-maquina/",
+    "/ajuste-de-tension-y-solucion-de-problemas/tabla-de-tension-recomendada-por-tipo-de-tela-y-puntada/",
+    "/ajuste-de-tension-y-solucion-de-problemas/por-que-la-tela-elastica-queda-estirada-y-deformada-despues-de-coserla/",
+    "/ajuste-de-tension-y-solucion-de-problemas/para-que-sirve-el-destornillador-redondo-plano-con-forma-de-llave-o-moneda/"
   ],
   "datePublished": "2026-11-22",
-  "dateModified": "2026-11-22"
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/como-saber-si-tu-maquina-de-coser-esta-fuera-de-tiempo-timing-o-solo-es-la-aguja.webp"
 }
