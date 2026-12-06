@@ -94,5 +94,45 @@
     "icon": "✂️",
     "accent": "#6d28d9",
     "description": "Cómo limpiar la pelusa de la caja de bobina y los dientes de arrastre, lubricación segura, tijeras de sastre, cortadores rotatorios, planchado de costuras y organización de tu espacio de costura en casa."
+  },
+  {
+    "slug": "overlock-y-remalladoras",
+    "name": "Overlock y Remalladoras Domésticas",
+    "short": "Overlock",
+    "icon": "⚡",
+    "accent": "#0e7490",
+    "description": "Guías prácticas para dominar tu máquina overlock (remalladora): enhebrado de áncoras, ajuste del arrastre diferencial, repulgo, puntada de 3 y 4 hilos, flatlock, agujas ELx705 y limpieza de cuchillas."
+  },
+  {
+    "slug": "patronaje-corte-y-moldes",
+    "name": "Patronaje, Corte y Moldes",
+    "short": "Patronaje & Corte",
+    "icon": "📐",
+    "accent": "#1d4ed8",
+    "description": "Cómo leer patrones comerciales y PDF, tomar medidas corporales exactas, respetar el hilo de la tela, usar cortador rotativo de 45 mm con tapete autocicatrizante y adaptar tallas y pinzas en casa."
+  },
+  {
+    "slug": "costura-creativa-bolsos-y-accesorios",
+    "name": "Costura Creativa, Bolsos y Accesorios",
+    "short": "Bolsos & Creativa",
+    "icon": "👜",
+    "accent": "#be185d",
+    "description": "Proyectos paso a paso con medidas y cálculo de materiales: bolsos tote reversibles, neceseres con cremallera, scrunchies, patchwork de 9 cuadros, fundas acolchadas, accesorios de bebé y hogar."
+  },
+  {
+    "slug": "planchado-entretelas-y-acabados-profesionales",
+    "name": "Planchado, Entretelas y Acabados",
+    "short": "Planchado & Acabados",
+    "icon": "♨️",
+    "accent": "#b45309",
+    "description": "Técnicas de sastrería y alta costura en casa: entretelas termoadhesivas tejidas y no tejidas, jamón de sastre, tailor's clapper, costura inglesa, acabado Hong Kong, broches KAM y cremalleras invisibles."
+  },
+  {
+    "slug": "bordado-computarizado-y-personalizacion",
+    "name": "Bordado Computarizado y Personalización",
+    "short": "Bordado IA",
+    "icon": "🎨",
+    "accent": "#7e22ce",
+    "description": "Iniciación al bordado computarizado doméstico: archivos PES/DST, colocación en bastidor, estabilizadores Tear-Away, Cut-Away e hidrosoluble, hilos 40wt/60wt, agujas 75/11, toallas, parches y técnica ITH."
   }
 ]

@@ -51,22 +51,33 @@ Deno.serve(async (req: Request) => {
     let bytes: Uint8Array | null = null;
     let modelUsed = "";
     const errors: string[] = [];
-    for (const model of ["gpt-image-1", "gpt-image-1-mini"]) {
+    for (const model of ["gpt-image-1.5", "gpt-image-1", "gpt-image-1-mini", "dall-e-3"]) {
+      const payload =
+        model === "dall-e-3"
+          ? {
+              model,
+              prompt: fullPrompt,
+              size: size === "square" ? "1024x1024" : "1792x1024",
+              quality: "standard",
+              response_format: "b64_json",
+              n: 1,
+            }
+          : {
+              model,
+              prompt: fullPrompt,
+              size: imgSize,
+              quality: "medium",
+              output_format: "webp",
+              output_compression: 82,
+              n: 1,
+            };
       const r = await fetch("https://api.openai.com/v1/images/generations", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${openaiKey}`,
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({
-          model,
-          prompt: fullPrompt,
-          size: imgSize,
-          quality: "medium",
-          output_format: "webp",
-          output_compression: 82,
-          n: 1,
-        }),
+        body: JSON.stringify(payload),
       });
       const j = await r.json();
       const b64 = j?.data?.[0]?.b64_json;

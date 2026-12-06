@@ -4894,5 +4894,1645 @@
     "isTransactional": false,
     "primaryKeyword": "10 reglas de oro para coser a maquina en casa",
     "path": "/mantenimiento-cuidado-y-taller/resumen-las-10-reglas-de-oro-del-buen-taller-de-costura-en-casa/"
+  },
+  {
+    "slug": "overlock-y-remalladoras",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "maquina overlock remalladora domestica guia completa",
+    "path": "/overlock-y-remalladoras/"
+  },
+  {
+    "slug": "patronaje-corte-y-moldes",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "patronaje corte y moldes de costura para principiantes",
+    "path": "/patronaje-corte-y-moldes/"
+  },
+  {
+    "slug": "costura-creativa-bolsos-y-accesorios",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "proyectos de costura creativa bolsos y accesorios paso a paso",
+    "path": "/costura-creativa-bolsos-y-accesorios/"
+  },
+  {
+    "slug": "planchado-entretelas-y-acabados-profesionales",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "planchado entretelas y acabados profesionales de costura",
+    "path": "/planchado-entretelas-y-acabados-profesionales/"
+  },
+  {
+    "slug": "bordado-computarizado-y-personalizacion",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": true,
+    "isTransactional": false,
+    "primaryKeyword": "bordado computarizado en casa guia para principiantes",
+    "path": "/bordado-computarizado-y-personalizacion/"
+  },
+  {
+    "slug": "como-enhebrar-una-overlock-paso-a-paso-orden-ancoras-y-agujas",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como enhebrar una overlock paso a paso orden ancoras y agujas",
+    "path": "/overlock-y-remalladoras/como-enhebrar-una-overlock-paso-a-paso-orden-ancoras-y-agujas/"
+  },
+  {
+    "slug": "diferencia-puntada-overlock-3-hilos-y-4-hilos",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia puntada overlock 3 hilos y 4 hilos",
+    "path": "/overlock-y-remalladoras/diferencia-puntada-overlock-3-hilos-y-4-hilos/"
+  },
+  {
+    "slug": "truco-atar-hilos-para-cambiar-conos-sin-reenhebrar",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "truco atar hilos para cambiar conos sin reenhebrar",
+    "path": "/overlock-y-remalladoras/truco-atar-hilos-para-cambiar-conos-sin-reenhebrar/"
+  },
+  {
+    "slug": "como-regular-el-arrastre-diferencial-en-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como regular el arrastre diferencial en remalladora",
+    "path": "/overlock-y-remalladoras/como-regular-el-arrastre-diferencial-en-remalladora/"
+  },
+  {
+    "slug": "como-hacer-repulgo-o-dobladillo-enrollado-con-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer repulgo o dobladillo enrollado con remalladora",
+    "path": "/overlock-y-remalladoras/como-hacer-repulgo-o-dobladillo-enrollado-con-remalladora/"
+  },
+  {
+    "slug": "como-calibrar-los-4-discos-de-tension-de-una-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como calibrar los 4 discos de tension de una overlock",
+    "path": "/overlock-y-remalladoras/como-calibrar-los-4-discos-de-tension-de-una-overlock/"
+  },
+  {
+    "slug": "como-coser-esquinas-de-90-grados-y-curvas-en-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser esquinas de 90 grados y curvas en overlock",
+    "path": "/overlock-y-remalladoras/como-coser-esquinas-de-90-grados-y-curvas-en-overlock/"
+  },
+  {
+    "slug": "como-rematar-y-esconder-la-cadeneta-final-del-remallado",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como rematar y esconder la cadeneta final del remallado",
+    "path": "/overlock-y-remalladoras/como-rematar-y-esconder-la-cadeneta-final-del-remallado/"
+  },
+  {
+    "slug": "cuando-y-como-desactivar-la-cuchilla-superior-de-tu-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuando y como desactivar la cuchilla superior de tu overlock",
+    "path": "/overlock-y-remalladoras/cuando-y-como-desactivar-la-cuchilla-superior-de-tu-overlock/"
+  },
+  {
+    "slug": "como-coser-camisetas-de-punto-y-licra-con-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser camisetas de punto y licra con remalladora",
+    "path": "/overlock-y-remalladoras/como-coser-camisetas-de-punto-y-licra-con-remalladora/"
+  },
+  {
+    "slug": "por-que-se-rompe-el-hilo-del-ancora-inferior-en-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que se rompe el hilo del ancora inferior en overlock",
+    "path": "/overlock-y-remalladoras/por-que-se-rompe-el-hilo-del-ancora-inferior-en-overlock/"
+  },
+  {
+    "slug": "como-descoser-una-costura-de-4-hilos-en-segundos",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como descoser una costura de 4 hilos en segundos",
+    "path": "/overlock-y-remalladoras/como-descoser-una-costura-de-4-hilos-en-segundos/"
+  },
+  {
+    "slug": "conos-de-poliester-vs-hilo-espuma-woolly-nylon-para-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "conos de poliester vs hilo espuma woolly nylon para overlock",
+    "path": "/overlock-y-remalladoras/conos-de-poliester-vs-hilo-espuma-woolly-nylon-para-overlock/"
+  },
+  {
+    "slug": "como-lubricar-los-ejes-y-ancoras-de-una-remalladora-en-casa",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como lubricar los ejes y ancoras de una remalladora en casa",
+    "path": "/overlock-y-remalladoras/como-lubricar-los-ejes-y-ancoras-de-una-remalladora-en-casa/"
+  },
+  {
+    "slug": "como-fruncir-faldas-y-volantes-directamente-con-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como fruncir faldas y volantes directamente con overlock",
+    "path": "/overlock-y-remalladoras/como-fruncir-faldas-y-volantes-directamente-con-overlock/"
+  },
+  {
+    "slug": "diferencia-entre-remalladora-overlock-y-recubridora-coverstitch",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia entre remalladora overlock y recubridora coverstitch",
+    "path": "/overlock-y-remalladoras/diferencia-entre-remalladora-overlock-y-recubridora-coverstitch/"
+  },
+  {
+    "slug": "como-hacer-costura-plana-flatlock-deportiva-en-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer costura plana flatlock deportiva en remalladora",
+    "path": "/overlock-y-remalladoras/como-hacer-costura-plana-flatlock-deportiva-en-remalladora/"
+  },
+  {
+    "slug": "por-que-la-overlock-deja-lazadas-sueltas-en-el-borde",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que la overlock deja lazadas sueltas en el borde",
+    "path": "/overlock-y-remalladoras/por-que-la-overlock-deja-lazadas-sueltas-en-el-borde/"
+  },
+  {
+    "slug": "como-coser-elastico-en-cinturas-con-prensatelas-de-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser elastico en cinturas con prensatelas de overlock",
+    "path": "/overlock-y-remalladoras/como-coser-elastico-en-cinturas-con-prensatelas-de-overlock/"
+  },
+  {
+    "slug": "como-coser-punos-y-cuellos-en-redondo-con-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser punos y cuellos en redondo con remalladora",
+    "path": "/overlock-y-remalladoras/como-coser-punos-y-cuellos-en-redondo-con-remalladora/"
+  },
+  {
+    "slug": "se-pueden-sobrehilar-jeans-y-lona-en-overlock-domestica",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "se pueden sobrehilar jeans y lona en overlock domestica",
+    "path": "/overlock-y-remalladoras/se-pueden-sobrehilar-jeans-y-lona-en-overlock-domestica/"
+  },
+  {
+    "slug": "por-que-usar-pinzas-en-lugar-de-alfileres-en-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que usar pinzas en lugar de alfileres en remalladora",
+    "path": "/overlock-y-remalladoras/por-que-usar-pinzas-en-lugar-de-alfileres-en-remalladora/"
+  },
+  {
+    "slug": "como-ajustar-el-ancho-de-corte-en-tu-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como ajustar el ancho de corte en tu remalladora",
+    "path": "/overlock-y-remalladoras/como-ajustar-el-ancho-de-corte-en-tu-remalladora/"
+  },
+  {
+    "slug": "que-es-el-convertidor-de-2-hilos-en-una-remalladora",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es el convertidor de 2 hilos en una remalladora",
+    "path": "/overlock-y-remalladoras/que-es-el-convertidor-de-2-hilos-en-una-remalladora/"
+  },
+  {
+    "slug": "truco-de-los-4-colores-distintos-para-calibrar-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "truco de los 4 colores distintos para calibrar overlock",
+    "path": "/overlock-y-remalladoras/truco-de-los-4-colores-distintos-para-calibrar-overlock/"
+  },
+  {
+    "slug": "como-coser-tul-y-gasa-en-overlock-sin-que-trague-la-tela",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser tul y gasa en overlock sin que trague la tela",
+    "path": "/overlock-y-remalladoras/como-coser-tul-y-gasa-en-overlock-sin-que-trague-la-tela/"
+  },
+  {
+    "slug": "como-usar-hilo-decorativo-grueso-en-el-ancora-superior-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar hilo decorativo grueso en el ancora superior overlock",
+    "path": "/overlock-y-remalladoras/como-usar-hilo-decorativo-grueso-en-el-ancora-superior-overlock/"
+  },
+  {
+    "slug": "como-hacer-costuras-de-bano-y-trajes-de-lycra-con-overlock",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer costuras de bano y trajes de lycra con overlock",
+    "path": "/overlock-y-remalladoras/como-hacer-costuras-de-bano-y-trajes-de-lycra-con-overlock/"
+  },
+  {
+    "slug": "por-que-mi-overlock-corta-mal-o-mastica-el-borde-de-la-tela",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que mi overlock corta mal o mastica el borde de la tela",
+    "path": "/overlock-y-remalladoras/por-que-mi-overlock-corta-mal-o-mastica-el-borde-de-la-tela/"
+  },
+  {
+    "slug": "como-transportar-y-guardar-tu-remalladora-con-conos-puestos",
+    "pillar": "overlock-y-remalladoras",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como transportar y guardar tu remalladora con conos puestos",
+    "path": "/overlock-y-remalladoras/como-transportar-y-guardar-tu-remalladora-con-conos-puestos/"
+  },
+  {
+    "slug": "como-leer-un-patron-de-costura-comercial-simbolos-y-lineas",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como leer un patron de costura comercial simbolos y lineas",
+    "path": "/patronaje-corte-y-moldes/como-leer-un-patron-de-costura-comercial-simbolos-y-lineas/"
+  },
+  {
+    "slug": "como-tomar-medidas-corporales-exactas-para-coser-ropa",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como tomar medidas corporales exactas para coser ropa",
+    "path": "/patronaje-corte-y-moldes/como-tomar-medidas-corporales-exactas-para-coser-ropa/"
+  },
+  {
+    "slug": "diferencia-entre-al-hilo-contrahilo-y-bies-al-cortar-moldes",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia entre al hilo contrahilo y bies al cortar moldes",
+    "path": "/patronaje-corte-y-moldes/diferencia-entre-al-hilo-contrahilo-y-bies-al-cortar-moldes/"
+  },
+  {
+    "slug": "que-es-el-margen-de-costura-y-cuanto-dejar-segun-la-zona",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es el margen de costura y cuanto dejar segun la zona",
+    "path": "/patronaje-corte-y-moldes/que-es-el-margen-de-costura-y-cuanto-dejar-segun-la-zona/"
+  },
+  {
+    "slug": "como-usar-cortador-rotativo-y-tapete-autocicatrizante-sin-accidentes",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar cortador rotativo y tapete autocicatrizante sin accidentes",
+    "path": "/patronaje-corte-y-moldes/como-usar-cortador-rotativo-y-tapete-autocicatrizante-sin-accidentes/"
+  },
+  {
+    "slug": "como-calcar-un-patron-sin-cortar-el-original-papel-seda-y-manila",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como calcar un patron sin cortar el original papel seda y manila",
+    "path": "/patronaje-corte-y-moldes/como-calcar-un-patron-sin-cortar-el-original-papel-seda-y-manila/"
+  },
+  {
+    "slug": "como-clonar-una-prenda-favorita-para-sacar-el-patron-sin-descoser",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como clonar una prenda favorita para sacar el patron sin descoser",
+    "path": "/patronaje-corte-y-moldes/como-clonar-una-prenda-favorita-para-sacar-el-patron-sin-descoser/"
+  },
+  {
+    "slug": "que-es-la-holgura-en-patronaje-positiva-vs-negativa",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es la holgura en patronaje positiva vs negativa",
+    "path": "/patronaje-corte-y-moldes/que-es-la-holgura-en-patronaje-positiva-vs-negativa/"
+  },
+  {
+    "slug": "como-marcar-pinzas-y-piquetes-en-la-tela-con-tiza-y-ruleta",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como marcar pinzas y piquetes en la tela con tiza y ruleta",
+    "path": "/patronaje-corte-y-moldes/como-marcar-pinzas-y-piquetes-en-la-tela-con-tiza-y-ruleta/"
+  },
+  {
+    "slug": "como-unir-dos-tallas-distintas-en-un-patron-cintura-y-cadera",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como unir dos tallas distintas en un patron cintura y cadera",
+    "path": "/patronaje-corte-y-moldes/como-unir-dos-tallas-distintas-en-un-patron-cintura-y-cadera/"
+  },
+  {
+    "slug": "como-prelavar-y-encoger-la-tela-antes-de-cortar-un-patron",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como prelavar y encoger la tela antes de cortar un patron",
+    "path": "/patronaje-corte-y-moldes/como-prelavar-y-encoger-la-tela-antes-de-cortar-un-patron/"
+  },
+  {
+    "slug": "como-cortar-telas-de-cuadros-y-rayas-para-que-casen-las-costuras",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar telas de cuadros y rayas para que casen las costuras",
+    "path": "/patronaje-corte-y-moldes/como-cortar-telas-de-cuadros-y-rayas-para-que-casen-las-costuras/"
+  },
+  {
+    "slug": "como-cortar-terciopelo-pana-y-telas-con-pelo-en-una-direccion",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar terciopelo pana y telas con pelo en una direccion",
+    "path": "/patronaje-corte-y-moldes/como-cortar-terciopelo-pana-y-telas-con-pelo-en-una-direccion/"
+  },
+  {
+    "slug": "que-es-una-toile-o-prueba-en-retal-antes-de-cortar-tela-cara",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es una toile o prueba en retal antes de cortar tela cara",
+    "path": "/patronaje-corte-y-moldes/que-es-una-toile-o-prueba-en-retal-antes-de-cortar-tela-cara/"
+  },
+  {
+    "slug": "como-usar-curvas-francesas-y-regla-de-cadera-en-patronaje",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar curvas francesas y regla de cadera en patronaje",
+    "path": "/patronaje-corte-y-moldes/como-usar-curvas-francesas-y-regla-de-cadera-en-patronaje/"
+  },
+  {
+    "slug": "como-alargar-o-acortar-un-patron-por-las-lineas-de-ajuste",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como alargar o acortar un patron por las lineas de ajuste",
+    "path": "/patronaje-corte-y-moldes/como-alargar-o-acortar-un-patron-por-las-lineas-de-ajuste/"
+  },
+  {
+    "slug": "como-cortar-telas-resbaladizas-saten-gasa-y-viscosa-sin-que-se-muevan",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar telas resbaladizas saten gasa y viscosa sin que se muevan",
+    "path": "/patronaje-corte-y-moldes/como-cortar-telas-resbaladizas-saten-gasa-y-viscosa-sin-que-se-muevan/"
+  },
+  {
+    "slug": "como-calcular-tela-segun-ancho-del-rollo-110-vs-150-cm",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como calcular tela segun ancho del rollo 110 vs 150 cm",
+    "path": "/patronaje-corte-y-moldes/como-calcular-tela-segun-ancho-del-rollo-110-vs-150-cm/"
+  },
+  {
+    "slug": "como-imprimir-y-montar-patrones-pdf-a-escala-real-en-casa",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como imprimir y montar patrones pdf a escala real en casa",
+    "path": "/patronaje-corte-y-moldes/como-imprimir-y-montar-patrones-pdf-a-escala-real-en-casa/"
+  },
+  {
+    "slug": "como-calcular-y-cortar-una-falda-circular-de-capa-completa",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como calcular y cortar una falda circular de capa completa",
+    "path": "/patronaje-corte-y-moldes/como-calcular-y-cortar-una-falda-circular-de-capa-completa/"
+  },
+  {
+    "slug": "como-cortar-tiras-al-bies-continuas-desde-un-cuadrado-de-tela",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar tiras al bies continuas desde un cuadrado de tela",
+    "path": "/patronaje-corte-y-moldes/como-cortar-tiras-al-bies-continuas-desde-un-cuadrado-de-tela/"
+  },
+  {
+    "slug": "como-identificar-el-derecho-y-el-reves-de-una-tela-lisa",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como identificar el derecho y el reves de una tela lisa",
+    "path": "/patronaje-corte-y-moldes/como-identificar-el-derecho-y-el-reves-de-una-tela-lisa/"
+  },
+  {
+    "slug": "como-cortar-punto-y-licra-sin-que-se-deformen-los-bordes",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar punto y licra sin que se deformen los bordes",
+    "path": "/patronaje-corte-y-moldes/como-cortar-punto-y-licra-sin-que-se-deformen-los-bordes/"
+  },
+  {
+    "slug": "ajuste-de-busto-amplio-fba-paso-a-paso-en-patrones",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ajuste de busto amplio fba paso a paso en patrones",
+    "path": "/patronaje-corte-y-moldes/ajuste-de-busto-amplio-fba-paso-a-paso-en-patrones/"
+  },
+  {
+    "slug": "como-corregir-un-patron-de-pantalon-para-eliminar-bolsas-en-el-tiro",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como corregir un patron de pantalon para eliminar bolsas en el tiro",
+    "path": "/patronaje-corte-y-moldes/como-corregir-un-patron-de-pantalon-para-eliminar-bolsas-en-el-tiro/"
+  },
+  {
+    "slug": "tijeras-de-sastre-vs-tijeras-zig-zag-pinking-cuando-usar-cada-una",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tijeras de sastre vs tijeras zig zag pinking cuando usar cada una",
+    "path": "/patronaje-corte-y-moldes/tijeras-de-sastre-vs-tijeras-zig-zag-pinking-cuando-usar-cada-una/"
+  },
+  {
+    "slug": "como-trazar-tu-primer-patron-base-de-falda-recta-a-medida",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como trazar tu primer patron base de falda recta a medida",
+    "path": "/patronaje-corte-y-moldes/como-trazar-tu-primer-patron-base-de-falda-recta-a-medida/"
+  },
+  {
+    "slug": "errores-al-cortar-tela-con-tijeras-que-arruinan-prendas",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "errores al cortar tela con tijeras que arruinan prendas",
+    "path": "/patronaje-corte-y-moldes/errores-al-cortar-tela-con-tijeras-que-arruinan-prendas/"
+  },
+  {
+    "slug": "como-doblar-etiquetar-y-guardar-patrones-de-papel",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como doblar etiquetar y guardar patrones de papel",
+    "path": "/patronaje-corte-y-moldes/como-doblar-etiquetar-y-guardar-patrones-de-papel/"
+  },
+  {
+    "slug": "como-distribuir-piezas-del-patron-sobre-la-tela-para-ahorrar",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como distribuir piezas del patron sobre la tela para ahorrar",
+    "path": "/patronaje-corte-y-moldes/como-distribuir-piezas-del-patron-sobre-la-tela-para-ahorrar/"
+  },
+  {
+    "slug": "como-anadir-margen-de-costura-a-patrones-sin-margen-burda",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como anadir margen de costura a patrones sin margen burda",
+    "path": "/patronaje-corte-y-moldes/como-anadir-margen-de-costura-a-patrones-sin-margen-burda/"
+  },
+  {
+    "slug": "como-cortar-piezas-al-doblez-de-la-tela-sin-asimetrias",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cortar piezas al doblez de la tela sin asimetrias",
+    "path": "/patronaje-corte-y-moldes/como-cortar-piezas-al-doblez-de-la-tela-sin-asimetrias/"
+  },
+  {
+    "slug": "como-cambiar-la-cuchilla-de-un-cortador-rotativo-45mm",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cambiar la cuchilla de un cortador rotativo 45mm",
+    "path": "/patronaje-corte-y-moldes/como-cambiar-la-cuchilla-de-un-cortador-rotativo-45mm/"
+  },
+  {
+    "slug": "que-son-los-hilvanes-flojos-tailor-tacks-y-como-hacerlos",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que son los hilvanes flojos tailor tacks y como hacerlos",
+    "path": "/patronaje-corte-y-moldes/que-son-los-hilvanes-flojos-tailor-tacks-y-como-hacerlos/"
+  },
+  {
+    "slug": "por-que-tu-talla-de-patron-no-coincide-con-tu-talla-de-tienda",
+    "pillar": "patronaje-corte-y-moldes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que tu talla de patron no coincide con tu talla de tienda",
+    "path": "/patronaje-corte-y-moldes/por-que-tu-talla-de-patron-no-coincide-con-tu-talla-de-tienda/"
+  },
+  {
+    "slug": "como-coser-un-bolso-tote-reversible-con-bolsillo-interior",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un bolso tote reversible con bolsillo interior",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-bolso-tote-reversible-con-bolsillo-interior/"
+  },
+  {
+    "slug": "como-coser-un-neceser-con-cremallera-y-forro-sin-costuras-vistas",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un neceser con cremallera y forro sin costuras vistas",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-neceser-con-cremallera-y-forro-sin-costuras-vistas/"
+  },
+  {
+    "slug": "como-hacer-coleteros-scrunchies-a-maquina-metodo-burrito",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer coleteros scrunchies a maquina metodo burrito",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-hacer-coleteros-scrunchies-a-maquina-metodo-burrito/"
+  },
+  {
+    "slug": "como-coser-un-delantal-de-cocina-con-bolsillo-y-cintas",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un delantal de cocina con bolsillo y cintas",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-delantal-de-cocina-con-bolsillo-y-cintas/"
+  },
+  {
+    "slug": "como-coser-servilletas-de-tela-con-esquina-en-inglete",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser servilletas de tela con esquina en inglete",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-servilletas-de-tela-con-esquina-en-inglete/"
+  },
+  {
+    "slug": "como-hacer-esquinas-en-caja-boxed-corners-en-bolsos",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer esquinas en caja boxed corners en bolsos",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-hacer-esquinas-en-caja-boxed-corners-en-bolsos/"
+  },
+  {
+    "slug": "como-coser-una-funda-acolchada-para-laptop-o-tablet",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una funda acolchada para laptop o tablet",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-funda-acolchada-para-laptop-o-tablet/"
+  },
+  {
+    "slug": "como-coser-baberos-bandana-para-bebe-con-broches-kam",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser baberos bandana para bebe con broches kam",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-baberos-bandana-para-bebe-con-broches-kam/"
+  },
+  {
+    "slug": "como-coser-bolsas-reutilizables-plegables-para-compra",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser bolsas reutilizables plegables para compra",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-bolsas-reutilizables-plegables-para-compra/"
+  },
+  {
+    "slug": "iniciacion-al-patchwork-coser-bloque-de-9-cuadros",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "iniciacion al patchwork coser bloque de 9 cuadros",
+    "path": "/costura-creativa-bolsos-y-accesorios/iniciacion-al-patchwork-coser-bloque-de-9-cuadros/"
+  },
+  {
+    "slug": "como-coser-funda-de-cojin-tipo-sobre-sin-cremallera",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser funda de cojin tipo sobre sin cremallera",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-funda-de-cojin-tipo-sobre-sin-cremallera/"
+  },
+  {
+    "slug": "como-coser-un-estuche-enrollable-para-lapices-y-pinceles",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un estuche enrollable para lapices y pinceles",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-estuche-enrollable-para-lapices-y-pinceles/"
+  },
+  {
+    "slug": "como-coser-discos-desmaquillantes-reutilizables-con-retales",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser discos desmaquillantes reutilizables con retales",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-discos-desmaquillantes-reutilizables-con-retales/"
+  },
+  {
+    "slug": "como-coser-una-bandana-reversible-para-perro-con-canal",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una bandana reversible para perro con canal",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-bandana-reversible-para-perro-con-canal/"
+  },
+  {
+    "slug": "como-coser-una-cama-desenfundable-para-perro-o-gato",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una cama desenfundable para perro o gato",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-cama-desenfundable-para-perro-o-gato/"
+  },
+  {
+    "slug": "como-coser-asas-de-bolso-reforzadas-con-puntada-en-x",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser asas de bolso reforzadas con puntada en x",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-asas-de-bolso-reforzadas-con-puntada-en-x/"
+  },
+  {
+    "slug": "como-coser-un-organizador-colgante-de-pared-para-costura",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un organizador colgante de pared para costura",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-organizador-colgante-de-pared-para-costura/"
+  },
+  {
+    "slug": "como-coser-una-funda-antipolvo-para-maquina-de-coser",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una funda antipolvo para maquina de coser",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-funda-antipolvo-para-maquina-de-coser/"
+  },
+  {
+    "slug": "como-coser-una-mochila-de-cuerdas-drawstring-reforzada",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una mochila de cuerdas drawstring reforzada",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-mochila-de-cuerdas-drawstring-reforzada/"
+  },
+  {
+    "slug": "como-coser-un-alfiletero-de-muneca-para-taller",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un alfiletero de muneca para taller",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-alfiletero-de-muneca-para-taller/"
+  },
+  {
+    "slug": "como-coser-un-antifaz-para-dormir-de-saten-o-algodon",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un antifaz para dormir de saten o algodon",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-antifaz-para-dormir-de-saten-o-algodon/"
+  },
+  {
+    "slug": "como-coser-una-funda-de-tela-para-libros-o-agendas",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una funda de tela para libros o agendas",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-funda-de-tela-para-libros-o-agendas/"
+  },
+  {
+    "slug": "como-coser-un-bolsillo-interior-con-cremallera-empotrada",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un bolsillo interior con cremallera empotrada",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-bolsillo-interior-con-cremallera-empotrada/"
+  },
+  {
+    "slug": "como-coser-bolsas-porta-bocadillos-ecologicas-con-forro-pul",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser bolsas porta bocadillos ecologicas con forro pul",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-bolsas-porta-bocadillos-ecologicas-con-forro-pul/"
+  },
+  {
+    "slug": "como-coser-correa-regulable-de-bolso-con-herrajes-metalicos",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser correa regulable de bolso con herrajes metalicos",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-correa-regulable-de-bolso-con-herrajes-metalicos/"
+  },
+  {
+    "slug": "como-coser-un-cojin-cervical-de-viaje-ergonomico",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un cojin cervical de viaje ergonomico",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-cojin-cervical-de-viaje-ergonomico/"
+  },
+  {
+    "slug": "como-coser-una-bandolera-porta-movil-con-cierre-magnetico",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una bandolera porta movil con cierre magnetico",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-bandolera-porta-movil-con-cierre-magnetico/"
+  },
+  {
+    "slug": "como-hacer-posavasos-de-tela-en-tecnica-log-cabin",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer posavasos de tela en tecnica log cabin",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-hacer-posavasos-de-tela-en-tecnica-log-cabin/"
+  },
+  {
+    "slug": "como-coser-un-cambiador-portatil-plegable-para-bebe",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un cambiador portatil plegable para bebe",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-cambiador-portatil-plegable-para-bebe/"
+  },
+  {
+    "slug": "como-coser-ribete-o-vivo-piping-en-cojines-y-bolsos",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser ribete o vivo piping en cojines y bolsos",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-ribete-o-vivo-piping-en-cojines-y-bolsos/"
+  },
+  {
+    "slug": "como-coser-un-neceser-transparente-de-vinilo-pvc-con-teflon",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un neceser transparente de vinilo pvc con teflon",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-neceser-transparente-de-vinilo-pvc-con-teflon/"
+  },
+  {
+    "slug": "como-coser-una-funda-ajustable-para-tabla-de-planchar",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una funda ajustable para tabla de planchar",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-funda-ajustable-para-tabla-de-planchar/"
+  },
+  {
+    "slug": "como-coser-una-bolsa-para-pan-de-lino-con-cordon",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser una bolsa para pan de lino con cordon",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-una-bolsa-para-pan-de-lino-con-cordon/"
+  },
+  {
+    "slug": "como-coser-un-estuche-para-gafas-acolchado-con-boquilla",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser un estuche para gafas acolchado con boquilla",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-un-estuche-para-gafas-acolchado-con-boquilla/"
+  },
+  {
+    "slug": "como-coser-banderines-decorativos-de-tela-para-fiestas-o-cuartos",
+    "pillar": "costura-creativa-bolsos-y-accesorios",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser banderines decorativos de tela para fiestas o cuartos",
+    "path": "/costura-creativa-bolsos-y-accesorios/como-coser-banderines-decorativos-de-tela-para-fiestas-o-cuartos/"
+  },
+  {
+    "slug": "como-elegir-el-gramaje-de-entretela-segun-peso-de-la-tela",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como elegir el gramaje de entretela segun peso de la tela",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-elegir-el-gramaje-de-entretela-segun-peso-de-la-tela/"
+  },
+  {
+    "slug": "entretela-tejida-vs-entretela-no-tejida-diferencias-de-lavado",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "entretela tejida vs entretela no tejida diferencias de lavado",
+    "path": "/planchado-entretelas-y-acabados-profesionales/entretela-tejida-vs-entretela-no-tejida-diferencias-de-lavado/"
+  },
+  {
+    "slug": "como-usar-el-manguero-de-planchado-en-mangas-y-perneras",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar el manguero de planchado en mangas y perneras",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-usar-el-manguero-de-planchado-en-mangas-y-perneras/"
+  },
+  {
+    "slug": "que-es-el-aplastador-de-madera-tailors-clapper-en-sastreria",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es el aplastador de madera tailors clapper en sastreria",
+    "path": "/planchado-entretelas-y-acabados-profesionales/que-es-el-aplastador-de-madera-tailors-clapper-en-sastreria/"
+  },
+  {
+    "slug": "como-hacer-costura-inglesa-o-cargada-en-camisas-y-jeans",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer costura inglesa o cargada en camisas y jeans",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-hacer-costura-inglesa-o-cargada-en-camisas-y-jeans/"
+  },
+  {
+    "slug": "como-hacer-acabado-hong-kong-con-cinta-al-bies-en-chaquetas",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer acabado hong kong con cinta al bies en chaquetas",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-hacer-acabado-hong-kong-con-cinta-al-bies-en-chaquetas/"
+  },
+  {
+    "slug": "como-rebajar-y-escalonar-margenes-en-curvas-y-esquinas",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como rebajar y escalonar margenes en curvas y esquinas",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-rebajar-y-escalonar-margenes-en-curvas-y-esquinas/"
+  },
+  {
+    "slug": "como-hacer-pespuntes-decorativos-topstitch-rectos",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer pespuntes decorativos topstitch rectos",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-hacer-pespuntes-decorativos-topstitch-rectos/"
+  },
+  {
+    "slug": "que-es-el-pespunte-de-carga-understitching-en-escotes",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es el pespunte de carga understitching en escotes",
+    "path": "/planchado-entretelas-y-acabados-profesionales/que-es-el-pespunte-de-carga-understitching-en-escotes/"
+  },
+  {
+    "slug": "que-es-la-fliselina-de-doble-cara-para-aplicaciones",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es la fliselina de doble cara para aplicaciones",
+    "path": "/planchado-entretelas-y-acabados-profesionales/que-es-la-fliselina-de-doble-cara-para-aplicaciones/"
+  },
+  {
+    "slug": "como-poner-ojales-metalicos-ojetes-en-cortinas-y-bolsos",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como poner ojales metalicos ojetes en cortinas y bolsos",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-poner-ojales-metalicos-ojetes-en-cortinas-y-bolsos/"
+  },
+  {
+    "slug": "como-colocar-broches-a-presion-kam-y-metalicos-sin-rasgar",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como colocar broches a presion kam y metalicos sin rasgar",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-colocar-broches-a-presion-kam-y-metalicos-sin-rasgar/"
+  },
+  {
+    "slug": "ventajas-del-tapete-de-planchado-de-lana-en-costura",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ventajas del tapete de planchado de lana en costura",
+    "path": "/planchado-entretelas-y-acabados-profesionales/ventajas-del-tapete-de-planchado-de-lana-en-costura/"
+  },
+  {
+    "slug": "como-hacer-un-dobladillo-estrecho-panuelo-en-gasa-y-seda",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer un dobladillo estrecho panuelo en gasa y seda",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-hacer-un-dobladillo-estrecho-panuelo-en-gasa-y-seda/"
+  },
+  {
+    "slug": "tabla-de-temperaturas-de-planchado-segun-cada-fibra-textil",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tabla de temperaturas de planchado segun cada fibra textil",
+    "path": "/planchado-entretelas-y-acabados-profesionales/tabla-de-temperaturas-de-planchado-segun-cada-fibra-textil/"
+  },
+  {
+    "slug": "como-coser-en-la-zanja-de-la-costura-stitch-in-the-ditch",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser en la zanja de la costura stitch in the ditch",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-coser-en-la-zanja-de-la-costura-stitch-in-the-ditch/"
+  },
+  {
+    "slug": "como-moldear-cinta-al-bies-con-vapor-para-escotes-curvos",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como moldear cinta al bies con vapor para escotes curvos",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-moldear-cinta-al-bies-con-vapor-para-escotes-curvos/"
+  },
+  {
+    "slug": "como-estabilizar-hombros-y-escotes-con-cinta-stay-tape",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como estabilizar hombros y escotes con cinta stay tape",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-estabilizar-hombros-y-escotes-con-cinta-stay-tape/"
+  },
+  {
+    "slug": "truco-de-planchado-previo-para-coser-cremallera-invisible",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "truco de planchado previo para coser cremallera invisible",
+    "path": "/planchado-entretelas-y-acabados-profesionales/truco-de-planchado-previo-para-coser-cremallera-invisible/"
+  },
+  {
+    "slug": "como-abrir-ojales-recien-cosidos-sin-cortar-los-extremos",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como abrir ojales recien cosidos sin cortar los extremos",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-abrir-ojales-recien-cosidos-sin-cortar-los-extremos/"
+  },
+  {
+    "slug": "como-embeber-la-copa-de-una-manga-sin-dejar-pliegues",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como embeber la copa de una manga sin dejar pliegues",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-embeber-la-copa-de-una-manga-sin-dejar-pliegues/"
+  },
+  {
+    "slug": "que-es-la-costura-de-asiento-staystitching-en-escotes",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es la costura de asiento staystitching en escotes",
+    "path": "/planchado-entretelas-y-acabados-profesionales/que-es-la-costura-de-asiento-staystitching-en-escotes/"
+  },
+  {
+    "slug": "como-coser-encaje-o-puntilla-al-bajo-de-un-vestido",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como coser encaje o puntilla al bajo de un vestido",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-coser-encaje-o-puntilla-al-bajo-de-un-vestido/"
+  },
+  {
+    "slug": "como-usar-spray-estabilizador-almidon-al-coser-lino",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar spray estabilizador almidon al coser lino",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-usar-spray-estabilizador-almidon-al-coser-lino/"
+  },
+  {
+    "slug": "como-conseguir-puntas-afiladas-en-cuellos-de-camisa",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como conseguir puntas afiladas en cuellos de camisa",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-conseguir-puntas-afiladas-en-cuellos-de-camisa/"
+  },
+  {
+    "slug": "diferencia-entre-vistas-forros-y-bajos-vueltos-en-prendas",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia entre vistas forros y bajos vueltos en prendas",
+    "path": "/planchado-entretelas-y-acabados-profesionales/diferencia-entre-vistas-forros-y-bajos-vueltos-en-prendas/"
+  },
+  {
+    "slug": "como-poner-entretela-de-punto-tricot-en-prendas-elasticas",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como poner entretela de punto tricot en prendas elasticas",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-poner-entretela-de-punto-tricot-en-prendas-elasticas/"
+  },
+  {
+    "slug": "como-rematar-aberturas-laterales-de-camisas-y-polos-con-limpieza",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como rematar aberturas laterales de camisas y polos con limpieza",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-rematar-aberturas-laterales-de-camisas-y-polos-con-limpieza/"
+  },
+  {
+    "slug": "como-hacer-presillas-de-hilo-para-cinturon-o-botones-delicados",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer presillas de hilo para cinturon o botones delicados",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-hacer-presillas-de-hilo-para-cinturon-o-botones-delicados/"
+  },
+  {
+    "slug": "como-planchar-costuras-abiertas-vs-costuras-hacia-un-lado",
+    "pillar": "planchado-entretelas-y-acabados-profesionales",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como planchar costuras abiertas vs costuras hacia un lado",
+    "path": "/planchado-entretelas-y-acabados-profesionales/como-planchar-costuras-abiertas-vs-costuras-hacia-un-lado/"
+  },
+  {
+    "slug": "como-funciona-una-maquina-de-bordar-computarizada-domestica",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como funciona una maquina de bordar computarizada domestica",
+    "path": "/bordado-computarizado-y-personalizacion/como-funciona-una-maquina-de-bordar-computarizada-domestica/"
+  },
+  {
+    "slug": "que-son-los-archivos-pes-y-dst-y-como-pasarlos-por-usb",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que son los archivos pes y dst y como pasarlos por usb",
+    "path": "/bordado-computarizado-y-personalizacion/que-son-los-archivos-pes-y-dst-y-como-pasarlos-por-usb/"
+  },
+  {
+    "slug": "como-usar-estabilizador-hidrosoluble-wash-away-en-encajes-fsl",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar estabilizador hidrosoluble wash away en encajes fsl",
+    "path": "/bordado-computarizado-y-personalizacion/como-usar-estabilizador-hidrosoluble-wash-away-en-encajes-fsl/"
+  },
+  {
+    "slug": "como-colocar-tela-en-bastidor-de-bordado-sin-arrugas",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como colocar tela en bastidor de bordado sin arrugas",
+    "path": "/bordado-computarizado-y-personalizacion/como-colocar-tela-en-bastidor-de-bordado-sin-arrugas/"
+  },
+  {
+    "slug": "tecnica-de-flotar-floating-la-tela-sobre-el-bastidor",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "tecnica de flotar floating la tela sobre el bastidor",
+    "path": "/bordado-computarizado-y-personalizacion/tecnica-de-flotar-floating-la-tela-sobre-el-bastidor/"
+  },
+  {
+    "slug": "hilo-de-bordar-40wt-vs-hilo-de-coser-normal-diferencias",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "hilo de bordar 40wt vs hilo de coser normal diferencias",
+    "path": "/bordado-computarizado-y-personalizacion/hilo-de-bordar-40wt-vs-hilo-de-coser-normal-diferencias/"
+  },
+  {
+    "slug": "por-que-usar-hilo-fino-de-bobina-60wt-o-90wt-en-bordado",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que usar hilo fino de bobina 60wt o 90wt en bordado",
+    "path": "/bordado-computarizado-y-personalizacion/por-que-usar-hilo-fino-de-bobina-60wt-o-90wt-en-bordado/"
+  },
+  {
+    "slug": "agujas-para-bordado-a-maquina-75-11-vs-90-14-cuando-cambiar",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "agujas para bordado a maquina 75 11 vs 90 14 cuando cambiar",
+    "path": "/bordado-computarizado-y-personalizacion/agujas-para-bordado-a-maquina-75-11-vs-90-14-cuando-cambiar/"
+  },
+  {
+    "slug": "como-bordar-toallas-de-rizo-a-maquina-con-film-hidrosoluble",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como bordar toallas de rizo a maquina con film hidrosoluble",
+    "path": "/bordado-computarizado-y-personalizacion/como-bordar-toallas-de-rizo-a-maquina-con-film-hidrosoluble/"
+  },
+  {
+    "slug": "como-bordar-camisetas-elasticas-sin-que-se-frunza-el-diseno",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como bordar camisetas elasticas sin que se frunza el diseno",
+    "path": "/bordado-computarizado-y-personalizacion/como-bordar-camisetas-elasticas-sin-que-se-frunza-el-diseno/"
+  },
+  {
+    "slug": "como-centrar-un-nombre-o-monograma-en-el-bastidor",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como centrar un nombre o monograma en el bastidor",
+    "path": "/bordado-computarizado-y-personalizacion/como-centrar-un-nombre-o-monograma-en-el-bastidor/"
+  },
+  {
+    "slug": "por-que-sale-el-hilo-blanco-de-la-bobina-arriba-al-bordar",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que sale el hilo blanco de la bobina arriba al bordar",
+    "path": "/bordado-computarizado-y-personalizacion/por-que-sale-el-hilo-blanco-de-la-bobina-arriba-al-bordar/"
+  },
+  {
+    "slug": "como-hacer-parches-bordados-en-casa-con-borde-satinado",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer parches bordados en casa con borde satinado",
+    "path": "/bordado-computarizado-y-personalizacion/como-hacer-parches-bordados-en-casa-con-borde-satinado/"
+  },
+  {
+    "slug": "area-de-bordado-4x4-vs-5x7-pulgadas-cual-necesitas",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "area de bordado 4x4 vs 5x7 pulgadas cual necesitas",
+    "path": "/bordado-computarizado-y-personalizacion/area-de-bordado-4x4-vs-5x7-pulgadas-cual-necesitas/"
+  },
+  {
+    "slug": "como-hacer-aplicaciones-applique-bordadas-a-maquina",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer aplicaciones applique bordadas a maquina",
+    "path": "/bordado-computarizado-y-personalizacion/como-hacer-aplicaciones-applique-bordadas-a-maquina/"
+  },
+  {
+    "slug": "como-recortar-hilos-de-salto-jump-stitches-en-bordado",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como recortar hilos de salto jump stitches en bordado",
+    "path": "/bordado-computarizado-y-personalizacion/como-recortar-hilos-de-salto-jump-stitches-en-bordado/"
+  },
+  {
+    "slug": "como-bordar-nombres-en-uniformes-escolares-y-mochilas",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como bordar nombres en uniformes escolares y mochilas",
+    "path": "/bordado-computarizado-y-personalizacion/como-bordar-nombres-en-uniformes-escolares-y-mochilas/"
+  },
+  {
+    "slug": "que-es-la-tecnica-in-the-hoop-ith-en-bordado",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es la tecnica in the hoop ith en bordado",
+    "path": "/bordado-computarizado-y-personalizacion/que-es-la-tecnica-in-the-hoop-ith-en-bordado/"
+  },
+  {
+    "slug": "como-bordar-con-hilo-metalico-dorado-sin-roturas",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como bordar con hilo metalico dorado sin roturas",
+    "path": "/bordado-computarizado-y-personalizacion/como-bordar-con-hilo-metalico-dorado-sin-roturas/"
+  },
+  {
+    "slug": "como-hacer-bordado-libre-con-maquina-de-coser-normal",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como hacer bordado libre con maquina de coser normal",
+    "path": "/bordado-computarizado-y-personalizacion/como-hacer-bordado-libre-con-maquina-de-coser-normal/"
+  },
+  {
+    "slug": "maquina-solo-bordadora-vs-combo-2-en-1-coser-y-bordar",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "maquina solo bordadora vs combo 2 en 1 coser y bordar",
+    "path": "/bordado-computarizado-y-personalizacion/maquina-solo-bordadora-vs-combo-2-en-1-coser-y-bordar/"
+  },
+  {
+    "slug": "como-proteger-el-reves-del-bordado-en-ropa-de-bebe",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como proteger el reves del bordado en ropa de bebe",
+    "path": "/bordado-computarizado-y-personalizacion/como-proteger-el-reves-del-bordado-en-ropa-de-bebe/"
+  },
+  {
+    "slug": "software-gratuito-para-ver-y-combinar-disenos-pes-dst",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "software gratuito para ver y combinar disenos pes dst",
+    "path": "/bordado-computarizado-y-personalizacion/software-gratuito-para-ver-y-combinar-disenos-pes-dst/"
+  },
+  {
+    "slug": "cuanto-cuesta-bordar-cada-prenda-calculo-consumibles",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanto cuesta bordar cada prenda calculo consumibles",
+    "path": "/bordado-computarizado-y-personalizacion/cuanto-cuesta-bordar-cada-prenda-calculo-consumibles/"
+  },
+  {
+    "slug": "errores-frecuentes-al-estrenar-una-maquina-de-bordar",
+    "pillar": "bordado-computarizado-y-personalizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "errores frecuentes al estrenar una maquina de bordar",
+    "path": "/bordado-computarizado-y-personalizacion/errores-frecuentes-al-estrenar-una-maquina-de-bordar/"
+  },
+  {
+    "slug": "brother-1034dx-overlock-resena-completa",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother 1034dx overlock resena completa",
+    "path": "/resenas-maquinas-de-coser/brother-1034dx-overlock-resena-completa/"
+  },
+  {
+    "slug": "singer-profinish-14cg754-overlock-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "singer profinish 14cg754 overlock resena",
+    "path": "/resenas-maquinas-de-coser/singer-profinish-14cg754-overlock-resena/"
+  },
+  {
+    "slug": "singer-heavy-duty-14hd854-overlock-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "singer heavy duty 14hd854 overlock resena",
+    "path": "/resenas-maquinas-de-coser/singer-heavy-duty-14hd854-overlock-resena/"
+  },
+  {
+    "slug": "janome-8002d-overlock-resena-y-caracteristicas",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "janome 8002d overlock resena y caracteristicas",
+    "path": "/resenas-maquinas-de-coser/janome-8002d-overlock-resena-y-caracteristicas/"
+  },
+  {
+    "slug": "brother-pe545-maquina-de-bordar-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother pe545 maquina de bordar resena",
+    "path": "/resenas-maquinas-de-coser/brother-pe545-maquina-de-bordar-resena/"
+  },
+  {
+    "slug": "brother-se2000-coser-y-bordar-5x7-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother se2000 coser y bordar 5x7 resena",
+    "path": "/resenas-maquinas-de-coser/brother-se2000-coser-y-bordar-5x7-resena/"
+  },
+  {
+    "slug": "brother-2340cv-recubridora-coverstitch-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother 2340cv recubridora coverstitch resena",
+    "path": "/resenas-maquinas-de-coser/brother-2340cv-recubridora-coverstitch-resena/"
+  },
+  {
+    "slug": "janome-m7200-o-4120qdc-computarizada-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "janome 4120qdc computarizada resena",
+    "path": "/resenas-maquinas-de-coser/janome-m7200-o-4120qdc-computarizada-resena/"
+  },
+  {
+    "slug": "cortador-rotativo-olfa-45mm-y-tapete-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "cortador rotativo olfa 45mm y tapete resena",
+    "path": "/resenas-maquinas-de-coser/cortador-rotativo-olfa-45mm-y-tapete-resena/"
+  },
+  {
+    "slug": "cortador-rotativo-fiskars-titanium-45mm-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "cortador rotativo fiskars titanium 45mm resena",
+    "path": "/resenas-maquinas-de-coser/cortador-rotativo-fiskars-titanium-45mm-resena/"
+  },
+  {
+    "slug": "plancha-mini-oliso-m3pro-costura-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "plancha mini oliso m3pro costura resena",
+    "path": "/resenas-maquinas-de-coser/plancha-mini-oliso-m3pro-costura-resena/"
+  },
+  {
+    "slug": "plancha-rowenta-dw5280-sastreria-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "plancha rowenta dw5280 sastreria resena",
+    "path": "/resenas-maquinas-de-coser/plancha-rowenta-dw5280-sastreria-resena/"
+  },
+  {
+    "slug": "entretela-pellon-sf101-shape-flex-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "entretela pellon sf101 shape flex resena",
+    "path": "/resenas-maquinas-de-coser/entretela-pellon-sf101-shape-flex-resena/"
+  },
+  {
+    "slug": "kit-broches-kam-snaps-con-pinza-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "kit broches kam snaps con pinza resena",
+    "path": "/resenas-maquinas-de-coser/kit-broches-kam-snaps-con-pinza-resena/"
+  },
+  {
+    "slug": "set-formadores-de-bies-clover-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "set formadores de bies clover resena",
+    "path": "/resenas-maquinas-de-coser/set-formadores-de-bies-clover-resena/"
+  },
+  {
+    "slug": "jamon-de-sastre-y-manguero-dritz-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "jamon de sastre y manguero dritz resena",
+    "path": "/resenas-maquinas-de-coser/jamon-de-sastre-y-manguero-dritz-resena/"
+  },
+  {
+    "slug": "kit-reglas-patronaje-curvas-francesas-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "kit reglas patronaje curvas francesas resena",
+    "path": "/resenas-maquinas-de-coser/kit-reglas-patronaje-curvas-francesas-resena/"
+  },
+  {
+    "slug": "aplastador-madera-tailors-clapper-dritz-resena",
+    "pillar": "resenas-maquinas-de-coser",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "aplastador madera tailors clapper dritz resena",
+    "path": "/resenas-maquinas-de-coser/aplastador-madera-tailors-clapper-dritz-resena/"
+  },
+  {
+    "slug": "brother-1034d-vs-singer-14cg754-overlock",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother 1034d vs singer 14cg754 overlock",
+    "path": "/comparativas/brother-1034d-vs-singer-14cg754-overlock/"
+  },
+  {
+    "slug": "brother-1034d-vs-brother-1034dx-diferencias",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother 1034d vs brother 1034dx diferencias",
+    "path": "/comparativas/brother-1034d-vs-brother-1034dx-diferencias/"
+  },
+  {
+    "slug": "singer-14cg754-vs-singer-14hd854-diferencias",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "singer 14cg754 vs singer 14hd854 diferencias",
+    "path": "/comparativas/singer-14cg754-vs-singer-14hd854-diferencias/"
+  },
+  {
+    "slug": "brother-se700-vs-brother-pe545-comparativa",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother se700 vs brother pe545 comparativa",
+    "path": "/comparativas/brother-se700-vs-brother-pe545-comparativa/"
+  },
+  {
+    "slug": "brother-se700-vs-brother-se2000-diferencias",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "brother se700 vs brother se2000 diferencias",
+    "path": "/comparativas/brother-se700-vs-brother-se2000-diferencias/"
+  },
+  {
+    "slug": "cortador-rotativo-olfa-vs-fiskars-45mm",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "cortador rotativo olfa vs fiskars 45mm",
+    "path": "/comparativas/cortador-rotativo-olfa-vs-fiskars-45mm/"
+  },
+  {
+    "slug": "entretela-pellon-sf101-vs-pellon-911ff",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "entretela pellon sf101 vs pellon 911ff",
+    "path": "/comparativas/entretela-pellon-sf101-vs-pellon-911ff/"
+  },
+  {
+    "slug": "plancha-oliso-m3pro-vs-rowenta-dw5280",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "plancha oliso m3pro vs rowenta dw5280",
+    "path": "/comparativas/plancha-oliso-m3pro-vs-rowenta-dw5280/"
+  },
+  {
+    "slug": "estabilizador-tear-away-vs-cut-away-bordado",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "estabilizador tear away vs cut away bordado",
+    "path": "/comparativas/estabilizador-tear-away-vs-cut-away-bordado/"
+  },
+  {
+    "slug": "remalladora-de-3-hilos-vs-4-hilos-vs-5-hilos",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "remalladora de 3 hilos vs 4 hilos vs 5 hilos",
+    "path": "/comparativas/remalladora-de-3-hilos-vs-4-hilos-vs-5-hilos/"
+  },
+  {
+    "slug": "guata-de-algodon-vs-guata-de-poliester-cual-elegir",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "guata de algodon vs guata de poliester cual elegir",
+    "path": "/comparativas/guata-de-algodon-vs-guata-de-poliester-cual-elegir/"
+  },
+  {
+    "slug": "broches-kam-plastico-vs-broches-metalicos-a-presion",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "broches kam plastico vs broches metalicos a presion",
+    "path": "/comparativas/broches-kam-plastico-vs-broches-metalicos-a-presion/"
+  },
+  {
+    "slug": "tijeras-zig-zag-pinking-vs-maquina-overlock",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "tijeras zig zag pinking vs maquina overlock",
+    "path": "/comparativas/tijeras-zig-zag-pinking-vs-maquina-overlock/"
+  },
+  {
+    "slug": "regla-de-patchwork-en-pulgadas-vs-centimetros",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "regla de patchwork en pulgadas vs centimetros",
+    "path": "/comparativas/regla-de-patchwork-en-pulgadas-vs-centimetros/"
+  },
+  {
+    "slug": "mejores-maquinas-de-bordar-computarizadas-para-casa",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores maquinas de bordar computarizadas para casa",
+    "path": "/mejores-maquinas-y-accesorios/mejores-maquinas-de-bordar-computarizadas-para-casa/"
+  },
+  {
+    "slug": "mejores-kits-cortador-rotativo-y-tapete-autocicatrizante",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores kits cortador rotativo y tapete autocicatrizante",
+    "path": "/mejores-maquinas-y-accesorios/mejores-kits-cortador-rotativo-y-tapete-autocicatrizante/"
+  },
+  {
+    "slug": "mejores-maquinas-recubridoras-coverstitch-domesticas-amazon",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores maquinas recubridoras coverstitch domesticas amazon",
+    "path": "/mejores-maquinas-y-accesorios/mejores-maquinas-recubridoras-coverstitch-domesticas-amazon/"
+  },
+  {
+    "slug": "mejores-hilos-de-bordado-a-maquina-40wt-amazon",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores hilos de bordado a maquina 40wt amazon",
+    "path": "/mejores-maquinas-y-accesorios/mejores-hilos-de-bordado-a-maquina-40wt-amazon/"
+  },
+  {
+    "slug": "mejores-estabilizadores-para-bordado-a-maquina",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores estabilizadores para bordado a maquina",
+    "path": "/mejores-maquinas-y-accesorios/mejores-estabilizadores-para-bordado-a-maquina/"
+  },
+  {
+    "slug": "mejores-entretelas-termoadhesivas-para-ropa-y-bolsos",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores entretelas termoadhesivas para ropa y bolsos",
+    "path": "/mejores-maquinas-y-accesorios/mejores-entretelas-termoadhesivas-para-ropa-y-bolsos/"
+  },
+  {
+    "slug": "mejores-kits-de-broches-a-presion-kam-y-remaches",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores kits de broches a presion kam y remaches",
+    "path": "/mejores-maquinas-y-accesorios/mejores-kits-de-broches-a-presion-kam-y-remaches/"
+  },
+  {
+    "slug": "mejores-reglas-de-patronaje-y-curvas-francesas",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores reglas de patronaje y curvas francesas",
+    "path": "/mejores-maquinas-y-accesorios/mejores-reglas-de-patronaje-y-curvas-francesas/"
+  },
+  {
+    "slug": "mejores-bastidores-magneticos-para-bordadora-amazon",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores bastidores magneticos para bordadora amazon",
+    "path": "/mejores-maquinas-y-accesorios/mejores-bastidores-magneticos-para-bordadora-amazon/"
+  },
+  {
+    "slug": "mejores-lamparas-led-para-mesa-de-costura",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores lamparas led para mesa de costura",
+    "path": "/mejores-maquinas-y-accesorios/mejores-lamparas-led-para-mesa-de-costura/"
+  },
+  {
+    "slug": "mejores-pinzas-de-costura-y-acericos-magneticos",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores pinzas de costura y acericos magneticos",
+    "path": "/mejores-maquinas-y-accesorios/mejores-pinzas-de-costura-y-acericos-magneticos/"
+  },
+  {
+    "slug": "mejores-maniquies-de-costura-ajustables-para-patronaje",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores maniquies de costura ajustables para patronaje",
+    "path": "/mejores-maquinas-y-accesorios/mejores-maniquies-de-costura-ajustables-para-patronaje/"
+  },
+  {
+    "slug": "mejores-regalos-para-personas-que-aman-coser-amazon",
+    "pillar": "mejores-maquinas-y-accesorios",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores regalos para personas que aman coser amazon",
+    "path": "/mejores-maquinas-y-accesorios/mejores-regalos-para-personas-que-aman-coser-amazon/"
   }
 ]

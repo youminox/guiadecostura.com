@@ -6,13 +6,13 @@ Portal de autoridad SEO y afiliación Amazon en español para quienes buscan com
 
 ## 🚀 Arquitectura y Contenido (Cero Canibalización)
 
-- **620 páginas estáticas SSG** pre-renderizadas en Next.js 15 App Router:
-  - **12 Silos Pilares (`isPillar: true`)** con taxonomía ortogonal.
-  - **100 Artículos Transaccionales (`isTransactional: true`)**:
-    - 40 Reseñas individuales (`/resenas-maquinas-de-coser/`)
-    - 30 Comparativas cara a cara X vs Y (`/comparativas/`)
-    - 30 Rankings y Guías de Compra Amazon (`/mejores-maquinas-y-accesorios/`)
-  - **500 Artículos SEO Informacionales (`isTransactional: false`)** distribuidos en 9 silos técnicos (Principiantes, Pantalones y Ropa, Cortinas y Hogar, Agujas Compatibles, Bobinas y Enhebrado, Prensatelas, Tensión y Fallos, Telas e Hilos, Mantenimiento y Taller).
+- **830+ páginas estáticas SSG** pre-renderizadas en Next.js 16 App Router:
+  - **17 Silos Pilares (`isPillar: true`)** con taxonomía ortogonal.
+  - **145 Artículos Transaccionales (`isTransactional: true`)**:
+    - 58 Reseñas individuales (`/resenas-maquinas-de-coser/`)
+    - 44 Comparativas cara a cara X vs Y (`/comparativas/`)
+    - 43 Rankings y Guías de Compra Amazon (`/mejores-maquinas-y-accesorios/`)
+  - **655 Artículos SEO Informacionales (`isTransactional: false`)** distribuidos en 14 silos técnicos (Principiantes, Pantalones y Ropa, Cortinas y Hogar, Agujas Compatibles, Bobinas y Enhebrado, Prensatelas, Tensión y Fallos, Telas e Hilos, Mantenimiento y Taller, Overlock y Remalladoras, Patronaje y Corte, Costura Creativa y Bolsos, Planchado y Entretelas, Bordado Computarizado).
   - **7 Páginas Legales y E-E-A-T** + Home interactiva de 15 secciones inspirada en `prunex1.com`.
 
 ## 🛒 Monetización Amazon Afiliados (`viniloretro.com` System)

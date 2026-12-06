@@ -157,6 +157,41 @@ const PILLAR_SCENE_POOLS: Record<string, string[]> = {
     "scene-mantenimiento-4",
     "og-default",
   ],
+  "overlock-y-remalladoras": [
+    "scene-telas-2",
+    "scene-tension-4",
+    "scene-mantenimiento-4",
+    "cat-telas-hilos-y-puntadas",
+    "scene-agujas-2",
+  ],
+  "patronaje-corte-y-moldes": [
+    "cat-arreglos-de-ropa-y-pantalones",
+    "scene-pantalones-3",
+    "cat-mejores-maquinas-y-accesorios",
+    "scene-mejores-4",
+    "scene-cortinas-2",
+  ],
+  "costura-creativa-bolsos-y-accesorios": [
+    "scene-telas-4",
+    "scene-mejores-2",
+    "scene-cortinas-4",
+    "scene-prensatelas-2",
+    "scene-principiantes-4",
+  ],
+  "planchado-entretelas-y-acabados-profesionales": [
+    "scene-mejores-3",
+    "scene-pantalones-2",
+    "scene-cortinas-3",
+    "scene-prensatelas-3",
+    "cat-cortinas-y-costura-del-hogar",
+  ],
+  "bordado-computarizado-y-personalizacion": [
+    "scene-resenas-4",
+    "scene-agujas-3",
+    "scene-bobinas-3",
+    "home-brother-cs7000x",
+    "scene-principiantes-3",
+  ],
 };
 
 function resolveArticleImage(a: Article): string {

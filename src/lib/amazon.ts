@@ -419,6 +419,270 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
     queryES: "Set Hilos Gütermann Coselotodo Poliéster y Tijeras Costura Fiskars",
     ctaLabel: "Ver Set de Hilos Gütermann y Tijeras en Amazon",
   },
+  SINGER_14CG754_SERGER: {
+    id: "singer-14cg754-serger",
+    badge: "⚡ Overlock Económica 2/3/4 Hilos · Brazo Libre",
+    title: "Singer ProFinish 14CG754 — Máquina Remalladora Overlock de 2, 3 y 4 Hilos con Arrastre Diferencial",
+    subtitle:
+      "La alternativa económica de Singer para sobrehilar prendas de punto, hacer repulgos finos y evitar que los tejidos elásticos se ondulen gracias a su arrastre diferencial.",
+    features: [
+      "Permite 4 configuraciones distintas (2, 3 y 4 hilos + dobladillo enrollado sin cambiar la placa)",
+      "Brazo libre extraíble para remallar puños, mangas y perneras de pantalón en redondo",
+      "Guía de enhebrado codificada por colores y velocidad de hasta 1.300 puntadas por minuto",
+    ],
+    categoryType: "serger-machine",
+    specs: {
+      budget: "precio variable en Amazon",
+      easeOfUse: "8.8/10 (Guía por Colores)",
+      projects: "Camisetas, Licra, Repulgos y Sobrehilado",
+      compatibility: "Agujas 2022 / ELx705 · Conos Poliéster Overlock",
+    },
+    queryUS: "Singer ProFinish 14CG754 2 3 4 Thread Serger",
+    queryES: "Singer 14SH654 Remalladora Overlock",
+    ctaLabel: "Ver Singer ProFinish 14CG754 en Amazon",
+  },
+  JUKI_MO654DE_SERGER: {
+    id: "juki-mo654de-serger",
+    badge: "🏆 Overlock Semi-Profesional · Silenciosa y Precisa",
+    title: "Juki MO-654DE — Máquina Remalladora Overlock Portátil de 2/3/4 Hilos con Cuchilla Reforzada",
+    subtitle:
+      "El estándar de oro en talleres domésticos exigentes: mecánica japonesa ultrasilenciosa, enhebrador automático de áncora inferior y costura impecable desde gasa hasta mezclilla.",
+    features: [
+      "Cuchilla inferior de acero templado con ajuste milimétrico de ancho de corte",
+      "Enhebrador rápido para el áncora inferior que elimina el mayor dolor de cabeza de las overlock",
+      "Convertidor de 2 hilos integrado para acabados ligeros y repulgos de alta costura",
+    ],
+    categoryType: "serger-machine",
+    specs: {
+      budget: "gama media-alta en Amazon",
+      easeOfUse: "9.2/10 (Enhebrador Áncora)",
+      projects: "Confección Profesional, Licra, Gasa y Jeans",
+      compatibility: "Agujas 130/705 H o ELx705 · Conos Overlock",
+    },
+    queryUS: "Juki MO-654DE Portable Thread Serger",
+    queryES: "Juki MO-654DE Remalladora Overlock",
+    ctaLabel: "Ver Juki MO-654DE en Amazon",
+  },
+  SCHMETZ_ELX705_NEEDLES: {
+    id: "schmetz-elx705-needles",
+    badge: "📌 Agujas Oficiales Overlock / Coverstitch",
+    title: "Schmetz ELx705 (80/12 y 90/14) — Pack de Agujas Especiales con Doble Ranura para Overlock",
+    subtitle:
+      "Diseñadas específicamente para altas velocidades de remalladoras y recubridoras: reducen saltos de puntada y evitan roturas de hilo en las áncoras.",
+    features: [
+      "Doble ranura delantera y trasera para formar bucles limpios con las áncoras de la overlock",
+      "Vástago reforzado para soportar 1.300+ puntadas por minuto sin vibrar ni doblarse",
+      "Compatibles con Brother 1034D/1034DX, Singer 14CG754/14HD854, Janome 8002D y Juki MO-654DE",
+    ],
+    categoryType: "needles",
+    specs: {
+      budget: "muy económico en Amazon",
+      easeOfUse: "Instalación Universal Cabo Plano",
+      projects: "Punto, Licra, Algodón y Recubierto",
+      compatibility: "Sistema ELx705 (80/12 y 90/14)",
+    },
+    queryUS: "Schmetz ELx705 Serger Overlock Needles 80/12 90/14",
+    queryES: "Agujas Schmetz ELx705 Overlock Remalladora",
+    ctaLabel: "Ver Agujas Schmetz ELx705 en Amazon",
+  },
+  OLFA_ROTARY_MAT_KIT: {
+    id: "olfa-rotary-mat-kit",
+    badge: "📐 Corte de Precisión Japonés · 45 mm + Base A2",
+    title: "Olfa 45 mm Cortador Rotativo + Tapete Autocicatrizante y Regla Acrílica de Patronaje",
+    subtitle:
+      "Corta patrones completos, tiras al bies, patchwork y telas resbaladizas en segundos con precisión milimétrica sin levantar la tela de la mesa.",
+    features: [
+      "Cuchilla japonesa de acero tungsteno de 45 mm con bloqueo automático de seguridad",
+      "Base de corte autocicatrizante de doble cara que protege tu mesa y conserva el filo",
+      "Ideal para cortar tela de punto, gasa, lino de cortinas y bloques de patchwork",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "precio variable en Amazon",
+      easeOfUse: "9.5/10 (Corte Limpio Sin Esfuerzo)",
+      projects: "Patronaje, Corte al Bies, Patchwork y Licra",
+      compatibility: "Cuchillas de Repuesto Universales 45 mm",
+    },
+    queryUS: "Olfa 45mm Rotary Cutter Self Healing Cutting Mat Kit",
+    queryES: "Olfa Cortador Rotativo 45mm y Base de Corte",
+    ctaLabel: "Ver Kit Cortador Rotativo Olfa en Amazon",
+  },
+  PATTERN_RULERS_CURVES_KIT: {
+    id: "pattern-rulers-curves-kit",
+    badge: "📏 Patronaje en Casa · Curvas Francesas y Escuadra",
+    title: "Set Completo de Reglas de Patronaje, Curvas Francesas, Regla de Cadera y Ruleta de Trazado",
+    subtitle:
+      "Todo lo necesario para clonar tu ropa favorita, unir dos tallas distintas en cintura y cadera o trazar sisas y escotes suaves sin ángulos forzados.",
+    features: [
+      "Acrílico transparente flexible con graduación milimétrica fácil de leer sobre papel kraft o seda",
+      "Incluye curva francesa de sisas/escotes, regla de cadera, escuadra L y ruleta marcadora",
+      "Imprescindible para añadir márgenes de costura de 1 cm o 1.5 cm a patrones estilo Burda",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "muy económico en Amazon",
+      easeOfUse: "9.4/10 (Trazado Guiado)",
+      projects: "Moldes Propios, Ajustes de Talla y Transformaciones",
+      compatibility: "Escala Métrica (cm/mm) y Pulgadas",
+    },
+    queryUS: "French Curve Sewing Pattern Drafting Ruler Kit Metric",
+    queryES: "Reglas Patronaje Costura Curva Francesa",
+    ctaLabel: "Ver Set de Reglas de Patronaje en Amazon",
+  },
+  KAM_SNAPS_STARTER_KIT: {
+    id: "kam-snaps-starter-kit",
+    badge: "🔘 Broches Sin Coser · 360 Snaps + Pinza Metálica",
+    title: "Kit Completo de Broches a Presión KAM Snaps T5 (24 Colores) con Pinza Metálica y Punzón",
+    subtitle:
+      "Coloca cierres duraderos y lavables en segundos en baberos de bebé, bolsas reutilizables, fundas de cojín y ropa infantil sin coser ojales.",
+    features: [
+      "Tenaza de aluminio resistente con adaptadores para tamaños T3, T5 y T8",
+      "Incluye 360 juegos de broches de resina inoxidable lavables en lavadora y secadora",
+      "Instalación en 10 segundos sobre tela reforzada con entretela",
+    ],
+    categoryType: "presser-feet",
+    specs: {
+      budget: "económico en Amazon",
+      easeOfUse: "9.7/10 (Clic en 10 Segundos)",
+      projects: "Baberos, Bolsos, Organizadores y Ropa de Bebé",
+      compatibility: "Estándar T5 (12 mm)",
+    },
+    queryUS: "KAM Snaps Starter Kit with Pliers T5",
+    queryES: "Kit Broches Presion KAM Snaps con Alicates",
+    ctaLabel: "Ver Kit de Broches KAM Snaps en Amazon",
+  },
+  OLISO_M3PRO_IRON: {
+    id: "oliso-m3pro-iron",
+    badge: "♨️ Plancha Mini de Precisión · Luz LED + Vapor",
+    title: "Oliso M3Pro Project Iron — Mini Plancha de Vapor para Costura, Patchwork y Entretelas",
+    subtitle:
+      "Diseñada para tenerla justo al lado de tu máquina de coser: calienta en 45 segundos, su punta estrecha abre costuras sin quemar tus dedos e ilumina las telas oscuras con LED.",
+    features: [
+      "Base de descanso de silicona Solemate incluida para apoyarla directamente en tu mesa de trabajo",
+      "Doble voltaje y vapor continuo de alta potencia para pegar entretelas Pellon SF101 sin burbujas",
+      "Apagado automático de seguridad y cable largo giratorio de 360°",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "precio variable en Amazon",
+      easeOfUse: "9.6/10 (Ergonómica de Mesa)",
+      projects: "Planchar Costuras, Patchwork, Entretelas y Cuellos",
+      compatibility: "Uso Directo Sobre Tapete de Lana",
+    },
+    queryUS: "Oliso M3Pro Mini Project Steam Iron",
+    queryES: "Oliso Mini Plancha Costura Vapor",
+    ctaLabel: "Ver Plancha Mini Oliso M3Pro en Amazon",
+  },
+  PELLON_SF101_INTERFACING: {
+    id: "pellon-sf101-interfacing",
+    badge: "🧵 Entretela #1 Tejida 100 % Algodón",
+    title: "Pellon SF101 Shape-Flex — Entretela Termoadhesiva Tejida 100 % Algodón para Bolsos y Camisas",
+    subtitle:
+      "La entretela favorita de modistas y creadores de bolsos: aporta cuerpo natural y firmeza sin acartonar ni despegarse tras decenas de lavados.",
+    features: [
+      "Tejido 100 % algodón con adhesivo termofusible de una cara que respeta la caída de la tela",
+      "Evita arrugas en cuellos de camisa, tapetas de botones, bolsillos tote y neceseres",
+      "Se corta al hilo igual que la tela principal y se fusiona con plancha de vapor en 10 segundos",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "muy económico por yarda/rollo",
+      easeOfUse: "9.5/10 (Fusión Limpia Sin Burbujas)",
+      projects: "Cuellos, Bolsos Tote, Neceseres y Tapetas",
+      compatibility: "Telas Ligeras a Medias (Algodón, Lino, Popelín)",
+    },
+    queryUS: "Pellon SF101 Shape-Flex Woven Fusible Interfacing",
+    queryES: "Entretela Termoadhesiva Algodon Tejida",
+    ctaLabel: "Ver Entretela Pellon SF101 en Amazon",
+  },
+  DRITZ_TAILOR_HAM_ROLL: {
+    id: "dritz-tailor-ham-roll",
+    badge: "♨️ Acabado de Sastrería · Pinzas, Sisas y Mangas",
+    title: "Dritz Jamón de Sastre (Tailor's Ham) + Manguero (Seam Roll) para Planchar Curvas",
+    subtitle:
+      "Imprescindible para planchar pinzas de pecho, copas de manga, cuellos y costuras de pantalón sin marcar el borde de la tela por el derecho.",
+    features: [
+      "Doble cara: lado de lana para temperaturas medias/bajas y lado de algodón para vapor alto",
+      "Relleno firme de aserrín prensado que conserva la forma ergonómica del cuerpo",
+      "El manguero cilíndrico permite abrir costuras de mangas y perneras sin arrugar el resto",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "económico en Amazon",
+      easeOfUse: "9.8/10 (Resultados de Sastre)",
+      projects: "Pinzas, Mangas, Hombros y Pantalones",
+      compatibility: "Cualquier Plancha Doméstica o Mini",
+    },
+    queryUS: "Dritz Tailor Ham and Seam Roll Pressing Kit",
+    queryES: "Jamon de Sastre Planchado Costura",
+    ctaLabel: "Ver Jamón de Sastre y Manguero Dritz en Amazon",
+  },
+  BROTHER_PE545_EMBROIDERY: {
+    id: "brother-pe545-embroidery",
+    badge: "🎨 #1 Bordadora Económica WiFi · Bastidor 4×4",
+    title: "Brother PE545 — Máquina de Bordar Computarizada con WiFi, Pantalla Táctil y 135 Diseños",
+    subtitle:
+      "La puerta de entrada más fácil al bordado computarizado doméstico: envía diseños PES desde tu PC o móvil por WiFi, personaliza toallas, uniformes y parches con precisión total.",
+    features: [
+      "Área de bordado de 4×4 pulgadas (10×10 cm) con pantalla táctil LCD a color para editar diseños",
+      "Conectividad inalámbrica WiFi + puerto USB para importar tus propios diseños PES",
+      "Enhebrador automático de aguja, cortahilos integrado y compatible con bobinas SA156 (Clase 15)",
+    ],
+    categoryType: "sewing-machine",
+    specs: {
+      budget: "mejor relación calidad-precio en bordadoras",
+      easeOfUse: "9.4/10 (WiFi + Pantalla Táctil)",
+      projects: "Nombres, Monogramas, Parches, Toallas y Ropa Infantil",
+      compatibility: "Agujas Bordado 75/11 · Bobina SA156 · Hilo 40wt",
+    },
+    queryUS: "Brother PE545 Embroidery Machine WiFi",
+    queryES: "Brother Bordadora Computarizada WiFi",
+    ctaLabel: "Ver Brother PE545 en Amazon",
+  },
+  BROTHER_SE700_COMBO: {
+    id: "brother-se700-combo",
+    badge: "✨ 2 en 1: Coser + Bordar · WiFi + Bastidor 4×4",
+    title: "Brother SE700 — Máquina Combinada de Coser (103 Puntadas) y Bordar Computarizada con WiFi",
+    subtitle:
+      "Si solo quieres una máquina para coser ropa, cortinas y además personalizar tus proyectos con bordados computarizados desde el móvil o PC, la SE700 lo hace todo.",
+    features: [
+      "Doble función: 103 puntadas de costura + brazo de bordado de 4×4 pulgadas con 135 diseños incluidos",
+      "Transferencia inalámbrica WiFi vía Artspira y puerto USB para archivos PES",
+      "Control de velocidad deslizante, cortahilos automático y 7 prensatelas Snap-On incluidos",
+    ],
+    categoryType: "sewing-machine",
+    specs: {
+      budget: "gama media en Amazon",
+      easeOfUse: "9.3/10 (Combo Completo)",
+      projects: "Costura General + Personalización y Proyectos ITH",
+      compatibility: "Agujas 130/705 H · Bobina SA156 · Caña Baja",
+    },
+    queryUS: "Brother SE700 Sewing and Embroidery Machine",
+    queryES: "Brother SE700 Maquina Coser y Bordar",
+    ctaLabel: "Ver Brother SE700 (Coser y Bordar) en Amazon",
+  },
+  EMBROIDERY_STABILIZER_THREAD_KIT: {
+    id: "embroidery-stabilizer-thread-kit",
+    badge: "🧵 Pack Inicio Bordado · Hilos 40wt + Estabilizadores",
+    title: "Kit Completo de Estabilizadores (Tear-Away, Cut-Away, Wash-Away) + 40 Conos de Hilo Bordado 40wt",
+    subtitle:
+      "Todo el material imprescindible para empezar a bordar sin frunces ni roturas desde el primer día en toallas, camisetas elásticas y algodón.",
+    features: [
+      "40 conos de hilo poliéster trilobal 40wt (500 m c/u) con brillo duradero resistente a lavados",
+      "Estabilizadores Tear-Away (telas planas), Cut-Away (camisetas) y film hidrosoluble (toallas)",
+      "Compatible con todas las bordadoras Brother PE545, SE700, SE2000, Singer y Janome",
+    ],
+    categoryType: "thread-shears",
+    specs: {
+      budget: "ahorro en pack Amazon",
+      easeOfUse: "9.5/10 (Cero Roturas)",
+      projects: "Toallas, Camisetas, Parches y Uniformes",
+      compatibility: "Agujas Embroidery 75/11 + Hilo Bobina 60wt",
+    },
+    queryUS: "Machine Embroidery Thread 40wt and Stabilizer Tear Away Cut Away Kit",
+    queryES: "Hilo Bordar Maquina 40wt y Estabilizador Bordado",
+    ctaLabel: "Ver Kit de Hilos 40wt y Estabilizadores en Amazon",
+  },
 };
 
 export interface ContextualAmazonBundle {
@@ -534,22 +798,134 @@ export function getContextualAmazonProducts(
     };
   }
 
-  // 6. Remalladoras Overlock / Sergers (Brother 1034D / Juki MO-654DE)
+  // 6. Remalladoras Overlock / Sergers (Silo nuevo + reseñas y comparativas overlock)
   if (
+    category === "overlock-y-remalladoras" ||
     text.includes("1034d") ||
+    text.includes("14cg754") ||
+    text.includes("14hd854") ||
+    text.includes("8002d") ||
     text.includes("remalladora") ||
     text.includes("overlock") ||
     text.includes("serger") ||
-    text.includes("654de")
+    text.includes("654de") ||
+    text.includes("coverstitch") ||
+    text.includes("recubridora")
   ) {
     return {
-      sectionTitle: "Remalladoras Overlock Domésticas y Accesorios de Sobrehilado en Amazon EE. UU.",
+      sectionTitle: "Remalladoras Overlock Domésticas y Agujas ELx705 en Amazon EE. UU.",
       sectionSubtitle:
-        "Corta y remata los bordes interiores de pantalones, vestidos y cortinas con acabado profesional de tienda.",
+        "Corta y remata los bordes interiores de camisetas, licra, pantalones y cortinas con acabado profesional de tienda.",
       products: [
-        CATALOG.BROTHER_1034D_SERGER,
-        CATALOG.SCHMETZ_NEEDLES_COMBO,
-        CATALOG.PRESSER_FEET_32_KIT,
+        text.includes("14cg754") || text.includes("14hd854")
+          ? CATALOG.SINGER_14CG754_SERGER
+          : text.includes("654de")
+          ? CATALOG.JUKI_MO654DE_SERGER
+          : CATALOG.BROTHER_1034D_SERGER,
+        CATALOG.SINGER_14CG754_SERGER,
+        CATALOG.SCHMETZ_ELX705_NEEDLES,
+      ],
+      vsCompetitor: CATALOG.JUKI_MO654DE_SERGER,
+    };
+  }
+
+  // 6B. Bordado Computarizado y Personalización (Silo nuevo + reseñas/comparativas bordado)
+  if (
+    category === "bordado-computarizado-y-personalizacion" ||
+    text.includes("bordar") ||
+    text.includes("bordado") ||
+    text.includes("pe545") ||
+    text.includes("se700") ||
+    text.includes("se2000") ||
+    text.includes("estabilizador") ||
+    text.includes("bastidor") ||
+    text.includes("40wt")
+  ) {
+    return {
+      sectionTitle: "Máquinas de Bordar Computarizadas, Hilos 40wt y Estabilizadores en Amazon",
+      sectionSubtitle:
+        "Personaliza uniformes, toallas, parches y camisetas con precisión WiFi, estabilizadores Tear-Away/Cut-Away e hilo poliéster trilobal.",
+      products: [
+        text.includes("se700") || text.includes("se2000")
+          ? CATALOG.BROTHER_SE700_COMBO
+          : CATALOG.BROTHER_PE545_EMBROIDERY,
+        CATALOG.BROTHER_SE700_COMBO,
+        CATALOG.EMBROIDERY_STABILIZER_THREAD_KIT,
+      ],
+      vsCompetitor: CATALOG.BROTHER_PE545_EMBROIDERY,
+    };
+  }
+
+  // 6C. Patronaje, Corte y Moldes (Silo nuevo + cortadores rotativos y reglas)
+  if (
+    category === "patronaje-corte-y-moldes" ||
+    text.includes("patron") ||
+    text.includes("molde") ||
+    text.includes("rotativo") ||
+    text.includes("olfa") ||
+    text.includes("curva-francesa") ||
+    text.includes("curvas-francesas") ||
+    text.includes("regla-de-patchwork") ||
+    text.includes("tapete-autocicatrizante")
+  ) {
+    return {
+      sectionTitle: "Herramientas de Patronaje, Corte Rotativo 45 mm y Reglas Métricas en Amazon",
+      sectionSubtitle:
+        "Corta patrones completos y telas resbaladizas con precisión milimétrica usando cuchilla de 45 mm, base autocicatrizante y curvas francesas.",
+      products: [
+        CATALOG.OLFA_ROTARY_MAT_KIT,
+        CATALOG.PATTERN_RULERS_CURVES_KIT,
+        CATALOG.GUTERMANN_THREAD_SHEARS_KIT,
+      ],
+      vsCompetitor: CATALOG.PATTERN_RULERS_CURVES_KIT,
+    };
+  }
+
+  // 6D. Planchado, Entretelas y Acabados Profesionales (Silo nuevo + planchas, Pellon, jamón)
+  if (
+    category === "planchado-entretelas-y-acabados-profesionales" ||
+    text.includes("plancha") ||
+    text.includes("oliso") ||
+    text.includes("rowenta") ||
+    text.includes("entretela") ||
+    text.includes("pellon") ||
+    text.includes("jamon") ||
+    text.includes("clapper") ||
+    text.includes("manguero")
+  ) {
+    return {
+      sectionTitle: "Planchas de Costura, Entretela Pellon SF101 y Acabados de Sastrería en Amazon",
+      sectionSubtitle:
+        "Consigue cuellos nítidos, costuras planas sin brillos y curvas profesionales con entretela tejida 100 % algodón y jamón de sastre.",
+      products: [
+        CATALOG.OLISO_M3PRO_IRON,
+        CATALOG.PELLON_SF101_INTERFACING,
+        CATALOG.DRITZ_TAILOR_HAM_ROLL,
+      ],
+      vsCompetitor: CATALOG.PELLON_SF101_INTERFACING,
+    };
+  }
+
+  // 6E. Costura Creativa, Bolsos y Accesorios (Silo nuevo + KAM snaps, Clover, guata)
+  if (
+    category === "costura-creativa-bolsos-y-accesorios" ||
+    text.includes("bolso") ||
+    text.includes("tote") ||
+    text.includes("neceser") ||
+    text.includes("kam") ||
+    text.includes("broche") ||
+    text.includes("bies") ||
+    text.includes("patchwork") ||
+    text.includes("guata")
+  ) {
+    return {
+      sectionTitle: "Accesorios Imprescindibles para Bolsos, Neceseres y Costura Creativa en Amazon",
+      sectionSubtitle:
+        "Refuerza tus bolsos con entretela Pellon SF101, coloca broches a presión en segundos y cose capas acolchadas sin que resbalen.",
+      products: [
+        CATALOG.PELLON_SF101_INTERFACING,
+        CATALOG.KAM_SNAPS_STARTER_KIT,
+        CATALOG.WALKING_FOOT_LOW_SHANK,
       ],
       vsCompetitor: CATALOG.BROTHER_CS7000X,
     };

@@ -124,6 +124,7 @@ export default function AmazonAffiliateBox({
         aria-label="Veredicto de taller y oferta en Amazon"
         className="my-8 rounded-3xl border-2 border-[#c85a32]/45 bg-gradient-to-br from-[#faf7f2] via-white to-[#fef3c7]/60 p-5 sm:p-7 shadow-[0_20px_50px_-28px_rgba(140,55,20,0.35)]"
       >
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="inline-flex items-center gap-1 rounded-full bg-white border border-[var(--line)] px-2.5 py-1 text-[11px] font-bold text-slate-600">
             <span>Tienda Amazon:</span>
             <button
@@ -252,6 +253,18 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="mt-5 grid gap-5 md:grid-cols-2">
+          {contenders.map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={`${prod.id}-${idx}`}
+                className="flex flex-col justify-between rounded-2xl border border-white/15 bg-white/5 p-5"
+              >
+                <div>
+                  <span className="inline-block rounded-full bg-[#c85a32]/30 px-2.5 py-0.5 text-[11px] font-bold text-[#fef08a]">
+                    {prod.badge}
+                  </span>
                   <h3 className="mt-3 font-display text-lg font-extrabold text-white leading-snug">
                     {prod.title}
                   </h3>
@@ -337,6 +350,16 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div className="flex items-start gap-3.5">
+            <CategoryIcon type={primaryProduct.categoryType} />
+            <div>
+              <h3 className="font-display text-lg font-extrabold text-slate-900 leading-snug">
+                {primaryProduct.title}
+              </h3>
+              <p className="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                {primaryProduct.subtitle}
+              </p>
             </div>
           </div>
 
@@ -386,6 +409,20 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="space-y-3">
+          {products.slice(0, 2).map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={`${prod.id}-${idx}`}
+                className="rounded-xl border border-amber-200/80 bg-white p-3.5 shadow-2xs"
+              >
+                <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+                  {prod.badge}
+                </span>
+                <p className="mt-1.5 font-display text-xs font-extrabold text-slate-900 leading-snug">
+                  {prod.title}
+                </p>
                 <a
                   href={url}
                   target="_blank"
@@ -522,7 +559,7 @@ export default function AmazonAffiliateBox({
                   target="_blank"
                   rel="nofollow sponsored noopener noreferrer"
                   onClick={() => onAmazonClick(product, `showcase-${index}`)}
-                  className={`flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs sm:text-sm font-extrabold transition ${
+                  className={`mt-5 flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-xs sm:text-sm font-extrabold transition ${
                     isFeatured
                       ? "bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 hover:from-amber-300 hover:to-amber-400 shadow-md"
                       : "bg-white/15 text-white hover:bg-amber-400 hover:text-slate-950"
@@ -533,7 +570,6 @@ export default function AmazonAffiliateBox({
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
                   </svg>
                 </a>
-              </div>
             </div>
           );
         })}
