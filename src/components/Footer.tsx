@@ -113,12 +113,21 @@ export default function Footer() {
       </div>
 
       <div className="mt-8 border-t border-white/10">
-        <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
+        <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/65 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 guiadecostura.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
-            {LEGAL_EMAIL}
+            © 2026 guiadecostura.com. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-bold text-fxlime hover:underline"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">
+            <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+              Titular
+            </Link>
             <Link href="/sobre-nosotros/" className="hover:text-white">
               Sobre nosotros
             </Link>

@@ -5,11 +5,11 @@ import keywordMap from "@/data/keyword_map.json";
 
 export const SITE_URL = "https://guiadecostura.com";
 export const SITE_NAME = "Guía de Costura";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Titular del sitio web: CARLOS LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
+  "Titular del sitio web: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
 export const SEWING_DISCLAIMER =
   "las marcas comerciales mencionadas (Brother, Singer, Janome, Juki, Bernina, Bernette, Schmetz, Organ, Gütermann, Fiskars, Gingher, entre otras) pertenecen a sus respectivos propietarios; este portal realiza análisis técnicos independientes y participa en el Programa de Afiliados de Amazon";
 export const PUBLISHED = "2026-11-22";
@@ -312,7 +312,8 @@ export const organizationLd = {
 export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
-  name: LEGAL_OWNER,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
   jobTitle: "Fundador & Editor Jefe de GuiaDeCostura.com",
   address: {
@@ -320,5 +321,6 @@ export const personLd = {
     addressLocality: "Lima",
     addressCountry: "PE",
   },
-  url: `${SITE_URL}/sobre-nosotros/`,
+  url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+  sameAs: ["https://charlielingan.com"],
 };
